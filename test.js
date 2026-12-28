@@ -270,3 +270,13 @@ test("Fictional idols and artist photos have separate roles", () => {
     }
   }
 });
+test("Skin detail is bilingual and respects illustration mode", () => {
+  const face = idols.find((x) => x.skinDetail);
+  assert.ok(face);
+  for (const lang of ["ko", "en"]) {
+    const pattern = lang === "ko" ? /모공/ : /pores/;
+    assert.match(compose([face], lang, 9)[0], pattern);
+    assert.match(compose([face], lang, 6, "", false, "2x2")[0], pattern);
+    assert.doesNotMatch(compose([face], lang, 3)[0], pattern);
+  }
+});

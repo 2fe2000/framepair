@@ -74,7 +74,10 @@ const offline = allRows.every((x) => x.url.startsWith("/assets/"));
 const { enabled } = await fetch("/status").then((r) => r.json());
 $("output").value = localStorage.output || ui;
 const briefs = { ko: "", en: "" };
+let autoStyle = true;
 function pick(x) {
+  if (autoStyle && (x.type === "face" || x.type === "card"))
+    $("style").value = x.idol ? 9 : 6;
   if (x.type === "face") delete chosen.card;
   if (x.type === "card") delete chosen.face;
   chosen[x.type] = x;
@@ -134,6 +137,7 @@ function gallery() {
   if (type === "face") {
     const options = [
       ["", t("가상 아이돌", "AI idols")],
+      ["detail", t("피부 결 시리즈", "Skin detail")],
       ["artists", t("K팝 실사진 ↗", "K-pop photos ↗")],
     ];
     if (!offline)
@@ -211,7 +215,11 @@ function gallery() {
     (x) =>
       (!isLook || !$("fits").checked || x.fit) &&
       (type !== "face" ||
-        (theme === "external" ? !x.idol : savedOnly || !!x.idol)) &&
+        (theme === "detail"
+          ? x.skinDetail
+          : theme === "external"
+            ? !x.idol
+            : savedOnly || !!x.idol)) &&
       (type !== "card" ||
         (theme === "artists"
           ? x.artist
@@ -238,6 +246,7 @@ function gallery() {
     "photos",
     type === "card" && hits.length > 0 && hits.every((r) => r.credit),
   );
+  $("grid").classList.toggle("idols", type === "face" && theme !== "external");
   $("grid").replaceChildren(
     ...hits.slice(0, limit).map((x) => {
       const b = button(
@@ -278,11 +287,23 @@ function gallery() {
         b.classList.add("portrait");
         const meta = document.createElement("small");
         meta.textContent = x.idol
-          ? "AI · " + x.scene[ui]
+          ? x.id.slice(-3) + " · AI · " + x.scene[ui]
           : x.cast[ui] + " · " + x.year;
         b.append(meta);
       }
       tile.append(b, heart);
+      if (x.idol) {
+        const open = button("⤢", () =>
+          inspectFace(
+            x,
+            hits.filter((r) => r.idol),
+          ),
+        );
+        open.className = "inspect";
+        open.title = t("원본 확대 및 비교", "Inspect and compare");
+        open.setAttribute("aria-label", open.title + " " + x.id);
+        tile.append(open);
+      }
       return tile;
     }),
   );
@@ -357,6 +378,7 @@ function studio() {
         link,
         button("× " + name(k), () => {
           delete chosen[k];
+          if (x.idol && autoStyle) $("style").value = 6;
           gallery();
           studio();
         }),
@@ -537,6 +559,7 @@ function render() {
           ["en", e],
         ])
           if (l === lang || !briefs[l].trim() || isPreset(l)) briefs[l] = value;
+        autoStyle = false;
         $("style").value = style;
         shot = 0;
         studio();
@@ -621,7 +644,10 @@ $("six").onchange = () => {
   if ($("six").checked) $("layout").value = "single";
   studio();
 };
-$("style").onchange = studio;
+$("style").onchange = () => {
+  autoStyle = false;
+  studio();
+};
 $("brief").oninput = () => {
   briefs[$("output").value] = $("brief").value;
   studio();
@@ -630,6 +656,7 @@ $("reset").onclick = () => {
   chosen = {};
   briefs.ko = briefs.en = "";
   $("file").value = "";
+  autoStyle = true;
   $("style").value = 6;
   $("layout").value = "single";
   $("six").checked = false;
@@ -744,3 +771,122 @@ render();
 new IntersectionObserver(([entry]) => {
   $("jump").hidden = entry.isIntersecting;
 }).observe($("studio"));
+
+function inspectFace(start, faces) {
+  const dialog = $("proof");
+  let current = start,
+    pin = null,
+    zoom = 0;
+  const close = () => dialog.close();
+  $("proofClose").onclick = close;
+  $("proofClose").ariaLabel = t("닫기", "Close");
+  $("proofTitle").textContent = t("얼굴 비교", "Compare portraits");
+  function move(step) {
+    const pool = faces.filter((x) => x !== pin);
+    current = pool[(pool.indexOf(current) + step + pool.length) % pool.length];
+    render();
+  }
+  function render() {
+    const slider = document.createElement("select");
+    slider.ariaLabel = t("다른 인물 보기", "Browse portraits");
+    for (const x of faces)
+      if (x !== pin)
+        slider.add(
+          new Option(
+            x.id.slice(-3) + " · " + x.title[ui],
+            x.id,
+            false,
+            x === current,
+          ),
+        );
+    slider.onchange = () => {
+      current = faces.find((x) => x.id === slider.value);
+      render();
+    };
+    const toggle = button(
+      pin ? t("비교 종료", "End comparison") : t("비교하기", "Compare"),
+      () => {
+        if (pin) {
+          pin = null;
+          render();
+        } else {
+          pin = current;
+          move(1);
+        }
+      },
+      !!pin,
+    );
+    toggle.disabled = faces.length < 2;
+    $("proofTools").replaceChildren(
+      slider,
+      toggle,
+      ...[t("전체", "Fit"), t("피부 결", "Skin"), "100%"].map((label, i) =>
+        button(
+          label,
+          () => {
+            zoom = i;
+            render();
+          },
+          i === zoom,
+        ),
+      ),
+    );
+    const wrap = $("proofImages");
+    wrap.replaceChildren(
+      ...[pin, current].filter(Boolean).map((x) => {
+        const pane = document.createElement("section"),
+          viewport = document.createElement("div"),
+          pic = new Image();
+        pic.alt = x[ui];
+
+        const caption = document.createElement("a");
+        caption.href = x.url;
+        caption.target = "_blank";
+        caption.rel = "noopener";
+        caption.textContent = x.id + " · " + x.scene[ui] + " ↗";
+        viewport.className = "faceView z" + zoom;
+        pic.onload = () => {
+          if (zoom) {
+            viewport.scrollLeft =
+              (viewport.scrollWidth - viewport.clientWidth) / 2;
+            viewport.scrollTop =
+              viewport.scrollHeight * 0.48 - viewport.clientHeight / 2;
+          }
+        };
+        pic.src = x.url;
+        viewport.tabIndex = 0;
+        viewport.setAttribute("aria-label", x.title[ui]);
+        viewport.append(pic);
+        pane.append(viewport, caption);
+        return pane;
+      }),
+    );
+    const prev = button(t("← 이전", "← Prev"), () => move(-1)),
+      next = button(t("다음 →", "Next →"), () => move(1));
+    prev.disabled = next.disabled = faces.length - (pin ? 1 : 0) < 2;
+    $("proofActions").replaceChildren(
+      prev,
+      button(
+        current.id.slice(-3) + t(" 선택", " · Select"),
+        () => {
+          close();
+          pick(current);
+        },
+        true,
+      ),
+      next,
+    );
+  }
+  dialog.onkeydown = (e) => {
+    if (
+      e.target.tagName !== "SELECT" &&
+      ["ArrowLeft", "ArrowRight"].includes(e.key)
+    ) {
+      e.preventDefault();
+      move(e.key === "ArrowLeft" ? -1 : 1);
+    }
+  };
+  dialog.showModal();
+  render();
+  $("proofClose").focus();
+}

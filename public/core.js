@@ -54,6 +54,12 @@ export const styles = [
     "작은 카메라의 내장 플래시로 가까이에서 찍은 실내 사진. 카메라 가까이 있는 물체가 가장 밝고 뒤로 갈수록 빛이 빠르게 줄어든다. 가까운 벽이 있다면 한쪽에 윤곽 그림자가 맺힌다. 피부의 부분적인 반사와 실내등 색을 살리고 얼굴을 매끈하게 보정하지 않는다.",
     "A close indoor snapshot with a compact camera’s direct on-camera flash. Objects nearest the lens catch the strongest light, falling off quickly with distance. A nearby wall, if present, catches an offset shadow. Keep local skin reflections and the room light’s color, without smoothing the face.",
   ],
+  [
+    "아이돌 현장 사진",
+    "Idol press photo",
+    "공연 현장에서 85mm 렌즈로 촬영한 보정 전 사진. 얼굴 옆을 스치는 빛과 약한 반사광을 사용하고 머리카락에 닿는 역광은 현장 광원의 색을 따른다. 메이크업 아래 코와 안쪽 볼의 불규칙한 모공, 한결 매끈한 바깥 볼, 턱선의 솜털, 눈 밑 잔주름과 입술 결을 촬영 거리에서 보이는 만큼만 남긴다. 얼굴 전체에 같은 입자나 광택을 입히지 않는다. 피부 보정, 눈 확대, 과도한 선명화는 제외한다.",
+    "Unretouched 85 mm music press photograph. Use grazing side light, soft bounce and a hair light motivated by the venue. At the visible scale, retain irregular pores around the nose and inner cheeks beneath makeup, smoother outer cheeks, fine vellus hairs on the jaw, lower lid creases and lip lines. Avoid uniform grain, blanket shine, skin smoothing, enlarged eyes and oversharpening.",
+  ],
 ];
 export const scenes = [
   [
@@ -238,6 +244,11 @@ export function compose(
       ? ko
         ? "참고 의상의 겹침 순서와 자락 길이, 단추와 장식의 수와 위치를 유지한다. 별도 요청이 없으면 참고 사진에 없는 가방, 모자, 장신구를 추가하지 않는다."
         : "Match the layer order, hem lengths, button count and trim placement. Unless requested, add no bags, hats or jewelry absent from the outfit reference."
+      : "",
+    refs.some((r) => r.idol) && style !== 3 && style !== 9
+      ? ko
+        ? "가까운 거리에서만 코 주변의 미세한 모공, 볼의 자연스러운 색 변화와 눈 밑 잔주름이 보이게 한다. 피부를 매끈하게 덮거나 균일한 입자를 덧씌우지 않는다."
+        : "Only at close range, resolve fine pores near the nose, uneven cheek tones and lower lid folds. Avoid skin smoothing and artificial uniform grain."
       : "",
     brief.trim(),
     direction,

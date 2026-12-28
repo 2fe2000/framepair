@@ -6,6 +6,14 @@ All portraits show fictional adults. Select a thumbnail for its individual image
 
 | ID | 얼굴 · Face | 역할 · Role | 장면 · Scene |
 |---|---|---|---|
+| IDOL-080 | [<img src="../public/assets/idols/IDOL-080-thumb.webp" alt="Center · Soft black perm" width="160">](../public/assets/idols/IDOL-080.webp) | 센터 · 흑발 내추럴 펌 / Center · Soft black perm | 라디오 라이브 / Radio live |
+| IDOL-079 | [<img src="../public/assets/idols/IDOL-079-thumb.webp" alt="Actor vocalist · Dark bob" width="160">](../public/assets/idols/IDOL-079.webp) | 배우 겸 보컬 · 단정한 흑단발 / Actor vocalist · Dark bob | 음악 토크쇼 / Music talk show |
+| IDOL-078 | [<img src="../public/assets/idols/IDOL-078-thumb.webp" alt="Rap · Ash crop" width="160">](../public/assets/idols/IDOL-078.webp) | 래퍼 · 애쉬 크롭 / Rap · Ash crop | 야외 음악제 / Outdoor festival |
+| IDOL-077 | [<img src="../public/assets/idols/IDOL-077-thumb.webp" alt="Vocal · Honey waves" width="160">](../public/assets/idols/IDOL-077.webp) | 보컬 · 꿀빛 웨이브 / Vocal · Honey waves | 저녁 팬 콘서트 / Evening fan concert |
+| IDOL-076 | [<img src="../public/assets/idols/IDOL-076-thumb.webp" alt="Actor vocalist · Espresso side part" width="160">](../public/assets/idols/IDOL-076.webp) | 배우 겸 보컬 · 흑갈색 옆가르마 / Actor vocalist · Espresso side part | 시상식 인터뷰 / Award interview |
+| IDOL-075 | [<img src="../public/assets/idols/IDOL-075-thumb.webp" alt="Dancer · Tied black hair" width="160">](../public/assets/idols/IDOL-075.webp) | 댄서 · 묶은 흑발 / Dancer · Tied black hair | 여름 야외 공연 / Open air concert |
+| IDOL-074 | [<img src="../public/assets/idols/IDOL-074-thumb.webp" alt="Vocal · Walnut fringe" width="160">](../public/assets/idols/IDOL-074.webp) | 보컬 · 갈색 쉼표 컬 / Vocal · Walnut fringe | 음향 점검 / Soundcheck |
+| IDOL-073 | [<img src="../public/assets/idols/IDOL-073-thumb.webp" alt="Center · Rose brown wisps" width="160">](../public/assets/idols/IDOL-073.webp) | 센터 · 로즈 브라운 잔결 / Center · Rose brown wisps | 방송 리허설 / Broadcast rehearsal |
 | IDOL-072 | [<img src="../public/assets/idols/IDOL-072-thumb.webp" alt="Performer · Black wet fringe" width="160">](../public/assets/idols/IDOL-072.webp) | 퍼포머 · 흑발 젖은 앞머리 / Performer · Black wet fringe | 댄스곡 마지막 방송 / Last dance broadcast |
 | IDOL-071 | [<img src="../public/assets/idols/IDOL-071-thumb.webp" alt="Vocal · Ash lavender hair" width="160">](../public/assets/idols/IDOL-071.webp) | 보컬 · 애쉬 라벤더 긴 생머리 / Vocal · Ash lavender hair | 겨울 신곡 무대 / Winter single |
 | IDOL-070 | [<img src="../public/assets/idols/IDOL-070-thumb.webp" alt="Center · Apricot part" width="160">](../public/assets/idols/IDOL-070.webp) | 센터 · 살구빛 가르마 / Center · Apricot part | 팬 미팅 피날레 / Fan meeting finale |

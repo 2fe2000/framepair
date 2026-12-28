@@ -26,6 +26,32 @@ try {
     await page.locator("#themes button").getByText("K팝 실사진").click();
     assert.equal(await page.locator("#grid article").count(), 7);
     await page.locator("#themes button").getByText("가상 아이돌").click();
+    await page.locator("#themes button").getByText("피부 결 시리즈").click();
+    await click(".inspect");
+    await page.getByRole("button", { name: "비교하기", exact: true }).click();
+    await page.locator("#proofTools button").getByText("피부 결").click();
+    await page.waitForFunction(
+      () =>
+        document.querySelectorAll(".faceView img").length === 2 &&
+        [...document.querySelectorAll(".faceView img")].every(
+          (i) => i.naturalWidth >= 768 && i.parentElement.scrollLeft > 0,
+        ),
+    );
+    assert.ok(
+      await page
+        .locator("#proof")
+        .evaluate((el) => el.scrollWidth <= el.clientWidth),
+    );
+    await page.screenshot({ path: "/tmp/skin-" + width + ".png" });
+    await page.locator("#proofTools button").getByText("100%").click();
+    await page.waitForFunction(() =>
+      [...document.querySelectorAll(".faceView img")].every(
+        (i) => i.width === i.naturalWidth && i.parentElement.scrollLeft > 0,
+      ),
+    );
+    await click("#proofActions button:nth-child(2)");
+    assert.equal(await page.inputValue("#style"), "9");
+    assert.match(await page.inputValue("#prompt"), /모공/);
     await click("#grid article > button:first-child");
     assert.match(await page.inputValue("#prompt"), /가상 인물/);
     await page.screenshot({ path: "/tmp/idols-" + width + ".png" });

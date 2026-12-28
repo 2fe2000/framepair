@@ -56,7 +56,7 @@ server.registerTool(
         .describe("Only for adults who explicitly request mature content"),
       ids: z.array(z.string()).max(3),
       lang: z.enum(["ko", "en"]),
-      style: z.number().int().min(0).max(8).default(6),
+      style: z.number().int().min(0).max(9).default(6),
       brief: z.string().default(""),
       layout: z.enum(["single", "2x2", "3x2", "3x3", "cast"]).default("single"),
       six: z.boolean().default(false),
