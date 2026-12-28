@@ -1,0 +1,60 @@
+# Framepair
+
+[English](#english) · [원본 프로젝트](https://github.com/anhao/ai-pose-gallery-zh)
+
+사진 한 장에서 여섯 가지 구도까지. 인물, 의상, 포즈를 조합해 한국어와 영어 이미지 프롬프트를 만드는 로컬 웹 앱입니다. 캐릭터 카드는 인물 대신 선택할 수 있습니다.
+
+## 실행
+
+Node.js 20.20 이상과 인터넷이 필요합니다. 처음에는 아래 명령을 순서대로 실행하세요.
+
+```sh
+npm ci
+npm run prepare:data
+npm start
+```
+
+[작업실 열기](http://127.0.0.1:4317) · 다음부터는 `npm start`만 실행합니다.
+
+1. 내 사진을 올리거나 인물 또는 캐릭터를 고릅니다. 본인 또는 사용 허락을 받은 성인 사진만 사용하세요.
+2. 의상과 포즈를 직접 고르거나 스타일을 선택하고 추천을 누릅니다. 추천은 스타일별 후보에서 의상과 포즈를 무작위로 교체하고 6개 구도를 켭니다.
+3. 출력 언어를 고르고 그 언어로 장면을 입력합니다. 예를 들어 “비가 그친 서울 골목, 젖은 보도에 반사되는 간판 불빛”. 직접 쓴 문장은 언어별로 분리하며 자동 번역하지 않습니다.
+4. 한 구도를 복사하거나 전체를 텍스트로 저장합니다. 외부 도구에서는 참고 이미지를 표시된 순서로 첨부합니다. 내 사진은 내보낸 파일에 포함되지 않습니다.
+
+검색과 조합은 키 없이 쓸 수 있습니다. 서버 환경에 `OPENAI_API_KEY`를 설정하고 재시작하면 유료 생성이 활성화됩니다. 확인할 때마다 선택한 한 구도와 참고 이미지를 OpenAI Images Edits로 전송합니다. 생성 결과는 새로고침 전에 저장하세요. 이 서버는 개인 로컬용입니다. 외부에 노출하지 마세요.
+
+## English
+
+A local bilingual portrait prompt studio. Run the three setup commands above with Node 20.20+ and open [Framepair](http://127.0.0.1:4317). Select a portrait or character, then an outfit and pose. Try “finger heart” or “니트”. Style suggestions sample curated ID ranges and replace the outfit and pose. Choose a prompt language independently of the UI. Write your scene in that language, e.g. “A Seoul alley after rain, neon reflected on wet pavement.” Notes are separate per language and are never machine translated.
+
+Copy a single prompt or export all six compositions with ordered reference links. Attach your own photo separately. Only use images of consenting adults you have permission to use. Optional paid rendering requires a server-side `OPENAI_API_KEY`. Each confirmation sends one prompt and its references to OpenAI using gpt-image-1.5. Save results before reloading. Do not expose this local server to the internet.
+
+## MCP
+
+After setup, add this local stdio server to your client. Replace the path with your absolute checkout path. 로컬 경로를 실제 설치 경로로 바꾸세요.
+
+```json
+{
+  "mcpServers": {
+    "framepair": {
+      "command": "node",
+      "args": ["/absolute/path/to/framepair/mcp.js"]
+    }
+  }
+}
+```
+
+- `search` — type: face / look / pose / card, query: Korean or English, optional offset.
+- `compose` — ids in attachment order, lang: ko / en, style: 0–3, brief in the output language, six: true / false. Returns image URLs and prompts. No paid calls.
+
+## Scope & attribution / 출처와 범위
+
+Independent implementation using [Anhao’s pinned data](https://github.com/anhao/ai-pose-gallery-zh/tree/b32ad4dbb17cedd50ff4735730bc8f076552dbda/data). 1,499 portraits, 2,377 outfits, 490 pose views and 620 character sheets. Selected categories only. Adult categories are filtered by metadata, without individual image review. Korean descriptions use tags and templates. English titles use upstream metadata. These descriptions differ in detail. Reference images guide the model. Output fidelity depends on the model.
+
+The MIT license covers software. Image rights remain with their creators including [ギア](https://x.com/giaaibusi), [CharaDB](https://github.com/taki-ttt/charadb/blob/main/LICENSE), Shisei and [Anhao](https://github.com/anhao/ai-pose-gallery-zh). No images are bundled. Browsing requests thumbnails directly from third-party hosts. Availability may change. Respect upstream terms and portrait rights. Do not resell the gallery.
+
+원본의 일부 분류를 사용하며 성인용 분류를 메타데이터로 걸렀습니다. 모든 사진을 개별 검수하지는 않았습니다. 한국어는 태그와 동작 설명을 조합하고 영어는 원본 영문 제목을 사용하므로 세부 표현은 다릅니다. 미리보기는 외부 출처에 직접 요청합니다. MIT는 소프트웨어에 적용되며 이미지별 권리는 원작자에게 있습니다. 원본의 이용 조건을 지키고 갤러리를 재판매하지 마세요.
+
+## Tests
+
+`npm test` checks both languages, the MCP stdio exchange and a mocked image request. With the server running and Google Chrome installed, run `node smoke.js` for desktop and mobile viewport checks.

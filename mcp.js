@@ -1,0 +1,54 @@
+import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
+import { z } from "zod";
+import { readFileSync } from "node:fs";
+import { types, search, compose } from "./public/core.js";
+const rows = JSON.parse(
+  readFileSync(new URL("./public/catalog.json", import.meta.url)),
+);
+const server = new McpServer({ name: "framepair", version: "0.1.0" });
+const result = (data) => ({
+  content: [{ type: "text", text: JSON.stringify(data) }],
+});
+server.registerTool(
+  "search",
+  {
+    description:
+      "Find references in Korean or English. 인물, 의상, 포즈, 캐릭터 검색",
+    inputSchema: {
+      type: z.enum(types),
+      query: z.string().default(""),
+      offset: z.number().int().nonnegative().default(0),
+    },
+  },
+  ({ type, query, offset }) => {
+    const hits = search(rows, type, query);
+    return result({
+      total: hits.length,
+      items: hits.slice(offset, offset + 12),
+    });
+  },
+);
+server.registerTool(
+  "compose",
+  {
+    description:
+      "Compose one or six prompts. Attach images in returned order. 인물과 캐릭터는 하나만 선택. Style 0 daylight, 1 fashion, 2 film, 3 illustration.",
+    inputSchema: {
+      ids: z.array(z.string()).min(1).max(3),
+      lang: z.enum(["ko", "en"]),
+      style: z.number().int().min(0).max(3).default(0),
+      brief: z.string().default(""),
+      six: z.boolean().default(false),
+    },
+  },
+  ({ ids, lang, style, brief, six }) => {
+    const refs = ids.map((id) => rows.find((r) => r.id === id));
+    if (refs.includes(undefined)) throw Error("Unknown ID");
+    return result({
+      images: refs.map((x) => x.url),
+      prompts: compose(refs, lang, style, brief, six),
+    });
+  },
+);
+await server.connect(new StdioServerTransport());

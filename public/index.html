@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Framepair — Reference Studio</title
+  ><link rel="stylesheet" href="/style.css" />
+  <header>
+    <strong><i></i>Framepair</strong><button id="language">English</button>
+  </header>
+  <main>
+    <section>
+      <div class="line">
+        <h1 id="library"></h1>
+        <label class="upload"
+          ><span id="uploadLabel"></span
+          ><input
+            id="file"
+            type="file"
+            accept="image/png,image/jpeg,image/webp"
+            hidden
+        /></label>
+      </div>
+      <nav></nav>
+      <input type="search" id="query" />
+      <div class="line">
+        <small id="count"></small><button id="random"></button>
+      </div>
+      <div id="grid"></div>
+      <button id="more"></button>
+    </section>
+    <aside>
+      <div class="line">
+        <h2 id="recipe"></h2>
+        <button id="reset"></button>
+      </div>
+      <div id="slots"></div>
+      <div id="angles"></div>
+      <label
+        ><span id="styleLabel"></span
+        ><select id="style"></select
+      ></label>
+      <label
+        ><span id="outputLabel"></span
+        ><select id="output">
+          <option value="ko">한국어</option>
+          <option value="en">English</option>
+        </select></label
+      >
+      <button id="suggest"></button
+      ><textarea id="brief" rows="2" maxlength="1500"></textarea>
+      <label class="check"
+        ><input id="six" type="checkbox" /><span id="sixLabel"></span
+      ></label>
+      <div id="shots"></div>
+      <textarea id="prompt" readonly rows="10"></textarea>
+      <div class="actions">
+        <button id="copy"></button><button id="save"></button>
+      </div>
+      <small id="hint"></small> <button id="generate"></button
+      ><small id="status" role="status"></small
+      ><a id="result" download="framepair.png"></a>
+    </aside>
+  </main>
+  <footer>
+    Framepair ·
+    <a href="https://github.com/anhao/ai-pose-gallery-zh"
+      >Anhao / AI Pose Gallery</a
+    >
+    · ギア · CharaDB · Shisei
+  </footer>
+  <script type="module" src="/app.js"></script>
+</html>
