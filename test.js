@@ -12,7 +12,7 @@ import {
 } from "./public/core.js";
 const rows = JSON.parse(readFileSync("public/catalog.json"));
 test("Every entry has Korean and English instructions", () => {
-  assert.equal(rows.length, 8807);
+  assert.equal(rows.length, 8847);
   for (const r of rows) {
     const ko = compose([r], "ko")[0],
       en = compose([r], "en")[0];
@@ -113,11 +113,11 @@ test("Full file inventory and pair prompts", () => {
   const urls = new Set(
     rows
       .flatMap(variants)
-      .flatMap((x) => [x.url, x.thumb])
+      .flatMap((x) => [x.url, x.thumb, x.fit].filter(Boolean))
       .filter((u) => u.startsWith("https://ai-pose-gallery.anhao.app/")),
   );
   assert.equal(urls.size, 13568);
-  assert.equal(rows.filter((r) => !r.adult).length, 5793);
+  assert.equal(rows.filter((r) => !r.adult).length, 5833);
   assert.equal(rows.filter((r) => r.depth).length, 2383);
   assert.equal(rows.flatMap((r) => r.views || []).length, 1889);
   for (const r of rows.filter((r) => r.pair)) {
@@ -129,14 +129,31 @@ test("Every bundled image has a local WebP file", () => {
   const urls = new Set(
     rows
       .flatMap(variants)
-      .flatMap((x) => [x.url, x.thumb])
+      .flatMap((x) => [x.url, x.thumb, x.fit].filter(Boolean))
       .filter((x) => x.startsWith("/assets/")),
   );
-  assert.equal(urls.size, 9990);
+  assert.equal(urls.size, 10080);
   for (const url of urls)
     assert.equal(
       readFileSync("public" + url).toString("ascii", 8, 12),
       "WEBP",
       url,
     );
+});
+test("Korean collection search, era filters, prompt fidelity and examples", async () => {
+  const { matchesCollection } = await import("./public/core.js");
+  const looks = rows.filter((r) => matchesCollection(r, "korea", ""));
+  assert.equal(looks.length, 40);
+  for (const key of ["pop", "drama", "hanbok", "street", "work"]) {
+    const group = looks.filter((r) => matchesCollection(r, key, ""));
+    assert.equal(group.length, 8);
+    assert.equal(group.filter((r) => r.fit).length, 2);
+  }
+  assert.equal(search(looks, "look", "Kpop").length, 8);
+  assert.equal(search(looks, "look", "한복 16세기")[0].id, "KR-011");
+  assert.equal(search(looks, "look", "K-drama 1980s")[0].id, "KR-003");
+  for (const x of looks) {
+    assert.match(compose([x], "ko")[0], /장식의 수/);
+    assert.match(compose([x], "en")[0], /trim placement/);
+  }
 });

@@ -107,6 +107,11 @@ export function compose(refs, lang, style = 0, brief = "", six = false) {
         ? "깊이 지도의 명암은 거리 정보로만 해석하고 자연스러운 색상으로 표현한다."
         : "Interpret depth values as distance only and render in natural colors."
       : "",
+    refs.some((r) => r.groupName)
+      ? ko
+        ? "참고 의상의 겹침 순서와 자락 길이, 단추와 장식의 수와 위치를 유지한다. 별도 요청이 없으면 참고 사진에 없는 가방, 모자, 장신구를 추가하지 않는다."
+        : "Match the layer order, hem lengths, button count and trim placement. Unless requested, add no bags, hats or jewelry absent from the outfit reference."
+      : "",
     styles[style][n + 2],
     brief.trim(),
     ko
@@ -119,7 +124,30 @@ export function compose(refs, lang, style = 0, brief = "", six = false) {
     [base, f[n]].filter(Boolean).join("\n"),
   );
 }
+export const collections = {
+  all: ["전체", "All"],
+  korea: ["한국 컬렉션", "Korea"],
+  drama: ["K드라마", "K-drama"],
+  pop: ["K팝", "K-pop"],
+  hanbok: ["한복", "Hanbok"],
+  street: ["서울 패션", "Seoul style"],
+  work: ["직업복", "Workwear"],
+};
+export function matchesCollection(row, collection, era) {
+  return (
+    (collection === "all" ||
+      (collection === "korea"
+        ? !!row.groupName
+        : row.groupName === collection)) &&
+    (!era || row.era === era)
+  );
+}
 const synonyms = [
+  ["케이팝", "kpop", "k-pop", "k팝"],
+  ["kdrama", "드라마", "k-drama", "k드라마"],
+  ["직업", "직업복", "workwear"],
+  ["한복", "hanbok"],
+  ["서울", "seoul"],
   ["검정", "검은색", "검은", "블랙"],
   ["흰색", "흰", "화이트"],
   ["치마", "스커트"],
@@ -139,7 +167,16 @@ export function search(rows, type, q) {
     .map((t) => synonyms.find((s) => s.includes(t)) || [t]);
   return rows.filter((x) => {
     if (x.type !== type) return false;
-    const hay = [x.id, x.en, x.ko].join(" ").toLowerCase();
+    const hay = [
+      x.id,
+      x.en,
+      x.ko,
+      ...(collections[x.groupName] || []),
+      x.era,
+      x.tags,
+    ]
+      .join(" ")
+      .toLowerCase();
     return tokens.every((options) => options.some((t) => hay.includes(t)));
   });
 }

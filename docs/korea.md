@@ -1,0 +1,60 @@
+# 한국 의상 컬렉션 · Korean wardrobe
+
+Framepair의 한국 의상은 창작용 AI 이미지입니다. 사진과 유물의 복제본이나 공인된 제복 도안은 아닙니다. 출처의 옷을 내려받아 재배포하지 않고, 재단과 재질, 입는 방식에 대한 기록을 바탕으로 조합했습니다. 연대는 디자인의 배경입니다. 한 시대의 모든 사람이 같은 옷을 입었다는 뜻은 아닙니다.
+
+These are newly generated costume concepts for adult subjects. Periods identify design influences. Color pairings, casting, individual accessories and settings are creative choices. The references below document context and construction. They do not authenticate the generated images. Use the gallery for visual development, not protective equipment specifications.
+
+## K드라마 · Television
+
+- **KR-001–002** 2020년대 오피스 드라마. [의상 분석](https://www.yesstyle.com/blog/2024-04-24/elegant-outfit-ideas-from-netflix-k-drama-queen-of-tears-drama-queens/)에서 같은 색 계열의 조끼와 재킷, 트위드 착장을 확인했습니다. 첫 룩은 라펠과 조끼의 긴 직선으로, 두 번째는 둥근 목선과 입체적인 실로 인상을 구분했습니다. The suit emphasizes long lapels and layered tailoring. The luncheon set uses a round neckline and looped yarn.
+- **KR-003** 1980년대 말 서울. [한국민족문화대백과사전의 청바지 항목](https://encykorea.aks.ac.kr/Article/E0079870)에서 1980년대의 워싱 가공 확산을 참고했습니다. 바랜 데님과 골이 선 코듀로이를 대비했습니다. Washed denim and ribbed corduroy set the neighborhood scene.
+- **KR-004** 제주 생활극. [국립민속박물관 갈옷 자료](https://folkency.nfm.go.kr/en/topic/detail/6834)와 [제주 배경 드라마의 지역 문화 해설](https://www.koreajoongangdaily.com/entertainment/diving-into-jejus-distinct-culture-with-hit-drama-when-life-gives-you-tangerines/12266478)에서 출발했습니다. 감물색 작업 바지와 짧은 앞치마를 조합했습니다. The russet cotton outfit is a market scene interpretation.
+
+## K팝 · Performance
+
+[스타일리스트 4인 인터뷰](https://www.ssense.com/en-gb/editorial/fashion/from-seoul-to-the-world-4-k-pop-stylists-on-the-genres-takeover-and-fashion-future)에서 안무에 따라 기성복을 수정하는 과정과 한복을 활용한 무대 연출을, [Vogue 투어 의상 인터뷰](https://www.vogue.com/article/cl-hello-bitches-american-tour-stylist-interview)에서 스트리트웨어와 데님을 무대로 옮기는 방식을 참고했습니다. 개별 가수의 무대복은 재현하지 않았습니다.
+
+- **KR-005–006** 1990년대 후반의 넓은 힙합 진에서 2000년대 초 허벅지가 좁고 밑단이 퍼지는 청바지로 바뀌는 흐름을 반영했습니다. [청바지 변천 자료](https://encykorea.aks.ac.kr/Article/E0079870). Compare the volume through the thighs and the shape of the hems.
+- **KR-007–010** 군악대풍 수트의 금색 장식은 재킷에 붙이고, 퓨전 한복은 비대칭 덧치마 밑에 바지를 넣었습니다. 은빛 봄버는 조명 반사, 코랄 베스트는 편안한 앙코르 무대를 염두에 뒀습니다. The stage looks explore secured braid, layered dance trousers, reflective shell fabrics and an informal knit encore.
+
+## 한복 · Historical dress
+
+[단국대 석주선기념박물관의 시대별 여성 복식 전시](https://artsandculture.google.com/story/%EC%A1%B0%EC%84%A0%EC%8B%9C%EB%8C%80-%EC%97%AC%EC%9E%90-%EB%B3%B5%EC%8B%9D/ZwXhh42Rn6HjIg)와 [메트로폴리탄 미술관 저고리](https://www.metmuseum.org/art/collection/search/853917) 및 [치마](https://www.metmuseum.org/art/collection/search/853919)를 함께 참고했습니다. 같은 정면 구도에서 상의 길이와 치마가 시작되는 위치를 비교할 수 있습니다.
+
+- **KR-011** 16세기 긴 저고리의 엉덩이를 덮는 길이와 겨울 솜옷의 두께. Hip-length padded outer jacket with a subtle damask surface.
+- **KR-012** 17세기 당의의 곡선 옆자락과 녹색 비단. A curved green upper layer over a contrasting skirt.
+- **KR-013** [경기도박물관 심의 전시](https://artsandculture.google.com/story/FwURqi1GbgNRKQ)의 상하 연결 방식과 열두 폭 구성을 디자인 근거로 삼았습니다. 생성 사진에서 폭 수를 셀 수 있다고 주장하지 않습니다. The scholar’s robe uses restrained cloth, a defined waist join and dark edging.
+- **KR-014** 19세기 말 짧은 상의와 높이 올린 치마의 비례. The hem of the short jacket meets a high, voluminous skirt.
+- **KR-015** [클리블랜드 미술관 활옷](https://www.clevelandart.org/art/1918.549)과 석주선기념박물관의 혼례복 자료를 참고했습니다. 붉은 비단 아래쪽으로 자수의 무게를 모았습니다. Embroidery concentrates near the lower edge of a red bridal robe.
+- **KR-016** 석주선기념박물관의 20세기 초 방한 저고리에서 남색과 털 가장자리를 참고했습니다. A winter layer with wool trim.
+
+## 직업복 · Workwear
+
+- **KR-017** [제주 해녀의 옷과 도구](https://artsandculture.google.com/story/OgURgv_M3xAA8A?hl=ko) 및 [UNESCO 사진 자료](https://ich.unesco.org/en/10b-representative-list-00891?id=01068&include=slideshow_inc.php). 1970년대 초까지 입던 물소중이와 구분해 현대 고무옷을 선택했습니다. The modern diving suit is distinct from earlier cotton workwear.
+- **KR-018** [2020년 근무복 변경 보도](https://www.newsis.com/view/NISX20200521_0001031849). 짙은 주황색과 배색을 참고한 근무 장면용 의상입니다. Fire station work clothes, unsuitable for active fire suppression.
+- **KR-019** [국내 바리스타 앞치마 소재 설명](https://www.thewarmthseoul.com/product/4bbabda9-5c79-473c-b62e-116a14957ddb). 리넨의 불규칙한 실과 허리 매듭을 살렸습니다. A practical linen apron with visible slub.
+- **KR-020–022** [세브란스 수술실 안내](https://severance.healthcare/sev/patient-carer/guide/hospital-guide/operating-room.do), [한식 경연 현장](https://www.korea.net/Events/Overseas/view?articleId=25443), [유네스코 이천 공예도시 소개](https://www.unesco.org/en/creative-cities/icheon?hub=80094)는 역할과 공간의 배경 자료입니다. 스크럽 색과 조리복 단추, 도예가의 흙 묻은 앞치마는 창작 설정입니다. These sources establish workplace context only. Garment details are fictional.
+
+## 서울 패션 · Streetwear
+
+- **KR-023–025** [한국민족문화대백과사전 나팔바지](https://encykorea.aks.ac.kr/Article/E0079873)와 [청바지](https://encykorea.aks.ac.kr/Article/E0079870). 1970년대 무릎 아래부터 퍼지는 바지, 1990년대 긴 조끼, 2000년대 낮은 허리선과 부츠컷을 구별했습니다. Look for the changing rise and the point at which the leg flares.
+- **KR-026–028** [Vogue 서울 2024 가을](https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-fall-2024-shows-in-seoul), [2025 봄](https://www.vogue.com/slideshow/seouls-best-street-style-photos-from-the-spring-2025-shows), [서울관광재단 홍대 패션 거리](https://english.visitseoul.net/attractions/HONGDAE-R3/ENPc8w958). 검정 옷끼리 광택과 털 길이를 달리하거나 치마와 데님을 겹치는 방식으로 해석했습니다. Black-on-black texture, a skirt over jeans and soft oversized tailoring offer three distinct starting points.
+
+## 추가 디자인 · Further studies
+
+- **KR-029–032** [더플코트의 겨울 스타일링](https://www.koreajoongangdaily.com/lifestyle/hot-itema-winter-wrapup-duffling-your-pleasure/10855622)을 참고한 첫사랑 코트, 낡은 가죽 재킷의 형사, 해변 서점의 꽃무늬 원피스, 넓은 어깨의 방송국 기자입니다. These are invented screen roles, from winter romance to a crime procedural.
+- **KR-033–034** 무대 반사를 활용한 초록 스팽글과 빨강 체크 셔츠를 드러낸 회색 니트를 대비했습니다. One outfit catches stage light, the other emphasizes the band’s informal layering.
+- **KR-035–038** 대학가 럭비 셔츠와 한강 러닝복, 꽃시장의 짧은 방수 앞치마와 수제화 장인의 긴 가죽 앞치마입니다. Original street and studio looks inspired by contrasting materials and daily routines. These are fictional work clothes.
+- **KR-039–040** 경기도박물관의 [단령](https://artsandculture.google.com/story/hAVR3JpgwbhPIw)과 [녹원삼](https://artsandculture.google.com/story/lwXB-D-QJb9lLQ)에서 각각 둥근 깃과 흉배, 넓은 소매 끝의 색동과 흰 한삼을 참고했습니다. These costume interpretations emphasize the round collar and rank badge on the official’s robe, and broad striped sleeves on the green ceremonial robe.
+
+## 검수 기록 · Review notes
+
+[의상과 착장 비교표](lookbook.md)에서 전체 40벌과 착장 10장을 확인할 수 있습니다. 착장 사진은 해당 의상 하나를 첨부하고 Framepair가 조합한 텍스트를 내장 이미지 생성 도구에 전달해 제작했습니다. 사진별 텍스트는 비교표의 프롬프트 링크에 보존했습니다. 촬영 모델은 가상 성인입니다.
+
+- KR-002의 가방은 생성 결과에 없어 검색용 설명에서 뺐습니다. 원래 의상 제작 지시는 기록으로 남겼습니다.
+- KR-015는 첫 이미지에서 소매가 잘려, 소매를 몸 옆으로 내리고 촬영 거리를 늘려 다시 만들었습니다.
+- KR-027의 첫 착장에는 요청하지 않은 가방이 생겼습니다. 색과 소재 외에 겹침 순서, 자락 길이, 장식 위치를 따르고 없는 소품을 더하지 않도록 지시해 다시 생성했습니다. 최종 사진에서 가방이 사라졌습니다.
+- KR-007의 금사 장식은 반복 수가 달라져 동일한 보완 지시로 다시 생성했습니다. 자수, 단추, 옷 주름의 정확한 일치는 보장할 수 없습니다.
+- 의상 레퍼런스는 얼굴을 지정하지 않습니다. 인물을 고정하려면 사용 권한이 있는 성인 인물 사진을 별도로 선택하세요.
+
+Each try-on was generated with a single outfit reference and the saved Framepair prompt, using the built-in image tool. The paid application endpoint was not used. We reframed the bridal sleeves and reran the stage and Hongdae examples with stricter trim and accessory instructions. Garment fidelity may still vary between generations.

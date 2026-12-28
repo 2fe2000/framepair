@@ -269,3 +269,59 @@ input {
 nav {
   margin-bottom: 12px;
 }
+#collections,
+#eraBar {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+#collections:not(:empty),
+#eraBar:not(:empty) {
+  margin: 10px 0;
+}
+#collections button,
+#eraBar button {
+  font-size: 13px;
+  padding: 7px 10px;
+  border-radius: 20px;
+}
+#eraBar button {
+  font-size: 12px;
+}
+#eraBar button.active {
+  background: #e6f1cc;
+  color: #33401b;
+  border-color: #b8ce8a;
+}
+#detail {
+  font-size: 13px;
+  line-height: 1.55;
+  margin: 8px 0 14px;
+  padding: 10px;
+  background: #f5f7ef;
+  border-radius: 9px;
+}
+#fitToggle:not([hidden]) {
+  display: inline-flex;
+  margin: 5px 15px 5px 0;
+}
+[hidden] {
+  display: none !important;
+}
+#compare:not([hidden]) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin: 0 0 12px;
+}
+#compare a {
+  text-align: center;
+  font-size: 12px;
+  text-decoration: none;
+}
+#compare img {
+  aspect-ratio: 2/3;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 4px;
+}

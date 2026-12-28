@@ -1,6 +1,17 @@
-import { variants, types, compose, styles, search, suggest } from "./core.js";
+import {
+  collections,
+  matchesCollection,
+  variants,
+  types,
+  compose,
+  styles,
+  search,
+  suggest,
+} from "./core.js";
 const $ = (id) => document.getElementById(id);
 let ui = localStorage.ui || (navigator.language.startsWith("ko") ? "ko" : "en");
+let collection = "all",
+  era = "";
 let type = "look",
   limit = 24,
   chosen = {},
@@ -81,7 +92,61 @@ function gallery() {
         .filter((k) => !offline || ["look", "pose"].includes(k))
         .map((k) => button(name(k), () => tab(k), type === k)),
     );
-  const hits = search(rows, type, $("query").value);
+  const isLook = type === "look";
+  $("collections").replaceChildren(
+    ...(isLook
+      ? Object.entries(collections).map(([key, labels]) =>
+          button(
+            t(...labels),
+            () => {
+              collection = key;
+              era = "";
+              limit = 24;
+              $("query").value = "";
+              gallery();
+            },
+            key === collection,
+          ),
+        )
+      : []),
+  );
+  const looks = isLook
+    ? rows.filter((x) => matchesCollection(x, collection, ""))
+    : rows;
+  const eras = [
+    ...new Set(
+      looks
+        .filter((x) => !$("fits").checked || x.fit)
+        .map((x) => x.era)
+        .filter(Boolean),
+    ),
+  ].sort();
+  if (isLook && !eras.includes(era)) era = "";
+  $("eraBar").replaceChildren(
+    ...(isLook && collection !== "all" && eras.length > 1
+      ? ["", ...eras].map((e) =>
+          button(
+            e
+              ? e.length === 2
+                ? t(e + "세기", e + "th c.")
+                : t(e + "년대", e + "s")
+              : t("모든 시대", "All eras"),
+            () => {
+              era = e;
+              limit = 24;
+              gallery();
+            },
+            e === era,
+          ),
+        )
+      : []),
+  );
+  $("fitToggle").hidden = !isLook;
+  const hits = search(
+    isLook && era ? looks.filter((x) => x.era === era) : looks,
+    type,
+    $("query").value,
+  ).filter((x) => !isLook || !$("fits").checked || x.fit);
   $("count").textContent =
     hits.length.toLocaleString() + t("개", " references");
   $("random").disabled = !hits.length;
@@ -90,18 +155,38 @@ function gallery() {
   $("grid").replaceChildren(
     ...hits.slice(0, limit).map((x) => {
       const b = button(
-        x[ui],
+        x.title?.[ui] || x[ui],
         () => pick(x),
         (chosen[type]?.base || chosen[type]?.id) === x.id,
       );
       b.title = x[ui] + " · " + x.id;
-      b.prepend(img(x));
+      b.prepend(
+        img(isLook && $("fits").checked && x.fit ? { ...x, thumb: x.fit } : x),
+      );
       return b;
     }),
   );
   $("more").hidden = hits.length <= limit;
 }
 function studio() {
+  const look = chosen.look;
+  $("detail").hidden = !look?.groupName;
+  $("detail").textContent = look?.groupName ? look.id + " · " + look[ui] : "";
+  $("compare").hidden = !look?.fit;
+  $("compare").replaceChildren();
+  if (look?.fit) {
+    for (const [url, caption] of [
+      [look.url, t("참고 의상", "Outfit")],
+      [look.fit, t("AI 착장 예시", "AI try-on")],
+    ]) {
+      const link = document.createElement("a");
+      link.href = url;
+      link.target = "_blank";
+      link.rel = "noreferrer";
+      link.append(img({ ...look, url, thumb: url }), caption);
+      $("compare").append(link);
+    }
+  }
   $("slots").replaceChildren(
     ...[chosen.card ? "card" : "face", "look", "pose"].map((k) => {
       const x = chosen[k],
@@ -220,6 +305,7 @@ function render() {
       "스타일에 맞춰 의상·포즈 추천",
       "Suggest outfit & pose for style",
     ],
+    ["fitsLabel", "착장 예시가 있는 의상만", "Only looks with AI try-ons"],
     ["library", "레퍼런스", "References"],
     ["language", "English", "한국어"],
     ["uploadLabel", "＋ 내 사진", "＋ My photo"],
@@ -262,6 +348,10 @@ $("language").onclick = () => {
   $("status").textContent = "";
   render();
 };
+$("fits").onchange = () => {
+  limit = 24;
+  gallery();
+};
 $("query").oninput = () => {
   limit = 24;
   gallery();
@@ -274,6 +364,17 @@ $("suggest").onclick = () => {
       +$("style").value,
     ),
   );
+  if (collection !== "all" || $("fits").checked) {
+    const pool = rows.filter(
+      (x) =>
+        !x.adult &&
+        x.type === "look" &&
+        (!$("fits").checked || x.fit) &&
+        matchesCollection(x, collection, era),
+    );
+    if (pool.length)
+      chosen.look = pool[Math.floor(Math.random() * pool.length)];
+  }
   shot = 0;
   $("six").checked = true;
   gallery();

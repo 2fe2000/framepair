@@ -15,7 +15,7 @@ const rows = JSON.parse(
 const localFiles = new Set(
   rows
     .flatMap((x) => [x, ...(x.views || []), x.depth, x.clay].filter(Boolean))
-    .flatMap((x) => [x.url, x.thumb])
+    .flatMap((x) => [x.url, x.thumb, x.fit].filter(Boolean))
     .filter((url) => url.startsWith("/assets/")),
 );
 function asset(url) {

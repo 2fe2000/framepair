@@ -6,7 +6,11 @@ export async function bundled() {
         new URL("./public/assets/" + name + "/catalog.json", import.meta.url),
       ),
     );
-  return [...(await load("originals")), ...(await load("shisei"))];
+  return [
+    ...(await load("korea")),
+    ...(await load("originals")),
+    ...(await load("shisei")),
+  ];
 }
 if (process.argv.includes("--offline"))
   await writeFile(

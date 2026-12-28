@@ -10,8 +10,8 @@ for (const row of rows)
   for (const item of [row, ...(row.views || []), row.depth, row.clay].filter(
     Boolean,
   ))
-    for (const key of ["url", "thumb"])
-      if (item[key].startsWith("/assets/"))
+    for (const key of ["url", "thumb", "fit"])
+      if (item[key]?.startsWith("/assets/"))
         item[key] = new URL("./public" + item[key], import.meta.url).href;
 const server = new McpServer({ name: "framepair", version: "0.1.0" });
 const result = (data) => ({
