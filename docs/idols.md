@@ -6,6 +6,13 @@ All portraits show fictional adults. Select a thumbnail for its individual image
 
 | ID | 얼굴 · Face | 역할 · Role | 장면 · Scene |
 |---|---|---|---|
+| IDOL-056 | [<img src="../public/assets/idols/IDOL-056-thumb.webp" alt="Dancer · Ash olive layers" width="160">](../public/assets/idols/IDOL-056.webp) | 댄서 · 애쉬 올리브 레이어드 / Dancer · Ash olive layers | 댄스 페스티벌 / Dance festival |
+| IDOL-055 | [<img src="../public/assets/idols/IDOL-055-thumb.webp" alt="Actor vocalist · Mocha bob" width="160">](../public/assets/idols/IDOL-055.webp) | 배우 겸 보컬 · 모카색 단발 / Actor vocalist · Mocha bob | 드라마 삽입곡 라이브 / Drama soundtrack live |
+| IDOL-054 | [<img src="../public/assets/idols/IDOL-054-thumb.webp" alt="Rapper · Garnet part" width="160">](../public/assets/idols/IDOL-054.webp) | 래퍼 · 다크 레드 가르마 / Rapper · Garnet part | 심야 음악 방송 / Late show |
+| IDOL-053 | [<img src="../public/assets/idols/IDOL-053-thumb.webp" alt="Center · Ribbon half-up" width="160">](../public/assets/idols/IDOL-053.webp) | 센터 · 흑갈색 리본 반묶음 / Center · Ribbon half-up | 겨울 앙코르 / Winter encore |
+| IDOL-051 | [<img src="../public/assets/idols/IDOL-051-thumb.webp" alt="Dancer · Slate ponytail" width="160">](../public/assets/idols/IDOL-051.webp) | 댄서 · 청회색 포니테일 / Dancer · Slate ponytail | 퍼포먼스 유닛 무대 / Performance unit stage |
+| IDOL-050 | [<img src="../public/assets/idols/IDOL-050-thumb.webp" alt="Center · Hazel fringe" width="160">](../public/assets/idols/IDOL-050.webp) | 센터 · 헤이즐 브라운 댄디컷 / Center · Hazel fringe | 봄 투어 오프닝 / Spring tour opening |
+| IDOL-049 | [<img src="../public/assets/idols/IDOL-049-thumb.webp" alt="Vocal · Rosewood side part" width="160">](../public/assets/idols/IDOL-049.webp) | 보컬 · 로즈우드 옆가르마 / Vocal · Rosewood side part | 신곡 첫 방송 / Debut broadcast |
 | IDOL-048 | [<img src="../public/assets/idols/IDOL-048-thumb.webp" alt="Dancer · Wet-look brown hair" width="160">](../public/assets/idols/IDOL-048.webp) | 댄서 · 갈색 웨트 헤어 / Dancer · Wet-look brown hair | 여름 특집 피날레 / Summer special finale |
 | IDOL-047 | [<img src="../public/assets/idols/IDOL-047-thumb.webp" alt="Actor vocalist · Champagne updo" width="160">](../public/assets/idols/IDOL-047.webp) | 배우 겸 보컬 · 샴페인 골드 올림머리 / Actor vocalist · Champagne updo | 연말 가요제 / Year-end music festival |
 | IDOL-046 | [<img src="../public/assets/idols/IDOL-046-thumb.webp" alt="Center · Black wolf cut" width="160">](../public/assets/idols/IDOL-046.webp) | 센터 · 흑발 울프컷 / Center · Black wolf cut | 록 리믹스 무대 / Rock remix stage |
