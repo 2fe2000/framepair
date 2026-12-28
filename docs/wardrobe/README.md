@@ -1,6 +1,6 @@
 # 한국 의상 전체 보기 · Korean collection
 
-344개 의상 · 10개 착장 예시 · [조사 자료](../korea.md) · [첫 40벌과 착장 비교](../lookbook.md)
+352개 의상 · 10개 착장 예시 · [조사 자료](../korea.md) · [첫 40벌과 착장 비교](../lookbook.md)
 
 이미지를 누르면 원본이 열립니다. Select a thumbnail for the full image. All outfits are AI-generated.
 
@@ -16,9 +16,9 @@
 
 - [KR-011 – KR-344 · 72벌](hanbok-1.md)
 
-## 직업복 · Workwear (64)
+## 직업복 · Workwear (72)
 
-- [KR-017 – KR-312 · 64벌](work-1.md)
+- [KR-017 – KR-352 · 72벌](work-1.md)
 
 ## 서울 패션 · Street style (64)
 

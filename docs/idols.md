@@ -6,6 +6,14 @@ All portraits show fictional adults. Select a thumbnail for its individual image
 
 | ID | 얼굴 · Face | 역할 · Role | 장면 · Scene |
 |---|---|---|---|
+| IDOL-033 | [<img src="../public/assets/idols/IDOL-033-thumb.webp" alt="Rapper · Champagne blond crop" width="160">](../public/assets/idols/IDOL-033.webp) | 래퍼 · 샴페인 블론드 크롭컷 / Rapper · Champagne blond crop | 음악 방송 대기실 / Music show green room |
+| IDOL-034 | [<img src="../public/assets/idols/IDOL-034-thumb.webp" alt="Vocal · Rose cocoa waves" width="160">](../public/assets/idols/IDOL-034.webp) | 보컬 · 로즈 코코아 롱 웨이브 / Vocal · Rose cocoa waves | 앨범 쇼케이스 / Album showcase |
+| IDOL-035 | [<img src="../public/assets/idols/IDOL-035-thumb.webp" alt="Guitar · Milk brown curls" width="160">](../public/assets/idols/IDOL-035.webp) | 기타 · 밀크 브라운 컬 / Guitar · Milk brown curls | 합주실 라이브 촬영 / Live session studio |
+| IDOL-036 | [<img src="../public/assets/idols/IDOL-036-thumb.webp" alt="Center · Dark cherry ponytail" width="160">](../public/assets/idols/IDOL-036.webp) | 센터 · 다크 체리 포니테일 / Center · Dark cherry ponytail | 시상식 오프닝 / Awards opening |
+| IDOL-037 | [<img src="../public/assets/idols/IDOL-037-thumb.webp" alt="Dancer · Slicked black hair" width="160">](../public/assets/idols/IDOL-037.webp) | 댄서 · 흑발 슬릭백 / Dancer · Slicked black hair | 댄스 브레이크 / Dance break |
+| IDOL-038 | [<img src="../public/assets/idols/IDOL-038-thumb.webp" alt="Vocal · Lilac ash bob" width="160">](../public/assets/idols/IDOL-038.webp) | 보컬 · 라일락 애쉬 단발 / Vocal · Lilac ash bob | 팬 콘서트 / Fan concert |
+| IDOL-039 | [<img src="../public/assets/idols/IDOL-039-thumb.webp" alt="Actor vocalist · Charcoal part" width="160">](../public/assets/idols/IDOL-039.webp) | 배우 겸 보컬 · 차콜 가르마 / Actor vocalist · Charcoal part | OST 무대 / Soundtrack stage |
+| IDOL-040 | [<img src="../public/assets/idols/IDOL-040-thumb.webp" alt="Performer · Black hair and full fringe" width="160">](../public/assets/idols/IDOL-040.webp) | 퍼포머 · 검정 생머리와 풀뱅 / Performer · Black hair and full fringe | 컴백 무대 / Comeback stage |
 | IDOL-032 | [<img src="../public/assets/idols/IDOL-032-thumb.webp" alt="Dancer · Wine red waves" width="160">](../public/assets/idols/IDOL-032.webp) | 댄서 · 와인색 웨이브 / Dancer · Wine red waves | 월드 투어 포토북 / World tour photobook |
 | IDOL-031 | [<img src="../public/assets/idols/IDOL-031-thumb.webp" alt="Actor vocalist · Chestnut side fringe" width="160">](../public/assets/idols/IDOL-031.webp) | 배우 겸 보컬 · 밤색 옆머리 / Actor vocalist · Chestnut side fringe | 사극 제작 발표회 / Period drama press launch |
 | IDOL-030 | [<img src="../public/assets/idols/IDOL-030-thumb.webp" alt="Center · Blue-black layers" width="160">](../public/assets/idols/IDOL-030.webp) | 센터 · 청흑색 레이어드 / Center · Blue-black layers | 패션지 표지 촬영 / Fashion cover shoot |
@@ -27,6 +35,3 @@ All portraits show fictional adults. Select a thumbnail for its individual image
 | IDOL-003 | [<img src="../public/assets/idols/IDOL-003-thumb.webp" alt="Rapper · Silver layers" width="160">](../public/assets/idols/IDOL-003.webp) | 래퍼 · 은회색 레이어드 / Rapper · Silver layers | 방송국 출근길 / Studio arrival |
 | IDOL-004 | [<img src="../public/assets/idols/IDOL-004-thumb.webp" alt="Vocal · Dark side part" width="160">](../public/assets/idols/IDOL-004.webp) | 보컬 · 흑발 가르마 / Vocal · Dark side part | 라디오 스튜디오 / Radio studio |
 | IDOL-005 | [<img src="../public/assets/idols/IDOL-005-thumb.webp" alt="Dancer · High ponytail" width="160">](../public/assets/idols/IDOL-005.webp) | 댄서 · 높은 포니테일 / Dancer · High ponytail | 공연 리허설 / Soundcheck |
-| IDOL-006 | [<img src="../public/assets/idols/IDOL-006-thumb.webp" alt="Rapper · Bleached crop" width="160">](../public/assets/idols/IDOL-006.webp) | 래퍼 · 짧은 탈색 머리 / Rapper · Bleached crop | 대기실 / Green room |
-| IDOL-007 | [<img src="../public/assets/idols/IDOL-007-thumb.webp" alt="Vocal · Long waves" width="160">](../public/assets/idols/IDOL-007.webp) | 보컬 · 긴 웨이브 / Vocal · Long waves | 앨범 쇼케이스 / Album showcase |
-| IDOL-008 | [<img src="../public/assets/idols/IDOL-008-thumb.webp" alt="Guitar · Brown curls" width="160">](../public/assets/idols/IDOL-008.webp) | 기타 · 갈색 곱슬머리 / Guitar · Brown curls | 합주실 / Band practice |
