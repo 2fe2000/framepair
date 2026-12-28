@@ -815,3 +815,23 @@ aside {
 #jump.empty {
   display: none;
 }
+
+#sources summary {
+  cursor: pointer;
+  padding: 9px 0;
+  font-weight: 600;
+  font-size: 13px;
+}
+#sources details {
+  border-bottom: 1px solid #8884;
+  min-width: 0;
+}
+#sources details[open] {
+  padding-bottom: 10px;
+}
+#sources textarea {
+  width: 100%;
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+}

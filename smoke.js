@@ -24,7 +24,25 @@ try {
     assert.ok((await page.locator("#grid .figure").count()) >= 4);
     await click("#grid .figure");
     assert.match(await page.inputValue("#prompt"), /체형/);
-    await click("#reset");
+    await page
+      .context()
+      .grantPermissions(["clipboard-read", "clipboard-write"]);
+    const checkOriginal = async (rows) => {
+      await click("#sources summary");
+      const id = (await page.innerText("#sources summary")).split(" ")[0];
+      const source = rows.find((x) => x.id === id).prompt;
+      assert.equal(await page.inputValue("#sources textarea"), source);
+      await click("#sources button");
+      assert.equal(
+        await page.evaluate(() => navigator.clipboard.readText()),
+        source,
+      );
+      await click("#reset");
+      assert.ok(await page.isHidden("#sources"));
+    };
+    await checkOriginal(
+      JSON.parse(readFileSync("public/assets/idols/catalog.json")),
+    );
     await click("nav button:nth-child(4)");
     await click("#scenes button");
     assert.match(await page.inputValue("#prompt"), /젓가락/);
@@ -91,6 +109,17 @@ try {
         .every((x) => x.naturalWidth > 0),
     );
     await page.screenshot({ path: "/tmp/cast-" + width + ".png" });
+    await click("nav button:nth-child(2)");
+    await page
+      .locator("#collections button")
+      .getByText("여성 무대 의상")
+      .click();
+    assert.equal(
+      await page.innerText("#count"),
+      catalog.filter((x) => x.womenStage).length + "개",
+    );
+    await click("#grid button");
+    await checkOriginal(catalog);
     await click("nav button:nth-child(2)");
     await page.locator("#collections button").getByText("한국 컬렉션").click();
     assert.equal(

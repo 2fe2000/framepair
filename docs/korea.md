@@ -155,3 +155,7 @@ KR-194의 첫 시안은 더블 재킷 단추 배열에 오류가 있어 제외�
 - **433–440 시장과 공원 / Markets and Parks** — 한국민족문화대백과사전의 청바지 항목과 Vogue 서울 거리 사진을 참고해 A라인 데님 치마와 층을 나눈 데님 치마를 구성했습니다.
 - **441–448 편집실의 하루 / The Editorial Desk** — 위 드라마 의상 분석과 데님 자료에서 출발해 삽화가의 넓은 셔츠 깃과 사진기자의 네 주머니 재킷을 설계했습니다.
 - **449–456 무대의 손끝 / Onstage Gestures** — SSENSE 스타일리스트 인터뷰를 참고해 비올라 연주자에게는 민소매 재킷을, 살사 댄서에게는 동작에 따라 흔들리는 사선 술 장식을 적용했습니다.
+
+### [여성 무대 의상 · Women’s stagewear](stage.md)
+
+KR-457–480 · 기존 가상 아이돌 IDOL-089–092의 어깨선과 허리선을 참고해 겨울 특집, 투어, 음악방송용 의상을 새로 디자인했습니다. Original 2020s stage designs inspired by the shoulder and waist silhouettes in Framepair portraits IDOL-089–092.

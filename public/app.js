@@ -321,6 +321,31 @@ function gallery() {
 }
 function studio() {
   const look = chosen.look;
+  const sources = $("sources");
+  const originals = [
+    chosen.face?.idol && chosen.face,
+    look?.groupName && look,
+  ].filter((x) => x?.prompt);
+  sources.hidden = !originals.length;
+  sources.replaceChildren(
+    ...originals.map((x) => {
+      const details = document.createElement("details");
+      const title = document.createElement("summary");
+      title.textContent =
+        x.id + t(" · 생성 원문 (영어)", " · Original prompt (EN)");
+      const field = document.createElement("textarea");
+      field.readOnly = true;
+      field.rows = 6;
+      field.value = x.prompt;
+      field.setAttribute("aria-label", title.textContent);
+      details.append(
+        title,
+        field,
+        button(t("원문 복사", "Copy original"), () => copyPrompt(field)),
+      );
+      return details;
+    }),
+  );
   $("detail").hidden = !look?.groupName;
   $("detail").textContent = look?.groupName ? look.id + " · " + look[ui] : "";
   $("compare").hidden = !look?.fit || !$("fits").checked;
@@ -701,18 +726,19 @@ $("file").onchange = async () => {
     });
   reader.readAsDataURL(file);
 };
-$("copy").onclick = async () => {
+$("copy").onclick = () => copyPrompt($("prompt"));
+async function copyPrompt(field) {
   try {
-    await navigator.clipboard.writeText($("prompt").value);
+    await navigator.clipboard.writeText(field.value);
     $("status").textContent = t("복사했습니다.", "Copied.");
   } catch {
-    $("prompt").select();
+    field.select();
     $("status").textContent = t(
       "선택한 내용을 복사하세요.",
       "Copy the selected text.",
     );
   }
-};
+}
 $("save").onclick = () => {
   const link = document.createElement("a");
   link.download = "framepair-" + $("output").value + ".txt";

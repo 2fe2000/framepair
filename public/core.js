@@ -293,6 +293,7 @@ export function compose(
 }
 export const collections = {
   all: ["전체", "All"],
+  womenStage: ["여성 무대 의상", "Women’s stagewear"],
   korea: ["한국 컬렉션", "Korea"],
   drama: ["K드라마", "K-drama"],
   pop: ["K팝", "K-pop"],
@@ -305,7 +306,9 @@ export function matchesCollection(row, collection, era) {
     (collection === "all" ||
       (collection === "korea"
         ? !!row.groupName
-        : row.groupName === collection)) &&
+        : collection === "womenStage"
+          ? !!row.womenStage
+          : row.groupName === collection)) &&
     (!era || row.era === era)
   );
 }
