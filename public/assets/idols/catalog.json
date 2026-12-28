@@ -1,5 +1,157 @@
 [
   {
+    "id": "IDOL-072",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 퍼포머 · 흑발 젖은 앞머리 · 댄스곡 마지막 방송",
+    "en": "Fictional adult K-pop idol · Performer · Black wet fringe · Last dance broadcast",
+    "title": {
+      "ko": "퍼포머 · 흑발 젖은 앞머리",
+      "en": "Performer · Black wet fringe"
+    },
+    "scene": {
+      "ko": "댄스곡 마지막 방송",
+      "en": "Last dance broadcast"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-072.webp",
+    "thumb": "/assets/idols/IDOL-072-thumb.webp",
+    "prompt": "Vertical 4:5 portrait of one entirely fictional adult Korean K-pop star of leading actor beauty at a music broadcast. 25 year old extraordinarily handsome male performer with damp black wisps on forehead, tan skin, strong brow, slightly hooded eyes, full lips, one cheek dimple and subtle knowing smile. Crimson stage jacket, golden edge light. Seoul salon styling, elegant professional camera makeup, soft frontal fill with natural eye reflections, sculptural hair backlight, slight asymmetry and tiny real skin imperfections beneath makeup, fine flyaways. Photographed on 105mm telephoto press camera, full crown with margin and shoulders visible, only defocused lights behind, nobody else. No props, microphone, logo, text, beauty filter, CGI or likeness of a real celebrity."
+  },
+  {
+    "id": "IDOL-071",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 보컬 · 애쉬 라벤더 긴 생머리 · 겨울 신곡 무대",
+    "en": "Fictional adult K-pop idol · Vocal · Ash lavender hair · Winter single",
+    "title": {
+      "ko": "보컬 · 애쉬 라벤더 긴 생머리",
+      "en": "Vocal · Ash lavender hair"
+    },
+    "scene": {
+      "ko": "겨울 신곡 무대",
+      "en": "Winter single"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-071.webp",
+    "thumb": "/assets/idols/IDOL-071-thumb.webp",
+    "prompt": "Vertical 4:5 portrait of one entirely fictional adult Korean K-pop star of leading actor beauty at a music broadcast. 24 year old breathtakingly beautiful woman, long straight ash lavender hair tucked behind ears, long almond eyes, elegant cheekbones, relaxed berry lips, crystal ear jewelry and ivory collar, icy silver rim and cobalt bokeh. Seoul salon styling, elegant professional camera makeup, soft frontal fill with natural eye reflections, sculptural hair backlight, slight asymmetry and tiny real skin imperfections beneath makeup, fine flyaways. Photographed on 105mm telephoto press camera, full crown with margin and shoulders visible, only defocused lights behind, nobody else. No props, microphone, logo, text, beauty filter, CGI or likeness of a real celebrity."
+  },
+  {
+    "id": "IDOL-070",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 센터 · 살구빛 가르마 · 팬 미팅 피날레",
+    "en": "Fictional adult K-pop idol · Center · Apricot part · Fan meeting finale",
+    "title": {
+      "ko": "센터 · 살구빛 가르마",
+      "en": "Center · Apricot part"
+    },
+    "scene": {
+      "ko": "팬 미팅 피날레",
+      "en": "Fan meeting finale"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-070.webp",
+    "thumb": "/assets/idols/IDOL-070-thumb.webp",
+    "prompt": "Vertical 4:5 portrait of one entirely fictional adult Korean K-pop star of leading actor beauty at a music broadcast. 23 year old magnetic handsome male idol, soft apricot parted hair with dark roots, expressive large smiling eyes, broad authentic toothy grin and dimples, pale denim collar, rose pink halo. Seoul salon styling, elegant professional camera makeup, soft frontal fill with natural eye reflections, sculptural hair backlight, slight asymmetry and tiny real skin imperfections beneath makeup, fine flyaways. Photographed on 105mm telephoto press camera, full crown with margin and shoulders visible, only defocused lights behind, nobody else. No props, microphone, logo, text, beauty filter, CGI or likeness of a real celebrity."
+  },
+  {
+    "id": "IDOL-069",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 배우 겸 보컬 · 검정 C컬 단발 · 영화 음악회",
+    "en": "Fictional adult K-pop idol · Actor vocalist · Curved bob · Film music gala",
+    "title": {
+      "ko": "배우 겸 보컬 · 검정 C컬 단발",
+      "en": "Actor vocalist · Curved bob"
+    },
+    "scene": {
+      "ko": "영화 음악회",
+      "en": "Film music gala"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-069.webp",
+    "thumb": "/assets/idols/IDOL-069-thumb.webp",
+    "prompt": "Vertical 4:5 portrait of one entirely fictional adult Korean K-pop star of leading actor beauty at a music broadcast. 28 year old luminous actress singer with black chin length curved bob and a long side fringe, gentle oval face, refined cupid bow, quiet smile, tiny mole beside lip. Emerald gown and pearl drops, amber bokeh. Seoul salon styling, elegant professional camera makeup, soft frontal fill with natural eye reflections, sculptural hair backlight, slight asymmetry and tiny real skin imperfections beneath makeup, fine flyaways. Photographed on 105mm telephoto press camera, full crown with margin and shoulders visible, only defocused lights behind, nobody else. No props, microphone, logo, text, beauty filter, CGI or likeness of a real celebrity."
+  },
+  {
+    "id": "IDOL-068",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 댄서 · 청록색 크롭컷 · 댄스 배틀 특집",
+    "en": "Fictional adult K-pop idol · Dancer · Teal crop · Dance battle special",
+    "title": {
+      "ko": "댄서 · 청록색 크롭컷",
+      "en": "Dancer · Teal crop"
+    },
+    "scene": {
+      "ko": "댄스 배틀 특집",
+      "en": "Dance battle special"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-068.webp",
+    "thumb": "/assets/idols/IDOL-068-thumb.webp",
+    "prompt": "Vertical 4:5 portrait of one entirely fictional adult Korean K-pop star of leading actor beauty at a music broadcast. 24 year old extremely handsome male dancer, cropped deep teal textured hair and clean tapered sides, broad jaw and sharp dark eyes with fine silver liner, mouth slightly open, sweat at temples, white jersey, rich purple rim. Seoul salon styling, elegant professional camera makeup, soft frontal fill with natural eye reflections, sculptural hair backlight, slight asymmetry and tiny real skin imperfections beneath makeup, fine flyaways. Photographed on 105mm telephoto press camera, full crown with margin and shoulders visible, only defocused lights behind, nobody else. No props, microphone, logo, text, beauty filter, CGI or likeness of a real celebrity."
+  },
+  {
+    "id": "IDOL-067",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 래퍼 · 금발 로우 포니 · 힙합 유닛 컴백",
+    "en": "Fictional adult K-pop idol · Rap · Blonde low pony · Hip hop comeback",
+    "title": {
+      "ko": "래퍼 · 금발 로우 포니",
+      "en": "Rap · Blonde low pony"
+    },
+    "scene": {
+      "ko": "힙합 유닛 컴백",
+      "en": "Hip hop comeback"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-067.webp",
+    "thumb": "/assets/idols/IDOL-067-thumb.webp",
+    "prompt": "Vertical 4:5 portrait of one entirely fictional adult Korean K-pop star of leading actor beauty at a music broadcast. 25 year old strikingly beautiful female rapper, sleek golden blonde low ponytail, sculpted brows, high cheekbones, tawny skin and a confident smile. Black leather stage collar and silver studs, strong blue backlight. Seoul salon styling, elegant professional camera makeup, soft frontal fill with natural eye reflections, sculptural hair backlight, slight asymmetry and tiny real skin imperfections beneath makeup, fine flyaways. Photographed on 105mm telephoto press camera, full crown with margin and shoulders visible, only defocused lights behind, nobody else. No props, microphone, logo, text, beauty filter, CGI or likeness of a real celebrity."
+  },
+  {
+    "id": "IDOL-066",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 보컬 · 다크 초콜릿 웨이브 · 피아노 라이브",
+    "en": "Fictional adult K-pop idol · Vocal · Dark chocolate waves · Piano live",
+    "title": {
+      "ko": "보컬 · 다크 초콜릿 웨이브",
+      "en": "Vocal · Dark chocolate waves"
+    },
+    "scene": {
+      "ko": "피아노 라이브",
+      "en": "Piano live"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-066.webp",
+    "thumb": "/assets/idols/IDOL-066-thumb.webp",
+    "prompt": "Vertical 4:5 portrait of one entirely fictional adult Korean K-pop star of leading actor beauty at a music broadcast. 26 year old exceptionally handsome male lead singer, soft dark chocolate wavy fringe, deep set sincere eyes, strong high nose, slender chin and a lopsided smile, charcoal velvet lapels and warm brass lights. Seoul salon styling, elegant professional camera makeup, soft frontal fill with natural eye reflections, sculptural hair backlight, slight asymmetry and tiny real skin imperfections beneath makeup, fine flyaways. Photographed on 105mm telephoto press camera, full crown with margin and shoulders visible, only defocused lights behind, nobody else. No props, microphone, logo, text, beauty filter, CGI or likeness of a real celebrity."
+  },
+  {
+    "id": "IDOL-065",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 센터 · 체리 브라운 레이어드 · 봄 스페셜 엔딩",
+    "en": "Fictional adult K-pop idol · Center · Cherry brown layers · Spring special finale",
+    "title": {
+      "ko": "센터 · 체리 브라운 레이어드",
+      "en": "Center · Cherry brown layers"
+    },
+    "scene": {
+      "ko": "봄 스페셜 엔딩",
+      "en": "Spring special finale"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-065.webp",
+    "thumb": "/assets/idols/IDOL-065-thumb.webp",
+    "prompt": "Vertical 4:5 portrait of one entirely fictional adult Korean K-pop star of leading actor beauty at a music broadcast. 24 year old exceptionally pretty female visual center with cherry brown airy layers framing a heart face, delicate bangs, smiling deep brown eyes and peach gloss. Crystal pins on one side, pale satin pink shoulders, violet and coral bokeh. Seoul salon styling, elegant professional camera makeup, soft frontal fill with natural eye reflections, sculptural hair backlight, slight asymmetry and tiny real skin imperfections beneath makeup, fine flyaways. Photographed on 105mm telephoto press camera, full crown with margin and shoulders visible, only defocused lights behind, nobody else. No props, microphone, logo, text, beauty filter, CGI or likeness of a real celebrity."
+  },
+  {
     "id": "IDOL-064",
     "type": "face",
     "idol": true,

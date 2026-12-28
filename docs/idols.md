@@ -6,6 +6,14 @@ All portraits show fictional adults. Select a thumbnail for its individual image
 
 | ID | 얼굴 · Face | 역할 · Role | 장면 · Scene |
 |---|---|---|---|
+| IDOL-072 | [<img src="../public/assets/idols/IDOL-072-thumb.webp" alt="Performer · Black wet fringe" width="160">](../public/assets/idols/IDOL-072.webp) | 퍼포머 · 흑발 젖은 앞머리 / Performer · Black wet fringe | 댄스곡 마지막 방송 / Last dance broadcast |
+| IDOL-071 | [<img src="../public/assets/idols/IDOL-071-thumb.webp" alt="Vocal · Ash lavender hair" width="160">](../public/assets/idols/IDOL-071.webp) | 보컬 · 애쉬 라벤더 긴 생머리 / Vocal · Ash lavender hair | 겨울 신곡 무대 / Winter single |
+| IDOL-070 | [<img src="../public/assets/idols/IDOL-070-thumb.webp" alt="Center · Apricot part" width="160">](../public/assets/idols/IDOL-070.webp) | 센터 · 살구빛 가르마 / Center · Apricot part | 팬 미팅 피날레 / Fan meeting finale |
+| IDOL-069 | [<img src="../public/assets/idols/IDOL-069-thumb.webp" alt="Actor vocalist · Curved bob" width="160">](../public/assets/idols/IDOL-069.webp) | 배우 겸 보컬 · 검정 C컬 단발 / Actor vocalist · Curved bob | 영화 음악회 / Film music gala |
+| IDOL-068 | [<img src="../public/assets/idols/IDOL-068-thumb.webp" alt="Dancer · Teal crop" width="160">](../public/assets/idols/IDOL-068.webp) | 댄서 · 청록색 크롭컷 / Dancer · Teal crop | 댄스 배틀 특집 / Dance battle special |
+| IDOL-067 | [<img src="../public/assets/idols/IDOL-067-thumb.webp" alt="Rap · Blonde low pony" width="160">](../public/assets/idols/IDOL-067.webp) | 래퍼 · 금발 로우 포니 / Rap · Blonde low pony | 힙합 유닛 컴백 / Hip hop comeback |
+| IDOL-066 | [<img src="../public/assets/idols/IDOL-066-thumb.webp" alt="Vocal · Dark chocolate waves" width="160">](../public/assets/idols/IDOL-066.webp) | 보컬 · 다크 초콜릿 웨이브 / Vocal · Dark chocolate waves | 피아노 라이브 / Piano live |
+| IDOL-065 | [<img src="../public/assets/idols/IDOL-065-thumb.webp" alt="Center · Cherry brown layers" width="160">](../public/assets/idols/IDOL-065.webp) | 센터 · 체리 브라운 레이어드 / Center · Cherry brown layers | 봄 스페셜 엔딩 / Spring special finale |
 | IDOL-064 | [<img src="../public/assets/idols/IDOL-064-thumb.webp" alt="Performer · Copper wolf cut" width="160">](../public/assets/idols/IDOL-064.webp) | 퍼포머 · 구릿빛 울프컷 / Performer · Copper wolf cut | 콘서트 솔로 무대 / Solo concert stage |
 | IDOL-063 | [<img src="../public/assets/idols/IDOL-063-thumb.webp" alt="Vocal · Ink black lob" width="160">](../public/assets/idols/IDOL-063.webp) | 보컬 · 잉크 블랙 중단발 / Vocal · Ink black lob | 라디오 공개방송 / Radio concert |
 | IDOL-062 | [<img src="../public/assets/idols/IDOL-062-thumb.webp" alt="Center · Silver comma fringe" width="160">](../public/assets/idols/IDOL-062.webp) | 센터 · 은발 쉼표 앞머리 / Center · Silver comma fringe | 신인상 무대 / Rookie awards |
