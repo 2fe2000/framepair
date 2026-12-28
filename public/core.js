@@ -173,6 +173,10 @@ export function compose(
             ? "Replace clothing with the separate outfit"
             : "Keep the original outfit unless the scene specifies a wardrobe change"),
       };
+  if (refs.some((r) => r.idol))
+    roles.face = ko
+      ? "가상 인물의 눈매와 눈 간격, 얼굴 윤곽, 헤어스타일과 자연스러운 피부 결을 유지한다. 배경과 옷은 새 장면과 의상 지시를 따른다"
+      : "Keep the fictional subject’s eye shape and spacing, facial contours, hair and natural skin texture. Follow the new scene and outfit directions for surroundings and clothing";
   if (grid)
     roles.pose = ko
       ? "관절 위치와 시선만 참고하고 카메라 위치는 칸별 지시를 따른다. 마네킹 재질은 제외한다"

@@ -94,7 +94,7 @@ function gallery() {
     .querySelector("nav")
     .replaceChildren(
       ...types
-        .filter((k) => !offline || ["card", "look", "pose"].includes(k))
+        .filter((k) => rows.some((r) => r.type === k))
         .map((k) => button(name(k), () => tab(k), type === k)),
     );
   const isLook = type === "look";
@@ -109,13 +109,20 @@ function gallery() {
     ...(type === "card"
       ? [
           ["", t("실제 촬영", "Photography")],
+          ["artists", t("K팝 실사진", "K-pop photos")],
+          ["idols", t("가상 아이돌 ↗", "AI idols ↗")],
           ...Array.from(themes, ([id, val]) => [id, val[ui]]),
           ...(offline ? [] : [["legacy", t("외부 카드", "External cards")]]),
         ].map(([key, label]) =>
           button(
             label,
             () => {
+              if (key === "idols") {
+                tab("face");
+                return;
+              }
               theme = key;
+              $("query").value = "";
               limit = 24;
               gallery();
             },
@@ -124,6 +131,29 @@ function gallery() {
         )
       : []),
   );
+  if (type === "face") {
+    const options = [
+      ["", t("가상 아이돌", "AI idols")],
+      ["artists", t("K팝 실사진 ↗", "K-pop photos ↗")],
+    ];
+    if (!offline)
+      options.push(["external", t("외부 인물", "External portraits")]);
+    $("themes").replaceChildren(
+      ...options.map(([key, label]) =>
+        button(
+          label,
+          () => {
+            if (key === "artists") type = "card";
+            theme = key;
+            $("query").value = "";
+            limit = 24;
+            gallery();
+          },
+          key === theme,
+        ),
+      ),
+    );
+  }
   $("collections").replaceChildren(
     ...(isLook
       ? Object.entries(collections).map(([key, labels]) =>
@@ -180,12 +210,16 @@ function gallery() {
   ).filter(
     (x) =>
       (!isLook || !$("fits").checked || x.fit) &&
+      (type !== "face" ||
+        (theme === "external" ? !x.idol : savedOnly || !!x.idol)) &&
       (type !== "card" ||
-        (theme === "legacy"
-          ? !x.cast
-          : theme
-            ? x.cast?.en === theme
-            : savedOnly || !!x.cast)) &&
+        (theme === "artists"
+          ? x.artist
+          : theme === "legacy"
+            ? !x.cast
+            : theme
+              ? x.cast?.en === theme
+              : savedOnly || !!x.cast)) &&
       (!savedOnly || saved.has(x.id)),
   );
   $("count").textContent =
@@ -240,10 +274,12 @@ function gallery() {
           x[ui],
       );
       heart.setAttribute("aria-pressed", saved.has(x.id));
-      if (x.cast) {
+      if (x.cast || x.idol) {
         b.classList.add("portrait");
         const meta = document.createElement("small");
-        meta.textContent = x.cast[ui] + " · " + x.year;
+        meta.textContent = x.idol
+          ? "AI · " + x.scene[ui]
+          : x.cast[ui] + " · " + x.year;
         b.append(meta);
       }
       tile.append(b, heart);
@@ -272,8 +308,13 @@ function studio() {
     }
   }
   const photo = chosen.card?.credit;
-  $("credit").hidden = !photo;
+  $("credit").hidden = !photo && !chosen.face?.idol;
   $("credit").replaceChildren();
+  if (chosen.face?.idol)
+    $("credit").textContent =
+      chosen.face.id +
+      " · " +
+      t("AI로 만든 가상 성인", "AI-generated fictional adult");
   if (photo) {
     for (const [url, title] of [
       [photo.source, photo.author],
@@ -300,7 +341,6 @@ function studio() {
       if (!x) {
         box.append(
           button("+ " + name(k), () => {
-            if (offline && k === "face") return $("file").click();
             tab(k);
             $("library").scrollIntoView();
           }),

@@ -23,6 +23,14 @@ try {
     assert.match(await page.inputValue("#prompt"), /headlights/);
     await click("#language");
     await click("#reset");
+    await page.locator("#themes button").getByText("K팝 실사진").click();
+    assert.equal(await page.locator("#grid article").count(), 7);
+    await page.locator("#themes button").getByText("가상 아이돌").click();
+    await click("#grid article > button:first-child");
+    assert.match(await page.inputValue("#prompt"), /가상 인물/);
+    await page.screenshot({ path: "/tmp/idols-" + width + ".png" });
+    await click("#reset");
+    await click("nav button:nth-child(4)");
     await click("#grid article > button:first-child");
     assert.equal(await page.locator("#credit a").count(), 2);
     await click(".heart");

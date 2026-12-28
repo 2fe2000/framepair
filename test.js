@@ -14,9 +14,10 @@ import {
 const rows = JSON.parse(readFileSync("public/catalog.json"));
 const korean = JSON.parse(readFileSync("public/assets/korea/catalog.json"));
 const count = korean.length;
+const idols = JSON.parse(readFileSync("public/assets/idols/catalog.json"));
 const cast = JSON.parse(readFileSync("public/assets/cast/catalog.json"));
 test("Every entry has Korean and English instructions", () => {
-  assert.equal(rows.length, 8807 + count + cast.length);
+  assert.equal(rows.length, 8807 + count + cast.length + idols.length);
   for (const r of rows) {
     const ko = compose([r], "ko")[0],
       en = compose([r], "en")[0];
@@ -136,7 +137,10 @@ test("Full file inventory and pair prompts", () => {
       .filter((u) => u.startsWith("https://ai-pose-gallery.anhao.app/")),
   );
   assert.equal(urls.size, 13568);
-  assert.equal(rows.filter((r) => !r.adult).length, 5793 + count + cast.length);
+  assert.equal(
+    rows.filter((r) => !r.adult).length,
+    5793 + count + cast.length + idols.length,
+  );
   assert.equal(rows.filter((r) => r.depth).length, 2383);
   assert.equal(rows.flatMap((r) => r.views || []).length, 1889);
   for (const r of rows.filter((r) => r.pair)) {
@@ -151,7 +155,7 @@ test("Every bundled image has a local WebP file", () => {
       .flatMap((x) => [x.url, x.thumb, x.fit].filter(Boolean))
       .filter((x) => x.startsWith("/assets/")),
   );
-  assert.equal(urls.size, 10000 + 2 * (count + cast.length));
+  assert.equal(urls.size, 10000 + 2 * (count + cast.length + idols.length));
   for (const url of urls)
     assert.equal(
       readFileSync("public" + url).toString("ascii", 8, 12),
@@ -236,6 +240,33 @@ test("Scene presets work without attachments in both languages", () => {
         compose([cast[0]], lang, style, brief)[0],
         /신원을 복제하지|without copying/,
       );
+    }
+  }
+});
+test("Fictional idols and artist photos have separate roles", () => {
+  assert.ok(idols.length >= 8);
+  assert.equal(new Set(idols.map((x) => x.id)).size, idols.length);
+  assert.equal(search(rows, "card", "K팝").filter((x) => x.artist).length, 7);
+  for (const lang of ["ko", "en"]) {
+    const found = search(
+      rows,
+      "face",
+      lang === "ko" ? "가상 아이돌" : "fictional idol",
+    ).filter((x) => x.idol);
+    assert.equal(found.length, idols.length);
+    for (const x of found) {
+      assert.ok(x.title[lang] && x.scene[lang]);
+      for (const file of [x.url, x.thumb])
+        assert.equal(
+          readFileSync("public" + file).toString("ascii", 8, 12),
+          "WEBP",
+        );
+      const [sheet] = compose([x, korean[0]], lang, 6, "", false, "2x2");
+      assert.match(
+        sheet,
+        lang === "ko" ? /가상 인물의 눈매/ : /fictional subject/,
+      );
+      assert.ok(sheet.includes(korean[0][lang]));
     }
   }
 });
