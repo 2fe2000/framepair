@@ -6,7 +6,7 @@
 
 <a href="docs/idols.md"><img src="public/assets/idols/IDOL-101-thumb.webp" width="24%" alt="AI idol 101"> <img src="public/assets/idols/IDOL-102-thumb.webp" width="24%" alt="AI idol 102"> <img src="public/assets/idols/IDOL-100-thumb.webp" width="24%" alt="AI idol 100"> <img src="public/assets/idols/IDOL-099-thumb.webp" width="24%" alt="AI idol 099"></a>
 
-[홀리데이 화보 두 컷과 생성 원문 · Holiday portraits and prompts](docs/holiday.md)
+[홀리데이 화보 세 컷과 생성 원문 · Holiday portraits and prompts](docs/holiday.md)
 
 [IDOL-021 · 레드 벨벳과 펄 화이트 화보 및 프롬프트 / Two stage portraits and prompts](docs/IDOL-021.md)
 
@@ -109,7 +109,7 @@ Independent implementation using [Anhao’s pinned data](https://github.com/anha
 
 The MIT license covers software. [Photographs and thumbnails retain individual Creative Commons licenses](docs/cast/README.md). Image rights remain with their creators including [ギア](https://x.com/giaaibusi), [CharaDB](https://github.com/taki-ttt/charadb/blob/main/LICENSE), Shisei and [Anhao](https://github.com/anhao/ai-pose-gallery-zh). Bundled images include 494 AI-generated Framepair outfits, ten AI try-on examples and [Shisei CC0 images](https://github.com/wquguru/shisei/tree/4ad9e43c96dafbeec74b453a58b83e3708aa617d/images) with [license](public/assets/shisei/LICENSE-images) and [notice](public/assets/shisei/NOTICE). The CC0 dedication excludes third-party pose names and categories. Full mode requests additional thumbnails from third-party hosts. Do not redistribute external images or mirror the galleries. See the [pose](https://ai-pose-gallery.pages.dev/), [outfit](https://ai-costume-gallery.pages.dev/) and [portrait](https://ai-portrait-gallery.pages.dev/) terms. Availability may change. Respect upstream terms and portrait rights. Do not resell the gallery.
 
-전체 모드 9,406건 중 기본 6,392건이 보입니다. 성인용 포함에 체크하고 성인임을 확인하면 모든 분류가 표시됩니다. 앱이 참조하는 로컬 WebP 11,234개는 촬영 사진과 가상 아이돌, 생성 의상, Shisei 이미지로 구성되며 썸네일과 깊이 지도, 입체 모형도 포함합니다. 포즈나 시대복을 선택하면 작업실에서 깊이 지도나 각도를 변경할 수 있습니다. 성인용 필터는 표시 설정이며 접근을 차단하지 않습니다. 모든 사진을 개별 검수하지는 않았습니다. 한국어는 태그와 동작 설명을 조합하고 영어는 원본 영문 제목을 사용하므로 세부 표현은 다릅니다. 전체 모드에서 추가 자료는 외부 출처에 요청합니다. MIT는 소프트웨어에 적용되며 이미지별 권리는 원작자에게 있습니다. 원본의 이용 조건을 지키고 갤러리를 재판매하지 마세요.
+전체 모드 9,406건 중 기본 6,392건이 보입니다. 성인용 포함에 체크하고 성인임을 확인하면 모든 분류가 표시됩니다. 앱이 참조하는 로컬 WebP 11,236개는 촬영 사진과 가상 아이돌, 생성 의상, Shisei 이미지로 구성되며 썸네일과 깊이 지도, 입체 모형도 포함합니다. 포즈나 시대복을 선택하면 작업실에서 깊이 지도나 각도를 변경할 수 있습니다. 성인용 필터는 표시 설정이며 접근을 차단하지 않습니다. 모든 사진을 개별 검수하지는 않았습니다. 한국어는 태그와 동작 설명을 조합하고 영어는 원본 영문 제목을 사용하므로 세부 표현은 다릅니다. 전체 모드에서 추가 자료는 외부 출처에 요청합니다. MIT는 소프트웨어에 적용되며 이미지별 권리는 원작자에게 있습니다. 원본의 이용 조건을 지키고 갤러리를 재판매하지 마세요.
 
 ## Tests
 

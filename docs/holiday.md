@@ -4,6 +4,21 @@ AI로 만든 가상 성인 두 명의 화보입니다. 사진을 누르면 원�
 
 Two fictional adult performers. Open each photograph for the full image.
 
+## IDOL-101 · 가로 스냅 / Landscape candid
+
+[![가로 스냅](../public/assets/idols/IDOL-101-room-thumb.webp)](../public/assets/idols/IDOL-101-room.webp)
+
+아래 [IDOL-101 세로 사진](../public/assets/idols/IDOL-101.webp)을 참조 이미지로 사용했습니다. Attach the original vertical IDOL-101 portrait when using this prompt.
+
+<details>
+<summary>생성 원문 · Original prompt</summary>
+
+```text
+New photograph of the same fictional adult 26 year old Korean woman from the supplied character reference, a completely different moment. Wide landscape 16:9 casual indoor frame, a still from a friend's handheld phone video of a holiday costume fitting. The camera is at her seated eye height from about 1.5m away. Center her seated on the edge of a light pink upholstered bench. Top of head to upper thighs only, face fully visible, ample plain blush wall either side. A plain glowing floor lamp with pinhole shade to frame LEFT beside a white door, soft cool daylight diffusing across from frame right, no tree, no holiday set dressing or window beam patterns. She has just glanced off to viewer's right at a friend, chin gently tucked, head slightly tilted, eyes looking sideways, both eyes open, a small spontaneous shy asymmetric smile showing just the edges of her front teeth. Not laughing out loud. Pretty, delicate adult features, natural pink lips, expressive almond eyes, fine straight wispy black bangs, sleek low ponytail behind her right shoulder, small red festive bow headband. Light everyday makeup, unfiltered realistic skin, some natural redness on cheeks and around nose, tiny stray hairs and subtle eyelid folds. Shoulders at ease slightly inward, forearms resting near each other on her lap, sitting upright with slight forward lean. Naturally curvy full bust and clearly tailored waist. Deep red velvet mini dress with wide red straps, low broad gently curved neckline with a thick fluffy continuous straight band of ivory faux fur, visible cleavage, securely opaque lined bodice with vertical seams, flared short layered velvet ruffles spreading out to sides on seat, white stockings. Natural anatomy. Soft low contrast rosy color cast from walls, no studio key or rim, modest phone sensor softness, natural shadow under chin. No portrait blur, no retouched glam, no microcontrast enhancement, no painted pore texture, no glossy plastic doll face, no stretched proportions, no typography.
+```
+
+</details>
+
 ## IDOL-101 · 센터 · 홀리데이 리본 / Center · Holiday ribbon
 
 [![Center · Holiday ribbon](../public/assets/idols/IDOL-101-thumb.webp)](../public/assets/idols/IDOL-101.webp)

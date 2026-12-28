@@ -310,11 +310,14 @@ function gallery() {
             (x.frame === "full"
               ? t("전신", "Full length")
               : x.frame === "three"
-                ? t("반신", "¾ length")
+                ? x.wide
+                  ? t("가로 스냅", "Landscape candid")
+                  : t("반신", "¾ length")
                 : x.scene[ui])
           : x.cast[ui] + " · " + x.year;
         b.append(meta);
       }
+      if (x.idol && x.wide) tile.classList.add("widePortrait");
       tile.append(b, heart);
       if (x.idol) {
         const open = button("⤢", () =>
@@ -473,7 +476,9 @@ function studio() {
                   ? t("선화", "Line art")
                   : t("기본 포즈", "Mannequin")
                 : x.idol
-                  ? t("얼굴 원본", "Face original")
+                  ? original.frame === "three"
+                    ? t("세로 원본", "Vertical original")
+                    : t("얼굴 원본", "Face original")
                   : t("기본 의상", "Default outfit"),
             () => pick(v),
             x.id === v.id,

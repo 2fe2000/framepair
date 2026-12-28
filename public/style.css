@@ -835,3 +835,10 @@ aside {
   margin-bottom: 6px;
   font-size: 13px;
 }
+
+#grid.idols .widePortrait {
+  grid-column: span 2;
+}
+#grid.idols .widePortrait .figure img {
+  aspect-ratio: 16/9;
+}

@@ -30,7 +30,9 @@ try {
     const checkOriginal = async (rows) => {
       await click("#sources summary");
       const id = (await page.innerText("#sources summary")).split(" ")[0];
-      const source = rows.find((x) => x.id === id).prompt;
+      const source = rows
+        .flatMap((x) => [x, ...(x.views || [])])
+        .find((x) => x.id === id).prompt;
       assert.equal(await page.inputValue("#sources textarea"), source);
       await click("#sources button");
       assert.equal(
@@ -43,6 +45,24 @@ try {
     await checkOriginal(
       JSON.parse(readFileSync("public/assets/idols/catalog.json")),
     );
+    await page.fill("#query", "IDOL-101");
+    await click("#grid .widePortrait .figure");
+    for (const [label, suffix] of [
+      ["세로 원본", ""],
+      ["가로 스냅", "-room"],
+    ]) {
+      await page.locator("#variants button").getByText(label).click();
+      assert.equal(
+        await page.locator("#slots a").first().getAttribute("href"),
+        "/assets/idols/IDOL-101" + suffix + ".webp",
+      );
+    }
+    assert.ok(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    );
+    await click("#reset");
     await page.fill("#query", "IDOL-021");
     await click("#grid .portrait");
     for (const [label, suffix] of [
