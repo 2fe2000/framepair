@@ -6,6 +6,14 @@ All portraits show fictional adults. Select a thumbnail for its individual image
 
 | ID | 얼굴 · Face | 역할 · Role | 장면 · Scene |
 |---|---|---|---|
+| IDOL-064 | [<img src="../public/assets/idols/IDOL-064-thumb.webp" alt="Performer · Copper wolf cut" width="160">](../public/assets/idols/IDOL-064.webp) | 퍼포머 · 구릿빛 울프컷 / Performer · Copper wolf cut | 콘서트 솔로 무대 / Solo concert stage |
+| IDOL-063 | [<img src="../public/assets/idols/IDOL-063-thumb.webp" alt="Vocal · Ink black lob" width="160">](../public/assets/idols/IDOL-063.webp) | 보컬 · 잉크 블랙 중단발 / Vocal · Ink black lob | 라디오 공개방송 / Radio concert |
+| IDOL-062 | [<img src="../public/assets/idols/IDOL-062-thumb.webp" alt="Center · Silver comma fringe" width="160">](../public/assets/idols/IDOL-062.webp) | 센터 · 은발 쉼표 앞머리 / Center · Silver comma fringe | 신인상 무대 / Rookie awards |
+| IDOL-061 | [<img src="../public/assets/idols/IDOL-061-thumb.webp" alt="Dancer · Plum high pony" width="160">](../public/assets/idols/IDOL-061.webp) | 댄서 · 자주색 하이 포니 / Dancer · Plum high pony | 야외 특설 무대 / Open air special |
+| IDOL-060 | [<img src="../public/assets/idols/IDOL-060-thumb.webp" alt="Actor vocalist · Sandy curls" width="160">](../public/assets/idols/IDOL-060.webp) | 배우 겸 보컬 · 샌드 브라운 컬 / Actor vocalist · Sandy curls | 드라마 시상식 / Drama awards |
+| IDOL-059 | [<img src="../public/assets/idols/IDOL-059-thumb.webp" alt="Vocal · Chestnut braid" width="160">](../public/assets/idols/IDOL-059.webp) | 보컬 · 밤색 땋은 머리 / Vocal · Chestnut braid | 어쿠스틱 특집 / Acoustic special |
+| IDOL-058 | [<img src="../public/assets/idols/IDOL-058-thumb.webp" alt="Rapper · Black quiff" width="160">](../public/assets/idols/IDOL-058.webp) | 래퍼 · 흑발 리젠트컷 / Rapper · Black quiff | 힙합 페스티벌 / Hip hop festival |
+| IDOL-057 | [<img src="../public/assets/idols/IDOL-057-thumb.webp" alt="Center · Rose beige waves" width="160">](../public/assets/idols/IDOL-057.webp) | 센터 · 로즈 베이지 긴 웨이브 / Center · Rose beige waves | 여름 음악 방송 / Summer music show |
 | IDOL-056 | [<img src="../public/assets/idols/IDOL-056-thumb.webp" alt="Dancer · Ash olive layers" width="160">](../public/assets/idols/IDOL-056.webp) | 댄서 · 애쉬 올리브 레이어드 / Dancer · Ash olive layers | 댄스 페스티벌 / Dance festival |
 | IDOL-055 | [<img src="../public/assets/idols/IDOL-055-thumb.webp" alt="Actor vocalist · Mocha bob" width="160">](../public/assets/idols/IDOL-055.webp) | 배우 겸 보컬 · 모카색 단발 / Actor vocalist · Mocha bob | 드라마 삽입곡 라이브 / Drama soundtrack live |
 | IDOL-054 | [<img src="../public/assets/idols/IDOL-054-thumb.webp" alt="Rapper · Garnet part" width="160">](../public/assets/idols/IDOL-054.webp) | 래퍼 · 다크 레드 가르마 / Rapper · Garnet part | 심야 음악 방송 / Late show |
