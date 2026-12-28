@@ -68,3 +68,11 @@ Each try-on was generated with a single outfit reference and the saved Framepair
 - **KR-057–064** 현대 생활한복의 변형입니다. 모시 반소매, 누비 배자, 두루마기, 데님 소재에 맞춰 길이를 다르게 구성했습니다. These designs adapt traditional construction to modern summer, office and winter wear.
 - **KR-065–072** 목수, 공예가, 떡집 조리사, 정비사, 농부, 건축사, 공연 스태프, 파티시에를 위한 장면용 작업복입니다. Each fictional profession has its own pocket placement, layered workwear or apron length.
 - **KR-073–080** 각기 다른 시기의 서울 일상복을 골목, 야구장, 산책길과 음반점에 맞춰 구성했습니다. These city looks contrast 1980s tailoring with contemporary sportswear and street fashion.
+
+### KR-081–120 · 장면과 옷감 / Scenes and fabrics
+
+- **081–088 동네의 하루 / Neighborhood Stories** — 위 드라마 의상 분석을 참고해 다방 주인의 레이스 칼라와 새벽 경매사의 방수 바지처럼 인물의 일과가 보이는 옷을 구성했습니다.
+- **089–096 무대의 박자 / Stage Rhythms** — SSENSE 스타일리스트 인터뷰를 바탕으로 스윙 댄스의 새틴, 야간 안무의 반사띠, 현악 세션의 벨벳을 골랐습니다.
+- **097–104 계절의 한복 / Hanbok through the Seasons** — 석주선기념박물관 복식 자료를 참고한 현대 창작복입니다. 다례복 치마에 나타난 목련 무늬를 한영 설명에 반영했습니다.
+- **105–112 일하는 손 / Working Hands** — 한지 공방의 긴 방수 앞치마와 남대문 수선사의 짧은 허리 앞치마 등 작업 동작에 맞춰 상상한 촬영용 의상입니다.
+- **113–120 서울의 주말 / Seoul Weekends** — 위 한국민족문화대백과사전의 시대별 바지 자료를 참고해 1970년대 명동부터 2020년대 뚝섬까지 일상복의 기장과 신발을 달리했습니다.
