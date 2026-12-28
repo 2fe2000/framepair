@@ -7,6 +7,7 @@ import {
   resolveRef,
   variants,
   compose,
+  scenes,
   search,
   suggest,
 } from "./public/core.js";
@@ -64,6 +65,13 @@ test("Real MCP stdio search and compose", async () => {
     });
     assert.equal(b.images[0], a.items[0].url);
     assert.equal(b.prompts.length, 6);
+    const textOnly = await call("compose", {
+      ids: [],
+      lang: "ko",
+      brief: scenes[0][3],
+    });
+    assert.deepEqual(textOnly.images, []);
+    assert.match(textOnly.prompts[0], /휴대폰/);
     const c = await call("compose", {
       ids: [cast[0].id],
       lang: "en",
@@ -208,5 +216,26 @@ test("Bilingual contact sheets keep single prompt and separate casting from iden
     const [p] = compose([cast[0]], lang, 5, "", false, "cast");
     assert.match(p, /서로 다른|four different/);
     assert.doesNotMatch(p, /Preserve facial|비대칭/);
+  }
+});
+
+test("Scene presets work without attachments in both languages", () => {
+  assert.throws(() => compose([], "ko", 6, "   "));
+  for (const [style, , , ko, en] of scenes) {
+    for (const [lang, brief] of [
+      ["ko", ko],
+      ["en", en],
+    ]) {
+      const [text] = compose([], lang, style, brief);
+      assert.ok(text.includes(brief));
+      assert.doesNotMatch(text, /참고 이미지|reference/i);
+      if (lang === "en") assert.doesNotMatch(text, /[가-힣]/);
+      const [grid] = compose([], lang, style, brief, false, "2x2");
+      assert.equal(grid.match(/^\d+\. /gm).length, 4);
+      assert.match(
+        compose([cast[0]], lang, style, brief)[0],
+        /신원을 복제하지|without copying/,
+      );
+    }
   }
 });

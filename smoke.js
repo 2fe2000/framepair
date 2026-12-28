@@ -13,6 +13,16 @@ try {
     page.on("pageerror", (err) => console.error(err));
     await page.goto("http://127.0.0.1:4317");
     const click = (s) => page.locator(s).first().click();
+    await click("#scenes button");
+    assert.match(await page.inputValue("#prompt"), /젓가락/);
+    assert.ok(await page.isDisabled("#generate"));
+    assert.ok(await page.isEnabled("#copy"));
+    await click("#language");
+    assert.match(await page.inputValue("#prompt"), /chopsticks/);
+    await click("#scenes button:nth-child(2)");
+    assert.match(await page.inputValue("#prompt"), /headlights/);
+    await click("#language");
+    await click("#reset");
     await click("#grid article > button:first-child");
     assert.equal(await page.locator("#credit a").count(), 2);
     await click(".heart");

@@ -1,12 +1,16 @@
 # Framepair
 
-[English](#english) · [원본 프로젝트](https://github.com/anhao/ai-pose-gallery-zh)
+[English](#english)
 
 한 컷부터 3×3 격자까지. 인물, 의상, 포즈를 조합해 한국어와 영어 이미지 프롬프트를 만드는 로컬 웹 앱입니다. 캐릭터 카드는 인물 대신 선택할 수 있습니다.
 
 [![Field jacket](public/assets/originals/FP-001-thumb.webp)](public/assets/originals/FP-001.webp) [![Tweed](public/assets/originals/FP-003-thumb.webp)](public/assets/originals/FP-003.webp) [![Hanbok](public/assets/originals/FP-006-thumb.webp)](public/assets/originals/FP-006.webp)
 
 [Framepair Originals · 새 의상 6세트와 생성 프롬프트](public/assets/originals/catalog.json)
+
+작업실에서 **분식집 · 막차 · 생일**을 누르면 한영 장면과 촬영 방식이 함께 설정됩니다. 사진 없이도 장면을 입력해 프롬프트를 복사하거나 저장할 수 있습니다. 앱에서 유료로 생성하려면 참고 사진이 필요합니다.
+
+Choose **Lunch, Last bus or Birthday** to load a bilingual scene with its camera directions. You can copy and export text-only prompts. In-app paid rendering requires an image reference.
 
 ## 실제 촬영 레퍼런스 · Photography
 
@@ -71,7 +75,7 @@ After setup, add this local stdio server to your client. Replace the path with y
 ```
 
 - `search` — type: face / look / pose / card, query: Korean or English, optional offset.
-- `compose` — ids in attachment order, lang: ko / en, style: 0–5, brief in the output language, six: true / false. For a single sheet set six to false and layout to `2x2`, `3x2`, `3x3` or `cast` (four identities). Returns image URLs and prompts. No paid calls.
+- `compose` — ids in attachment order (use [] with a scene brief for a text-only prompt), lang: ko / en, style: 0–8, brief in the output language, six: true / false. For a single sheet set six to false and layout to `2x2`, `3x2`, `3x3` or `cast` (four identities). Returns image URLs and prompts. No paid calls.
 
 ## Scope & attribution / 출처와 범위
 

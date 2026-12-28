@@ -18,3 +18,19 @@ The default character gallery contains sourced photographs. Synthetic casting dr
 - [Pinterest 보드](https://help.pinterest.com/en/business/article/create-a-board)의 수집 흐름과 [미리캔버스 편집 도구](https://help.miricanvas.com/hc/ko/articles/360021768372)의 탐색·편집 분리를 반영했습니다. 하트로 브라우저에 카드 ID를 저장하고, 선택한 이미지와 출력 설정은 작업실에 유지합니다. 성인용 표시 여부는 저장함과 별도로 세션마다 확인합니다.
 
 These are design references. The app composes text and reference order locally. It does not run the research models or enforce biometric identity. No images from the example projects or design services are bundled.
+
+## 생활 사진 프롬프트 · Everyday photography
+
+[X의 휴대폰 셀카 사례 모음](https://x.com/i/trending/2050156762754654367)에서는 흔들림과 어색한 각도를 강조해도 비슷한 얼굴이 반복됐습니다. [Aqsa의 여행 사진](https://x.com/Aqsahere_/status/2097693634569396706)과 [TSUBAKI의 실내 사진](https://x.com/AI__TSUBAKI/status/2097448516322988041)은 [공개 아카이브](https://github.com/opensource-works/awesome-gpt-image-prompts)에서 프롬프트와 예시 이미지를 대조했습니다. 여행 사진의 난간에 기댄 동작, 실내 사진의 휴대폰과 유리벽 사이 거리처럼 촬영 위치와 물체의 관계를 먼저 정했습니다.
+
+| 장면 | 촬영 지시 | 확인할 부분 |
+|---|---|---|
+| 분식집 · Lunch | 친구가 맞은편 자리에서 휴대폰 1배로 찍습니다. | 얼굴뿐 아니라 물컵과 뒤편 주방까지 같은 공간의 빛을 받는지 봅니다. |
+| 막차 · Last bus | 옆에서 버스가 오는 쪽으로 몸을 내미는 순간을 담습니다. | 형광등과 가로등이 섞인 곳에서 어두운 면이 남는지 봅니다. |
+| 생일 · Birthday | 가까운 거리에서 내장 플래시를 씁니다. | 가까운 포장지와 먼 벽의 밝기가 다르고 그림자 방향이 맞는지 봅니다. |
+
+분식집은 같은 한국어 장면에 기존 자연광 지시와 휴대폰 지시를 각각 적용했습니다. 후자에서 주변 공간이 더 잘 보였고 조명이 덜 연출된 느낌이었습니다. 동일 시드를 고정하지 않은 소수의 시각 비교입니다. 생일 예시는 한영 문장과 출력 형식만 확인했습니다.
+
+The scene buttons set both the brief and the shooting style. Use a specific interrupted action, where the photographer stands and what lights the room. Keep personal edits in each language separate. The comparison is qualitative and does not establish a success rate.
+
+영문 막차 예시는 첫 시안의 강한 명암을 보고 플라스틱 벤치, 노선도, 편의점 형광등을 구체적으로 적었습니다. 두 번째 시안에서 정류장의 구조와 주변광이 더 분명하게 보였습니다. 장면과 촬영 지시가 함께 달라져 개별 문구의 효과를 분리할 수는 없습니다.

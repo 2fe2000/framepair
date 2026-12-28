@@ -5,6 +5,7 @@ import {
   types,
   compose,
   styles,
+  scenes,
   search,
   suggest,
 } from "./core.js";
@@ -369,16 +370,17 @@ function studio() {
       ? "장소나 분위기 추가 · 예) 비가 갠 서울 거리"
       : "Add a scene or mood, e.g. Seoul after rain";
   $("brief").value = briefs[lang];
-  prompts = refs().length
-    ? compose(
-        refs(),
-        lang,
-        +$("style").value,
-        briefs[lang],
-        $("six").checked,
-        $("layout").value,
-      )
-    : [];
+  prompts =
+    refs().length || briefs[lang].trim()
+      ? compose(
+          refs(),
+          lang,
+          +$("style").value,
+          briefs[lang],
+          $("six").checked,
+          $("layout").value,
+        )
+      : [];
   if (shot >= prompts.length) shot = 0;
   $("shots").replaceChildren(
     ...(prompts.length > 1
@@ -409,18 +411,23 @@ function studio() {
           );
   $("jump").textContent = t("작업실", "Studio") + " · " + refs().length + " ↓";
   $("copy").disabled = $("save").disabled = !prompts.length;
-  $("generate").disabled = !enabled || !prompts.length || busy;
-  $("hint").textContent =
-    t(
-      "원본은 위 썸네일을 클릭하세요. 다른 생성 도구에서는 선택한 순서대로 이미지를 첨부하세요.",
-      "Click thumbnails for originals. In other generators attach the images in the order shown.",
-    ) +
-    (enabled
-      ? ""
-      : t(
-          " 이미지 생성은 서버에 OPENAI_API_KEY가 필요합니다.",
-          " Set OPENAI_API_KEY on the server to enable rendering.",
-        ));
+  $("generate").disabled =
+    !enabled || !refs().length || !prompts.length || busy;
+  $("hint").textContent = !refs().length
+    ? t(
+        "장면만으로도 프롬프트를 복사할 수 있습니다. 앱 내 유료 생성에는 참고 사진이 필요합니다.",
+        "Copy a scene prompt without images. Paid rendering here requires a reference.",
+      )
+    : t(
+        "원본은 위 썸네일을 클릭하세요. 다른 생성 도구에서는 선택한 순서대로 이미지를 첨부하세요.",
+        "Click thumbnails for originals. In other generators attach the images in the order shown.",
+      ) +
+      (enabled
+        ? ""
+        : t(
+            " 이미지 생성은 서버에 OPENAI_API_KEY가 필요합니다.",
+            " Set OPENAI_API_KEY on the server to enable rendering.",
+          ));
 }
 function render() {
   document.documentElement.lang = ui;
@@ -468,14 +475,42 @@ function render() {
     ].map(([v, k, e]) => new Option(t(k, e), v)),
   );
   $("layout").value = layout;
-  const s = $("style").value || 0;
+  $("scenes").replaceChildren(
+    ...scenes.map(([style, ko, en, k, e]) =>
+      button(t(ko, en), () => {
+        const lang = $("output").value;
+        const isPreset = (l) =>
+          scenes.some((x) => x[l === "ko" ? 3 : 4] === briefs[l]);
+        if (
+          briefs[lang].trim() &&
+          !isPreset(lang) &&
+          !confirm(
+            t(
+              "작성한 장면을 예시로 교체할까요?",
+              "Replace your scene with this example?",
+            ),
+          )
+        )
+          return;
+        for (const [l, value] of [
+          ["ko", k],
+          ["en", e],
+        ])
+          if (l === lang || !briefs[l].trim() || isPreset(l)) briefs[l] = value;
+        $("style").value = style;
+        shot = 0;
+        studio();
+      }),
+    ),
+  );
+  const s = $("style").value || 6;
   $("style").replaceChildren(
     ...styles.map(([ko, en], i) => new Option(t(ko, en), i)),
   );
   $("style").value = s;
   $("prompt").placeholder = t(
-    "왼쪽에서 참고 이미지를 선택하세요.",
-    "Choose a reference to start.",
+    "장면 예시를 누르거나 사진을 선택하세요.",
+    "Choose a scene or a reference.",
   );
   gallery();
   studio();
@@ -555,7 +590,7 @@ $("reset").onclick = () => {
   chosen = {};
   briefs.ko = briefs.en = "";
   $("file").value = "";
-  $("style").value = 0;
+  $("style").value = 6;
   $("layout").value = "single";
   $("six").checked = false;
   $("status").textContent = "";

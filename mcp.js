@@ -48,15 +48,15 @@ server.registerTool(
   "compose",
   {
     description:
-      "Compose one or six prompts. Attach images in returned order. 인물과 캐릭터는 하나만 선택. Style 0 daylight, 1 fashion, 2 film, 3 illustration, 4 documentary, 5 cinema. Grid layout returns a single prompt and requires six=false.",
+      "Compose one or six prompts. Attach images in returned order. 인물과 캐릭터는 하나만 선택. Style 0 daylight, 1 fashion, 2 film, 3 illustration, 4 documentary, 5 cinema, 6 everyday phone, 7 street at night, 8 indoor flash. Use empty ids with a nonempty brief for text-only prompts. Grid layout returns a single prompt and requires six=false.",
     inputSchema: {
       includeMature: z
         .boolean()
         .default(false)
         .describe("Only for adults who explicitly request mature content"),
-      ids: z.array(z.string()).min(1).max(3),
+      ids: z.array(z.string()).max(3),
       lang: z.enum(["ko", "en"]),
-      style: z.number().int().min(0).max(5).default(0),
+      style: z.number().int().min(0).max(8).default(6),
       brief: z.string().default(""),
       layout: z.enum(["single", "2x2", "3x2", "3x3", "cast"]).default("single"),
       six: z.boolean().default(false),

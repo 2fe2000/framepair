@@ -668,3 +668,15 @@ aside {
     margin: 0;
   }
 }
+
+#scenes {
+  display: flex;
+  gap: 6px;
+  margin: 8px 0 0;
+}
+#scenes button {
+  font-size: 13px;
+  padding: 7px 12px;
+  border-radius: 24px;
+  background: var(--fog);
+}
