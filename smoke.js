@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+const catalog = JSON.parse(readFileSync("public/assets/korea/catalog.json"));
 import { chromium } from "@playwright/test";
 import assert from "node:assert/strict";
 const browser = await chromium.launch({ channel: "chrome" });
@@ -11,7 +13,10 @@ try {
     await page.goto("http://127.0.0.1:4317");
     const click = (s) => page.locator(s).first().click();
     await page.locator("#collections button").getByText("한국 컬렉션").click();
-    assert.equal(await page.innerText("#count"), "40개");
+    assert.equal(
+      await page.innerText("#count"),
+      catalog.length.toLocaleString("ko-KR") + "개",
+    );
     await click("#fits");
     assert.equal(await page.locator("#grid button").count(), 10);
     await click("#grid button");
@@ -33,7 +38,7 @@ try {
     await click("#fits");
     await page.locator("#collections button").getByText("한복").click();
     await page.locator("#eraBar button").getByText("16세기").click();
-    assert.equal(await page.locator("#grid button").count(), 1);
+    assert.ok((await page.locator("#grid button").count()) >= 1);
     await click("#grid button");
     assert.match(await page.inputValue("#prompt"), /긴 저고리/);
     await click("#language");

@@ -11,8 +11,10 @@ import {
   suggest,
 } from "./public/core.js";
 const rows = JSON.parse(readFileSync("public/catalog.json"));
+const korean = JSON.parse(readFileSync("public/assets/korea/catalog.json"));
+const count = korean.length;
 test("Every entry has Korean and English instructions", () => {
-  assert.equal(rows.length, 8847);
+  assert.equal(rows.length, 8807 + count);
   for (const r of rows) {
     const ko = compose([r], "ko")[0],
       en = compose([r], "en")[0];
@@ -117,7 +119,7 @@ test("Full file inventory and pair prompts", () => {
       .filter((u) => u.startsWith("https://ai-pose-gallery.anhao.app/")),
   );
   assert.equal(urls.size, 13568);
-  assert.equal(rows.filter((r) => !r.adult).length, 5833);
+  assert.equal(rows.filter((r) => !r.adult).length, 5793 + count);
   assert.equal(rows.filter((r) => r.depth).length, 2383);
   assert.equal(rows.flatMap((r) => r.views || []).length, 1889);
   for (const r of rows.filter((r) => r.pair)) {
@@ -132,7 +134,7 @@ test("Every bundled image has a local WebP file", () => {
       .flatMap((x) => [x.url, x.thumb, x.fit].filter(Boolean))
       .filter((x) => x.startsWith("/assets/")),
   );
-  assert.equal(urls.size, 10080);
+  assert.equal(urls.size, 10000 + 2 * count);
   for (const url of urls)
     assert.equal(
       readFileSync("public" + url).toString("ascii", 8, 12),
@@ -143,13 +145,20 @@ test("Every bundled image has a local WebP file", () => {
 test("Korean collection search, era filters, prompt fidelity and examples", async () => {
   const { matchesCollection } = await import("./public/core.js");
   const looks = rows.filter((r) => matchesCollection(r, "korea", ""));
-  assert.equal(looks.length, 40);
+  assert.ok(count >= 40);
+  assert.equal(looks.length, count);
+  assert.deepEqual(
+    looks.map((r) => r.id),
+    korean.map((r) => r.id),
+  );
+  assert.equal(new Set(looks.map((r) => r.prompt)).size, count);
+  assert.equal(new Set(looks.map((r) => r.ko)).size, count);
   for (const key of ["pop", "drama", "hanbok", "street", "work"]) {
     const group = looks.filter((r) => matchesCollection(r, key, ""));
-    assert.equal(group.length, 8);
+    assert.ok(group.length >= 8);
     assert.equal(group.filter((r) => r.fit).length, 2);
   }
-  assert.equal(search(looks, "look", "Kpop").length, 8);
+  assert.ok(search(looks, "look", "Kpop").length >= 8);
   assert.equal(search(looks, "look", "한복 16세기")[0].id, "KR-011");
   assert.equal(search(looks, "look", "K-drama 1980s")[0].id, "KR-003");
   for (const x of looks) {

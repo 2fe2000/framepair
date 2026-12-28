@@ -58,3 +58,13 @@ These are newly generated costume concepts for adult subjects. Periods identify 
 - 의상 레퍼런스는 얼굴을 지정하지 않습니다. 인물을 고정하려면 사용 권한이 있는 성인 인물 사진을 별도로 선택하세요.
 
 Each try-on was generated with a single outfit reference and the saved Framepair prompt, using the built-in image tool. The paid application endpoint was not used. We reframed the bridal sleeves and reran the stage and Hongdae examples with stricter trim and accessory instructions. Garment fidelity may still vary between generations.
+
+## 한국 컬렉션 확장 · KR-041–080
+
+[분류별 전체 보기](wardrobe/README.md)에서 사진과 한영 설명을 확인할 수 있습니다. 위의 드라마 의상 분석, 무대 스타일리스트 인터뷰, 복식 전시와 시대별 청바지 자료를 디자인 배경으로 삼았습니다. 직업별 소재와 배색은 장면에 맞춘 창작이며 실제 기관의 표준 장비가 아닙니다.
+
+- **KR-041–048** 법원과 미술관, 과수원과 라디오 스튜디오 등 배경에 따라 여밈과 겉감의 질감을 바꿨습니다. The drama looks distinguish formal tailoring from clothes worn outdoors.
+- **KR-049–056** 힙합 트랙 수트, 벨벳 무대복, 한복과 재즈 공연의 레이어링을 구분했습니다. Stage references range from color-block sportswear to long split vests.
+- **KR-057–064** 현대 생활한복의 변형입니다. 모시 반소매, 누비 배자, 두루마기, 데님 소재에 맞춰 길이를 다르게 구성했습니다. These designs adapt traditional construction to modern summer, office and winter wear.
+- **KR-065–072** 목수, 공예가, 떡집 조리사, 정비사, 농부, 건축사, 공연 스태프, 파티시에를 위한 장면용 작업복입니다. Each fictional profession has its own pocket placement, layered workwear or apron length.
+- **KR-073–080** 각기 다른 시기의 서울 일상복을 골목, 야구장, 산책길과 음반점에 맞춰 구성했습니다. These city looks contrast 1980s tailoring with contemporary sportswear and street fashion.

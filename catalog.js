@@ -1,5 +1,5 @@
 import { bundled } from "./bundled.js";
-import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { readFile, writeFile, mkdir, rename } from "node:fs/promises";
 const revision = "b32ad4dbb17cedd50ff4735730bc8f076552dbda";
 await mkdir(".cache/i18n/en", { recursive: true });
 async function load(name) {
@@ -204,7 +204,9 @@ for (const x of cards) {
 rows.unshift(...(await bundled()));
 if (new Set(rows.map((x) => x.id)).size !== rows.length)
   throw Error("Duplicate ID");
-await writeFile("public/catalog.json", JSON.stringify(rows));
+const next = ".cache/catalog-" + process.pid + ".json";
+await writeFile(next, JSON.stringify(rows));
+await rename(next, "public/catalog.json");
 console.log(
   rows.reduce(
     (counts, x) => ({ ...counts, [x.type]: (counts[x.type] || 0) + 1 }),

@@ -1,6 +1,6 @@
 import { resolveRef } from "./public/core.js";
 import http from "node:http";
-import { readFile } from "node:fs/promises";
+import { stat, readFile } from "node:fs/promises";
 const port = Number(process.env.PORT || 4317);
 const files = {
   "/": "index.html",
@@ -9,15 +9,24 @@ const files = {
   "/style.css": "style.css",
   "/catalog.json": "catalog.json",
 };
-const rows = JSON.parse(
-  await readFile(new URL("./public/catalog.json", import.meta.url)),
-);
-const localFiles = new Set(
-  rows
-    .flatMap((x) => [x, ...(x.views || []), x.depth, x.clay].filter(Boolean))
-    .flatMap((x) => [x.url, x.thumb, x.fit].filter(Boolean))
-    .filter((url) => url.startsWith("/assets/")),
-);
+const catalogURL = new URL("./public/catalog.json", import.meta.url);
+let rows, localFiles, catalogStamp;
+async function refreshCatalog() {
+  const info = await stat(catalogURL);
+  const stamp = info.ino + "-" + info.mtimeMs;
+  if (stamp === catalogStamp) return;
+  const next = JSON.parse(await readFile(catalogURL));
+  const files = new Set(
+    next
+      .flatMap((x) => [x, ...(x.views || []), x.depth, x.clay].filter(Boolean))
+      .flatMap((x) => [x.url, x.thumb, x.fit].filter(Boolean))
+      .filter((url) => url.startsWith("/assets/")),
+  );
+  rows = next;
+  localFiles = files;
+  catalogStamp = stamp;
+}
+await refreshCatalog();
 function asset(url) {
   if (!localFiles.has(url)) throw Error("Unknown asset");
   return readFile(new URL("./public" + url, import.meta.url));
@@ -38,6 +47,12 @@ export const server = http
         res.writeHead(403).end();
         return;
       }
+      if (
+        req.url === "/catalog.json" ||
+        req.url === "/image" ||
+        (req.url?.startsWith("/assets/") && !localFiles.has(req.url))
+      )
+        await refreshCatalog();
       if (req.method === "GET" && localFiles.has(req.url)) {
         res.setHeader("Content-Type", "image/webp");
         return res.end(await asset(req.url));
