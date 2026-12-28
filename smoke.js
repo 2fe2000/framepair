@@ -13,6 +13,19 @@ try {
     page.on("pageerror", (err) => console.error(err));
     await page.goto("http://127.0.0.1:4317");
     const click = (s) => page.locator(s).first().click();
+    await page.waitForSelector("#grid .figure");
+    await page.waitForFunction(() =>
+      [...document.querySelectorAll("#grid img")]
+        .slice(0, 4)
+        .every((x) => x.naturalWidth > 0),
+    );
+    await page.screenshot({ path: "/tmp/featured-" + width + ".png" });
+    await page.locator("#themes button").getByText("전신 · 반신").click();
+    assert.ok((await page.locator("#grid .figure").count()) >= 4);
+    await click("#grid .figure");
+    assert.match(await page.inputValue("#prompt"), /체형/);
+    await click("#reset");
+    await click("nav button:nth-child(4)");
     await click("#scenes button");
     assert.match(await page.inputValue("#prompt"), /젓가락/);
     assert.ok(await page.isDisabled("#generate"));

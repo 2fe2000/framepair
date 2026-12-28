@@ -4,9 +4,9 @@
 
 한 컷부터 3×3 격자까지. 인물, 의상, 포즈를 조합해 한국어와 영어 이미지 프롬프트를 만드는 로컬 웹 앱입니다. 캐릭터 카드는 인물 대신 선택할 수 있습니다.
 
-[![Field jacket](public/assets/originals/FP-001-thumb.webp)](public/assets/originals/FP-001.webp) [![Tweed](public/assets/originals/FP-003-thumb.webp)](public/assets/originals/FP-003.webp) [![Hanbok](public/assets/originals/FP-006-thumb.webp)](public/assets/originals/FP-006.webp)
+<a href="docs/idols.md"><img src="public/assets/idols/IDOL-081-thumb.webp" width="24%" alt="AI idol 81"> <img src="public/assets/idols/IDOL-082-thumb.webp" width="24%" alt="AI idol 82"> <img src="public/assets/idols/IDOL-079-thumb.webp" width="24%" alt="AI idol 79"> <img src="public/assets/idols/IDOL-083-thumb.webp" width="24%" alt="AI idol 83"></a>
 
-[Framepair Originals · 새 의상 6세트와 생성 프롬프트](public/assets/originals/catalog.json)
+**인물 → 전신 · 반신**에서 얼굴과 실루엣을 함께 보고 고를 수 있습니다. Select **Portrait → Full & ¾ length** to browse full and three-quarter portraits.
 
 작업실에서 **분식집 · 막차 · 생일**을 누르면 한영 장면과 촬영 방식이 함께 설정됩니다. 사진 없이도 장면을 입력해 프롬프트를 복사하거나 저장할 수 있습니다. 앱에서 유료로 생성하려면 참고 사진이 필요합니다.
 
@@ -16,8 +16,6 @@ Choose **Lunch, Last bus or Birthday** to load a bilingual scene with its camera
 
 [가상 아이돌 얼굴과 제작 프롬프트](docs/idols.md) · [실사진과 출처](docs/cast/README.md)
 
-<a href="docs/idols.md"><img src="public/assets/idols/IDOL-073-thumb.webp" width="22%" alt="AI idol 73"> <img src="public/assets/idols/IDOL-074-thumb.webp" width="22%" alt="AI idol 74"> <img src="public/assets/idols/IDOL-079-thumb.webp" width="22%" alt="AI idol 79"> <img src="public/assets/idols/IDOL-080-thumb.webp" width="22%" alt="AI idol 80"> </a>
-
 **인물 → 피부 결 시리즈**에서 ⤢ 버튼을 눌러 원본을 확대하거나 두 얼굴을 비교하세요. 아이돌을 고르면 직접 지정한 스타일이 없는 한 아이돌 현장 사진 스타일이 적용됩니다.
 
 Choose **Portrait → Skin detail** and open ⤢ to inspect originals or compare two faces. Style 9 uses an unretouched press photo prompt.
@@ -25,6 +23,10 @@ Choose **Portrait → Skin detail** and open ⤢ to inspect originals or compare
 **인물 → 가상 아이돌**에서 AI로 만든 성인 얼굴을 고르고 의상과 포즈를 조합하세요. **K팝 실사진**은 실제 가수의 촬영 구도와 빛을 참고하는 용도입니다.
 
 Choose **AI idols** for a fictional adult face to pair with an outfit and pose. **K-pop photos** provides real artist photography for framing and lighting.
+
+[![Field jacket](public/assets/originals/FP-001-thumb.webp)](public/assets/originals/FP-001.webp) [![Tweed](public/assets/originals/FP-003-thumb.webp)](public/assets/originals/FP-003.webp) [![Hanbok](public/assets/originals/FP-006-thumb.webp)](public/assets/originals/FP-006.webp)
+
+[Framepair Originals · 새 의상 6세트와 생성 프롬프트](public/assets/originals/catalog.json)
 
 ## 실제 촬영 레퍼런스 · Photography
 
@@ -48,7 +50,7 @@ Under Outfit, filter by collection and era. Select “Only looks with AI try-ons
 
 ## 실행
 
-Node.js 20.20 이상에서 아래 명령으로 시작하세요. 설치 후 포함된 실사진, 가상 아이돌, 의상과 포즈 2,248건은 오프라인에서도 탐색할 수 있습니다. 처음부터 외부 참고 자료까지 사용하려면 `prepare:local` 대신 `prepare:data`를 실행하세요. 전환 후에는 서버를 재시작하세요.
+Node.js 20.20 이상에서 아래 명령으로 시작하세요. 설치 후 포함된 실사진, 가상 아이돌, 의상과 포즈 2,256건은 오프라인에서도 탐색할 수 있습니다. 처음부터 외부 참고 자료까지 사용하려면 `prepare:local` 대신 `prepare:data`를 실행하세요. 전환 후에는 서버를 재시작하세요.
 
 ```sh
 npm ci
@@ -67,7 +69,7 @@ npm start
 
 ## English
 
-The setup above runs the bundled library with 2,248 entries. For the optional full index, run `npm run prepare:data` and restart the server. Only full mode includes external portrait and character catalogs. Uploaded photos work in both modes.
+The setup above runs the bundled library with 2,256 entries. For the optional full index, run `npm run prepare:data` and restart the server. Only full mode includes external portrait and character catalogs. Uploaded photos work in both modes.
 
 A local bilingual portrait prompt studio. Run the three setup commands above with Node 20.20+ and open [Framepair](http://127.0.0.1:4317). Select a portrait or character, then an outfit and pose. Try “finger heart” or “니트”. Style suggestions sample curated ID ranges and replace the outfit and pose. Choose a prompt language independently of the UI. Write your scene in that language, e.g. “A Seoul alley after rain, neon reflected on wet pavement.” Notes are separate per language and are never machine translated.
 
@@ -93,11 +95,11 @@ After setup, add this local stdio server to your client. Replace the path with y
 
 ## Scope & attribution / 출처와 범위
 
-Independent implementation using [Anhao’s pinned data](https://github.com/anhao/ai-pose-gallery-zh/tree/b32ad4dbb17cedd50ff4735730bc8f076552dbda/data). Full mode has 9,353 entries including 1,567 portraits, 4,113 outfits, 2,651 pose views and 1,022 character references. Local MCP references use file URLs. Mature categories are hidden by default. Adults may opt in for the current session or pass `includeMature: true` to both MCP tools. This filter uses metadata and is not access control. The images have not been individually reviewed. Choose a depth map or outfit view after selecting the reference. MCP clients can pass the ID from `depth` or `views` to compose. Korean descriptions use tags and templates. English titles use upstream metadata. These descriptions differ in detail. Reference images guide the model. Output fidelity depends on the model.
+Independent implementation using [Anhao’s pinned data](https://github.com/anhao/ai-pose-gallery-zh/tree/b32ad4dbb17cedd50ff4735730bc8f076552dbda/data). Full mode has 9,361 entries including 1,575 portraits, 4,113 outfits, 2,651 pose views and 1,022 character references. Local MCP references use file URLs. Mature categories are hidden by default. Adults may opt in for the current session or pass `includeMature: true` to both MCP tools. This filter uses metadata and is not access control. The images have not been individually reviewed. Choose a depth map or outfit view after selecting the reference. MCP clients can pass the ID from `depth` or `views` to compose. Korean descriptions use tags and templates. English titles use upstream metadata. These descriptions differ in detail. Reference images guide the model. Output fidelity depends on the model.
 
 The MIT license covers software. [Photographs and thumbnails retain individual Creative Commons licenses](docs/cast/README.md). Image rights remain with their creators including [ギア](https://x.com/giaaibusi), [CharaDB](https://github.com/taki-ttt/charadb/blob/main/LICENSE), Shisei and [Anhao](https://github.com/anhao/ai-pose-gallery-zh). Bundled images include 462 AI-generated Framepair outfits, ten AI try-on examples and [Shisei CC0 images](https://github.com/wquguru/shisei/tree/4ad9e43c96dafbeec74b453a58b83e3708aa617d/images) with [license](public/assets/shisei/LICENSE-images) and [notice](public/assets/shisei/NOTICE). The CC0 dedication excludes third-party pose names and categories. Full mode requests additional thumbnails from third-party hosts. Do not redistribute external images or mirror the galleries. See the [pose](https://ai-pose-gallery.pages.dev/), [outfit](https://ai-costume-gallery.pages.dev/) and [portrait](https://ai-portrait-gallery.pages.dev/) terms. Availability may change. Respect upstream terms and portrait rights. Do not resell the gallery.
 
-전체 모드 9,353건 중 기본 6,339건이 보입니다. 성인용 포함에 체크하고 성인임을 확인하면 모든 분류가 표시됩니다. 앱이 참조하는 로컬 WebP 11,092개는 촬영 사진과 가상 아이돌, 생성 의상, Shisei 이미지로 구성되며 썸네일과 깊이 지도, 입체 모형도 포함합니다. 포즈나 시대복을 선택하면 작업실에서 깊이 지도나 각도를 변경할 수 있습니다. 성인용 필터는 표시 설정이며 접근을 차단하지 않습니다. 모든 사진을 개별 검수하지는 않았습니다. 한국어는 태그와 동작 설명을 조합하고 영어는 원본 영문 제목을 사용하므로 세부 표현은 다릅니다. 전체 모드에서 추가 자료는 외부 출처에 요청합니다. MIT는 소프트웨어에 적용되며 이미지별 권리는 원작자에게 있습니다. 원본의 이용 조건을 지키고 갤러리를 재판매하지 마세요.
+전체 모드 9,361건 중 기본 6,347건이 보입니다. 성인용 포함에 체크하고 성인임을 확인하면 모든 분류가 표시됩니다. 앱이 참조하는 로컬 WebP 11,108개는 촬영 사진과 가상 아이돌, 생성 의상, Shisei 이미지로 구성되며 썸네일과 깊이 지도, 입체 모형도 포함합니다. 포즈나 시대복을 선택하면 작업실에서 깊이 지도나 각도를 변경할 수 있습니다. 성인용 필터는 표시 설정이며 접근을 차단하지 않습니다. 모든 사진을 개별 검수하지는 않았습니다. 한국어는 태그와 동작 설명을 조합하고 영어는 원본 영문 제목을 사용하므로 세부 표현은 다릅니다. 전체 모드에서 추가 자료는 외부 출처에 요청합니다. MIT는 소프트웨어에 적용되며 이미지별 권리는 원작자에게 있습니다. 원본의 이용 조건을 지키고 갤러리를 재판매하지 마세요.
 
 ## Tests
 

@@ -201,6 +201,18 @@ export function compose(
         (change ? " 옷은 별도 의상으로 교체한다" : "")
       : "Use only expression and body orientation. Create a fictional adult without copying the person's likeness. Relight for the new setting." +
         (change ? " Replace clothes with the separate outfit" : "");
+  const figure = refs.find(
+    (r) => r.idol && ["full", "three"].includes(r.frame),
+  );
+  if (figure)
+    roles.face += ko
+      ? ". 어깨와 허리의 비율과 자연스러운 체형을 유지한다. 별도 포즈나 구도 지시가 없으면 얼굴과 " +
+        (figure.frame === "full" ? "발끝까지 전신" : "허벅지까지의 실루엣") +
+        "이 함께 보이게 한다"
+      : ". Preserve natural body proportions and shoulder to waist ratio. Unless a pose or framing is specified, show the face and " +
+        (figure.frame === "full"
+          ? "the entire figure down to the shoes"
+          : "the silhouette through mid-thigh");
   const pair = refs.some((r) => r.pair);
   const base = [
     !refs.length

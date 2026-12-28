@@ -805,3 +805,13 @@ aside {
     flex: auto;
   }
 }
+
+#grid.idols .figure img {
+  aspect-ratio: 4/5;
+  object-fit: contain;
+  background: #f5f4f7;
+}
+
+#jump.empty {
+  display: none;
+}

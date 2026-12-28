@@ -280,3 +280,17 @@ test("Skin detail is bilingual and respects illustration mode", () => {
     assert.doesNotMatch(compose([face], lang, 3)[0], pattern);
   }
 });
+test("Featured figure shots keep the body framing unless overridden", () => {
+  for (const frame of ["full", "three"]) {
+    const face = idols.find((r) => r.frame === frame);
+    assert.ok(face);
+    assert.match(
+      compose([face], "ko", 9)[0],
+      frame === "full" ? /발끝/ : /허벅지/,
+    );
+    assert.match(
+      compose([face], "en", 9)[0],
+      frame === "full" ? /shoes/ : /mid-thigh/,
+    );
+  }
+});

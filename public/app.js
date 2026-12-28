@@ -16,7 +16,7 @@ let collection = "all",
 let theme = "",
   savedOnly = false;
 const saved = new Set(JSON.parse(localStorage.framepairSaved || "[]"));
-let type = "card",
+let type = "face",
   limit = 24,
   chosen = {},
   shot = 0,
@@ -137,6 +137,7 @@ function gallery() {
   if (type === "face") {
     const options = [
       ["", t("가상 아이돌", "AI idols")],
+      ["figure", t("전신 · 반신", "Full & ¾ length")],
       ["detail", t("피부 결 시리즈", "Skin detail")],
       ["artists", t("K팝 실사진 ↗", "K-pop photos ↗")],
     ];
@@ -215,11 +216,13 @@ function gallery() {
     (x) =>
       (!isLook || !$("fits").checked || x.fit) &&
       (type !== "face" ||
-        (theme === "detail"
-          ? x.skinDetail
-          : theme === "external"
-            ? !x.idol
-            : savedOnly || !!x.idol)) &&
+        (theme === "figure"
+          ? ["full", "three"].includes(x.frame)
+          : theme === "detail"
+            ? x.skinDetail
+            : theme === "external"
+              ? !x.idol
+              : savedOnly || !!x.idol)) &&
       (type !== "card" ||
         (theme === "artists"
           ? x.artist
@@ -285,9 +288,16 @@ function gallery() {
       heart.setAttribute("aria-pressed", saved.has(x.id));
       if (x.cast || x.idol) {
         b.classList.add("portrait");
+        if (["full", "three"].includes(x.frame)) b.classList.add("figure");
         const meta = document.createElement("small");
         meta.textContent = x.idol
-          ? x.id.slice(-3) + " · AI · " + x.scene[ui]
+          ? x.id.slice(-3) +
+            " · AI · " +
+            (x.frame === "full"
+              ? t("전신", "Full length")
+              : x.frame === "three"
+                ? t("반신", "¾ length")
+                : x.scene[ui])
           : x.cast[ui] + " · " + x.year;
         b.append(meta);
       }
@@ -471,6 +481,7 @@ function studio() {
             "한 장에 같은 인물을 여러 구도로 담습니다. 칸이 많을수록 세부 묘사가 줄어듭니다.",
             "One sheet, same subject. More panels reduce detail per view.",
           );
+  $("jump").classList.toggle("empty", refs().length === 0);
   $("jump").textContent = t("작업실", "Studio") + " · " + refs().length + " ↓";
   $("copy").disabled = $("save").disabled = !prompts.length;
   $("generate").disabled =
@@ -850,7 +861,13 @@ function inspectFace(start, faces) {
             viewport.scrollLeft =
               (viewport.scrollWidth - viewport.clientWidth) / 2;
             viewport.scrollTop =
-              viewport.scrollHeight * 0.48 - viewport.clientHeight / 2;
+              viewport.scrollHeight *
+                (x.frame === "full"
+                  ? 0.13
+                  : x.frame === "three"
+                    ? 0.19
+                    : 0.48) -
+              viewport.clientHeight / 2;
           }
         };
         pic.src = x.url;
