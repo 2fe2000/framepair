@@ -6,6 +6,14 @@ All portraits show fictional adults. Select a thumbnail for its individual image
 
 | ID | 얼굴 · Face | 역할 · Role | 장면 · Scene |
 |---|---|---|---|
+| IDOL-048 | [<img src="../public/assets/idols/IDOL-048-thumb.webp" alt="Dancer · Wet-look brown hair" width="160">](../public/assets/idols/IDOL-048.webp) | 댄서 · 갈색 웨트 헤어 / Dancer · Wet-look brown hair | 여름 특집 피날레 / Summer special finale |
+| IDOL-047 | [<img src="../public/assets/idols/IDOL-047-thumb.webp" alt="Actor vocalist · Champagne updo" width="160">](../public/assets/idols/IDOL-047.webp) | 배우 겸 보컬 · 샴페인 골드 올림머리 / Actor vocalist · Champagne updo | 연말 가요제 / Year-end music festival |
+| IDOL-046 | [<img src="../public/assets/idols/IDOL-046-thumb.webp" alt="Center · Black wolf cut" width="160">](../public/assets/idols/IDOL-046.webp) | 센터 · 흑발 울프컷 / Center · Black wolf cut | 록 리믹스 무대 / Rock remix stage |
+| IDOL-045 | [<img src="../public/assets/idols/IDOL-045-thumb.webp" alt="Vocal · Cocoa half-up" width="160">](../public/assets/idols/IDOL-045.webp) | 보컬 · 초콜릿 브라운 반묶음 / Vocal · Cocoa half-up | 팬송 첫 무대 / Fan song debut |
+| IDOL-044 | [<img src="../public/assets/idols/IDOL-044-thumb.webp" alt="Rapper · Silver curls" width="160">](../public/assets/idols/IDOL-044.webp) | 래퍼 · 짧은 은회색 컬 / Rapper · Silver curls | 힙합 유닛 방송 / Hip hop unit broadcast |
+| IDOL-043 | [<img src="../public/assets/idols/IDOL-043-thumb.webp" alt="Performer · Burgundy bob" width="160">](../public/assets/idols/IDOL-043.webp) | 퍼포머 · 와인색 단발 / Performer · Burgundy bob | 댄스 챌린지 무대 / Dance challenge stage |
+| IDOL-042 | [<img src="../public/assets/idols/IDOL-042-thumb.webp" alt="Vocal · Dark walnut part" width="160">](../public/assets/idols/IDOL-042.webp) | 보컬 · 흑갈색 가르마 / Vocal · Dark walnut part | 발라드 스페셜 / Ballad special |
+| IDOL-041 | [<img src="../public/assets/idols/IDOL-041-thumb.webp" alt="Center · Peach waves" width="160">](../public/assets/idols/IDOL-041.webp) | 센터 · 복숭아빛 웨이브 / Center · Peach waves | 봄 컴백 엔딩 / Spring comeback finale |
 | IDOL-033 | [<img src="../public/assets/idols/IDOL-033-thumb.webp" alt="Rapper · Champagne blond crop" width="160">](../public/assets/idols/IDOL-033.webp) | 래퍼 · 샴페인 블론드 크롭컷 / Rapper · Champagne blond crop | 음악 방송 대기실 / Music show green room |
 | IDOL-034 | [<img src="../public/assets/idols/IDOL-034-thumb.webp" alt="Vocal · Rose cocoa waves" width="160">](../public/assets/idols/IDOL-034.webp) | 보컬 · 로즈 코코아 롱 웨이브 / Vocal · Rose cocoa waves | 앨범 쇼케이스 / Album showcase |
 | IDOL-035 | [<img src="../public/assets/idols/IDOL-035-thumb.webp" alt="Guitar · Milk brown curls" width="160">](../public/assets/idols/IDOL-035.webp) | 기타 · 밀크 브라운 컬 / Guitar · Milk brown curls | 합주실 라이브 촬영 / Live session studio |
