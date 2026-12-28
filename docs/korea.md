@@ -106,3 +106,13 @@ KR-194의 첫 시안은 더블 재킷 단추 배열에 오류가 있어 제외�
 - **233–240 서울의 주말 풍경 / Weekends in Seoul** — 한국민족문화대백과사전의 나팔바지·청바지 자료와 Vogue 서울 거리 사진을 참고해 종로 음악감상실에서 잠실 아이스링크까지 여덟 장면을 구성했습니다.
 
 단독 의상 40벌의 재봉선과 여밈, 신발과 바닥 그림자를 확인했습니다. 탱고 댄스화의 버클과 굽을 확대 검수하고 찻집 접객원 치마의 기장을 사진에 맞춰 기록했습니다. All 40 standalone looks were checked for construction, drape and footwear. The captions reflect the finished garments.
+
+## KR-241–280 · 이동하는 하루 / On the Move
+
+- **241–248 출발과 도착 / Departures and Arrivals** — 앞서 소개한 드라마 의상 분석과 청바지 변천 자료를 참고했습니다. 고속버스 안내원의 재킷 테두리와 춘천 여행객의 사파리 원피스 주머니를 장면에 맞춰 구성했습니다.
+- **249–256 무대 위의 걸음 / Stage Steps** — SSENSE 스타일리스트 인터뷰를 참고해 하우스 댄서의 발목 조임과 재즈 보컬의 스트랩 구두, 지휘자 연미복의 앞자락을 구분했습니다.
+- **257–264 계절을 입는 마당 / Seasonal Layers** — 석주선기념박물관의 복식 전시와 메트로폴리탄 미술관의 저고리·치마 자료를 참고했습니다. 혼례 축가 의상은 분홍 고름을 단 쪽빛 노방 겉옷을 통해 안쪽 옷이 비치도록 구성했습니다.
+- **265–272 일터의 매듭 / Workwear Fastenings** — 위 근무복과 앞치마 자료를 바탕으로 원단 상인의 짧은 데님 앞치마와 악기 수리사의 긴 가죽 앞치마를 다르게 설계했습니다. 수상택시 조끼는 촬영용 의상 예시입니다.
+- **273–280 서울의 나들이 / Out in Seoul** — 한국민족문화대백과사전의 청바지 자료와 Vogue 서울 거리 사진을 참고해 명동 체크 원피스와 신촌 라이더 재킷, 서울숲 겨울 산책복을 구성했습니다.
+
+재즈 보컬의 구두는 버클과 뒤축 연결을 확대 확인했습니다. 웨딩 플래너의 블라우스 색상은 사진에 맞춰 아이보리로 기록했습니다. The 40 standalone outfits were checked for textile finish, seams, fastenings, drape and footwear. The captions describe the visible garments.
