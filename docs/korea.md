@@ -86,3 +86,13 @@ Each try-on was generated with a single outfit reference and the saved Framepair
 - **153–160 서울의 약속 / Meeting in Seoul** — 한국민족문화대백과사전의 나팔바지·청바지 항목과 Vogue 서울 거리 사진을 참고해 충무로 극장 앞의 통굽 구두부터 서촌의 겨울 장보기 차림까지 구성했습니다.
 
 단독 의상 40벌의 여밈, 주름, 신발과 바닥 그림자를 검수했습니다. 사진기자의 잔체크 셔츠와 서점 대표의 종아리 길이 원피스 등 결과에 맞춰 설명을 다듬었습니다. The 40 standalone outfits were reviewed for fastenings, drape, footwear and contact shadows. Captions reflect the finished images, while the catalog retains the original generation prompts.
+
+## KR-161–200 · 동네에서 무대까지 / From the Neighborhood to the Stage
+
+- **161–168 오래된 간판 / Local Landmarks** — 앞서 소개한 드라마 의상 분석과 한국민족문화대백과사전의 청바지 자료를 참고했습니다. 경양식당 피아니스트의 긴 드레스부터 비디오 대여점 점원의 워싱 진까지 시대별로 옷의 길이와 품을 달리했습니다.
+- **169–176 악기와 발걸음 / Instruments and Footwork** — SSENSE 스타일리스트 인터뷰를 참고해 탭댄스의 흑백 구두, 기타 연주자의 짧은 술 장식, 합창단 리드의 케이프 잠금쇠를 구분했습니다.
+- **177–184 마당의 사계 / Courtyard Seasons** — 석주선기념박물관의 복식 전시와 제주 갈옷 자료를 바탕으로 모시 도포와 감물 삼베 저고리, 옆트임 누비 조끼를 현대 장면에 맞춰 구성했습니다.
+- **185–192 작업실과 현장 / Studios and Fieldwork** — 위 앞치마 소재와 근무복 자료를 참고했습니다. 원두 로스터의 캔버스 앞치마와 객실 관리사의 짧은 앞치마는 길이와 주머니를 달리한 촬영용 디자인입니다.
+- **193–200 서울의 여가 / Seoul at Leisure** — Vogue 서울 거리 사진과 청바지 변천 자료를 참고해 음악회, 테니스장, 야외 영화관 등 장소에 맞는 겉옷과 신발을 골랐습니다.
+
+KR-194의 첫 시안은 더블 재킷 단추 배열에 오류가 있어 제외했습니다. 새로 제작한 싱글 재킷만 수록했습니다. The first KR-194 sample had a missing button. Only the revised single-breasted suit counts toward the 40 new outfits.
