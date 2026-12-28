@@ -1,5 +1,157 @@
 [
   {
+    "id": "IDOL-032",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 댄서 · 와인색 웨이브 · 월드 투어 포토북",
+    "en": "Fictional adult K-pop idol · Dancer · Wine red waves · World tour photobook",
+    "title": {
+      "ko": "댄서 · 와인색 웨이브",
+      "en": "Dancer · Wine red waves"
+    },
+    "scene": {
+      "ko": "월드 투어 포토북",
+      "en": "World tour photobook"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-032.webp",
+    "thumb": "/assets/idols/IDOL-032-thumb.webp",
+    "prompt": "One 4:5 portrait photo of an entirely fictional adult Korean K-pop visual center. Exceptional A-list Korean drama lead beauty. 24 year old dazzlingly handsome boy group dancer with a heart shaped face, bold arched brows, warm slightly upturned eyes, defined lips, tousled wine red waves over forehead, dark embellished black stage jacket, soft lavender rim light, small confident grin at camera. Elite Seoul salon styling and subtle camera makeup. Real photographed skin with fine pores, believable hairline and flyaway strands, natural iris proportions and catchlights, layered directional lighting, unforced expression. Full frame 85mm entertainment editorial, whole crown and shoulders in frame. No text, logo, retouching filter, plastic gloss, CGI or resemblance to any particular real person."
+  },
+  {
+    "id": "IDOL-031",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 배우 겸 보컬 · 밤색 옆머리 · 사극 제작 발표회",
+    "en": "Fictional adult K-pop idol · Actor vocalist · Chestnut side fringe · Period drama press launch",
+    "title": {
+      "ko": "배우 겸 보컬 · 밤색 옆머리",
+      "en": "Actor vocalist · Chestnut side fringe"
+    },
+    "scene": {
+      "ko": "사극 제작 발표회",
+      "en": "Period drama press launch"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-031.webp",
+    "thumb": "/assets/idols/IDOL-031-thumb.webp",
+    "prompt": "One 4:5 portrait photo of an entirely fictional adult Korean K-pop visual center. Exceptional A-list Korean drama lead beauty. 28 year old breathtakingly pretty actress singer, softly tapering oval face, expressive long eyes and defined cupid bow, refined chestnut low chignon with soft side fringe, tiny emerald earrings, deep green velvet, poised half smile under clean press flash with deep burgundy background. Elite Seoul salon styling and subtle camera makeup. Real photographed skin with fine pores, believable hairline and flyaway strands, natural iris proportions and catchlights, layered directional lighting, unforced expression. Full frame 85mm entertainment editorial, whole crown and shoulders in frame. No text, logo, retouching filter, plastic gloss, CGI or resemblance to any particular real person."
+  },
+  {
+    "id": "IDOL-030",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 센터 · 청흑색 레이어드 · 패션지 표지 촬영",
+    "en": "Fictional adult K-pop idol · Center · Blue-black layers · Fashion cover shoot",
+    "title": {
+      "ko": "센터 · 청흑색 레이어드",
+      "en": "Center · Blue-black layers"
+    },
+    "scene": {
+      "ko": "패션지 표지 촬영",
+      "en": "Fashion cover shoot"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-030.webp",
+    "thumb": "/assets/idols/IDOL-030-thumb.webp",
+    "prompt": "One 4:5 portrait photo of an entirely fictional adult Korean K-pop visual center. Exceptional A-list Korean drama lead beauty. 25 year old exceptionally handsome male fashion muse, lean long angular face, fine sculpted nose, dark long narrow eyes, glossy blue black layered hair to nape, side part and one ear showing, silver ear cuff, white high neck top, pale blue seamless and silver rim light. Elite Seoul salon styling and subtle camera makeup. Real photographed skin with fine pores, believable hairline and flyaway strands, natural iris proportions and catchlights, layered directional lighting, unforced expression. Full frame 85mm entertainment editorial, whole crown and shoulders in frame. No text, logo, retouching filter, plastic gloss, CGI or resemblance to any particular real person."
+  },
+  {
+    "id": "IDOL-029",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 보컬 · 허니 블론드 · 봄 음악회 포스터",
+    "en": "Fictional adult K-pop idol · Vocal · Honey blonde · Spring concert poster",
+    "title": {
+      "ko": "보컬 · 허니 블론드",
+      "en": "Vocal · Honey blonde"
+    },
+    "scene": {
+      "ko": "봄 음악회 포스터",
+      "en": "Spring concert poster"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-029.webp",
+    "thumb": "/assets/idols/IDOL-029-thumb.webp",
+    "prompt": "One 4:5 portrait photo of an entirely fictional adult Korean K-pop visual center. Exceptional A-list Korean drama lead beauty. 23 year old beautifully luminous woman with soft round cheeks, wide smile and curved crescent eyes, long honey blonde hair swept by a breeze, pink silk blouse, pale peach blush, sunlit cherry blossoms far behind. Elite Seoul salon styling and subtle camera makeup. Real photographed skin with fine pores, believable hairline and flyaway strands, natural iris proportions and catchlights, layered directional lighting, unforced expression. Full frame 85mm entertainment editorial, whole crown and shoulders in frame. No text, logo, retouching filter, plastic gloss, CGI or resemblance to any particular real person."
+  },
+  {
+    "id": "IDOL-028",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 래퍼 · 검은 크롭컷 · 데님 캠페인",
+    "en": "Fictional adult K-pop idol · Rapper · Black crop · Denim campaign",
+    "title": {
+      "ko": "래퍼 · 검은 크롭컷",
+      "en": "Rapper · Black crop"
+    },
+    "scene": {
+      "ko": "데님 캠페인",
+      "en": "Denim campaign"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-028.webp",
+    "thumb": "/assets/idols/IDOL-028-thumb.webp",
+    "prompt": "One 4:5 portrait photo of an entirely fictional adult Korean K-pop visual center. Exceptional A-list Korean drama lead beauty. 27 year old strikingly handsome man with a short textured black crop brushed up, sharply defined square jaw, strong straight eyebrows, piercing hooded eyes, sun kissed skin and a slight smirk. Indigo denim collar, hard sunlight softened by reflector against pale cement. Elite Seoul salon styling and subtle camera makeup. Real photographed skin with fine pores, believable hairline and flyaway strands, natural iris proportions and catchlights, layered directional lighting, unforced expression. Full frame 85mm entertainment editorial, whole crown and shoulders in frame. No text, logo, retouching filter, plastic gloss, CGI or resemblance to any particular real person."
+  },
+  {
+    "id": "IDOL-027",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 퍼포머 · 높은 번 · 댄스 필름 포스터",
+    "en": "Fictional adult K-pop idol · Performer · High bun · Dance film poster",
+    "title": {
+      "ko": "퍼포머 · 높은 번",
+      "en": "Performer · High bun"
+    },
+    "scene": {
+      "ko": "댄스 필름 포스터",
+      "en": "Dance film poster"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-027.webp",
+    "thumb": "/assets/idols/IDOL-027-thumb.webp",
+    "prompt": "One 4:5 portrait photo of an entirely fictional adult Korean K-pop visual center. Exceptional A-list Korean drama lead beauty. 26 year old magnetic woman, tawny skin, athletic long neck, sharply defined sleek high bun, high cheekbones and full lips, tiny gold hoops, bronze eyeshadow, black asymmetric top, amber backlight and soft box against deep teal, intense sideways glance. Elite Seoul salon styling and subtle camera makeup. Real photographed skin with fine pores, believable hairline and flyaway strands, natural iris proportions and catchlights, layered directional lighting, unforced expression. Full frame 85mm entertainment editorial, whole crown and shoulders in frame. No text, logo, retouching filter, plastic gloss, CGI or resemblance to any particular real person."
+  },
+  {
+    "id": "IDOL-026",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 보컬 · 밤색 잔컬 · 겨울 앨범 표지",
+    "en": "Fictional adult K-pop idol · Vocal · Chestnut curls · Winter album cover",
+    "title": {
+      "ko": "보컬 · 밤색 잔컬",
+      "en": "Vocal · Chestnut curls"
+    },
+    "scene": {
+      "ko": "겨울 앨범 표지",
+      "en": "Winter album cover"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-026.webp",
+    "thumb": "/assets/idols/IDOL-026-thumb.webp",
+    "prompt": "One 4:5 portrait photo of an entirely fictional adult Korean K-pop visual center. Exceptional A-list Korean drama lead beauty. 24 year old extraordinarily handsome male romantic lead with soft chestnut curls, wide limpid gentle eyes, high bridge, small dimple in a bright relaxed smile, oatmeal knit, cool snow reflected through large window. Elite Seoul salon styling and subtle camera makeup. Real photographed skin with fine pores, believable hairline and flyaway strands, natural iris proportions and catchlights, layered directional lighting, unforced expression. Full frame 85mm entertainment editorial, whole crown and shoulders in frame. No text, logo, retouching filter, plastic gloss, CGI or resemblance to any particular real person."
+  },
+  {
+    "id": "IDOL-025",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 센터 · 칼단발 · 향수 광고",
+    "en": "Fictional adult K-pop idol · Center · Blunt bob · Fragrance campaign",
+    "title": {
+      "ko": "센터 · 칼단발",
+      "en": "Center · Blunt bob"
+    },
+    "scene": {
+      "ko": "향수 광고",
+      "en": "Fragrance campaign"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
+    "url": "/assets/idols/IDOL-025.webp",
+    "thumb": "/assets/idols/IDOL-025-thumb.webp",
+    "prompt": "One 4:5 portrait photo of an entirely fictional adult Korean K-pop visual center. Exceptional A-list Korean drama lead beauty. 25 year old stunning woman with a blunt chin length black bob tucked behind one ear, elegant diamond cheekbones, feline eyes, defined red lips, structured ivory jacket, direct cool gaze, warm side light against taupe plaster. Elite Seoul salon styling and subtle camera makeup. Real photographed skin with fine pores, believable hairline and flyaway strands, natural iris proportions and catchlights, layered directional lighting, unforced expression. Full frame 85mm entertainment editorial, whole crown and shoulders in frame. No text, logo, retouching filter, plastic gloss, CGI or resemblance to any particular real person."
+  },
+  {
     "id": "IDOL-024",
     "type": "face",
     "idol": true,

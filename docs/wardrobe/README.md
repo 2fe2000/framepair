@@ -1,25 +1,25 @@
 # 한국 의상 전체 보기 · Korean collection
 
-312개 의상 · 10개 착장 예시 · [조사 자료](../korea.md) · [첫 40벌과 착장 비교](../lookbook.md)
+344개 의상 · 10개 착장 예시 · [조사 자료](../korea.md) · [첫 40벌과 착장 비교](../lookbook.md)
 
 이미지를 누르면 원본이 열립니다. Select a thumbnail for the full image. All outfits are AI-generated.
 
-## K드라마 · K-drama (64)
+## K드라마 · K-drama (72)
 
-- [KR-001 – KR-288 · 64벌](drama-1.md)
+- [KR-001 – KR-328 · 72벌](drama-1.md)
 
-## K팝 · K-pop (64)
+## K팝 · K-pop (72)
 
-- [KR-005 – KR-296 · 64벌](pop-1.md)
+- [KR-005 – KR-336 · 72벌](pop-1.md)
 
-## 한복 · Hanbok (64)
+## 한복 · Hanbok (72)
 
-- [KR-011 – KR-304 · 64벌](hanbok-1.md)
+- [KR-011 – KR-344 · 72벌](hanbok-1.md)
 
 ## 직업복 · Workwear (64)
 
 - [KR-017 – KR-312 · 64벌](work-1.md)
 
-## 서울 패션 · Street style (56)
+## 서울 패션 · Street style (64)
 
-- [KR-023 – KR-280 · 56벌](street-1.md)
+- [KR-023 – KR-320 · 64벌](street-1.md)

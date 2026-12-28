@@ -6,6 +6,14 @@ All portraits show fictional adults. Select a thumbnail for its individual image
 
 | ID | 얼굴 · Face | 역할 · Role | 장면 · Scene |
 |---|---|---|---|
+| IDOL-032 | [<img src="../public/assets/idols/IDOL-032-thumb.webp" alt="Dancer · Wine red waves" width="160">](../public/assets/idols/IDOL-032.webp) | 댄서 · 와인색 웨이브 / Dancer · Wine red waves | 월드 투어 포토북 / World tour photobook |
+| IDOL-031 | [<img src="../public/assets/idols/IDOL-031-thumb.webp" alt="Actor vocalist · Chestnut side fringe" width="160">](../public/assets/idols/IDOL-031.webp) | 배우 겸 보컬 · 밤색 옆머리 / Actor vocalist · Chestnut side fringe | 사극 제작 발표회 / Period drama press launch |
+| IDOL-030 | [<img src="../public/assets/idols/IDOL-030-thumb.webp" alt="Center · Blue-black layers" width="160">](../public/assets/idols/IDOL-030.webp) | 센터 · 청흑색 레이어드 / Center · Blue-black layers | 패션지 표지 촬영 / Fashion cover shoot |
+| IDOL-029 | [<img src="../public/assets/idols/IDOL-029-thumb.webp" alt="Vocal · Honey blonde" width="160">](../public/assets/idols/IDOL-029.webp) | 보컬 · 허니 블론드 / Vocal · Honey blonde | 봄 음악회 포스터 / Spring concert poster |
+| IDOL-028 | [<img src="../public/assets/idols/IDOL-028-thumb.webp" alt="Rapper · Black crop" width="160">](../public/assets/idols/IDOL-028.webp) | 래퍼 · 검은 크롭컷 / Rapper · Black crop | 데님 캠페인 / Denim campaign |
+| IDOL-027 | [<img src="../public/assets/idols/IDOL-027-thumb.webp" alt="Performer · High bun" width="160">](../public/assets/idols/IDOL-027.webp) | 퍼포머 · 높은 번 / Performer · High bun | 댄스 필름 포스터 / Dance film poster |
+| IDOL-026 | [<img src="../public/assets/idols/IDOL-026-thumb.webp" alt="Vocal · Chestnut curls" width="160">](../public/assets/idols/IDOL-026.webp) | 보컬 · 밤색 잔컬 / Vocal · Chestnut curls | 겨울 앨범 표지 / Winter album cover |
+| IDOL-025 | [<img src="../public/assets/idols/IDOL-025-thumb.webp" alt="Center · Blunt bob" width="160">](../public/assets/idols/IDOL-025.webp) | 센터 · 칼단발 / Center · Blunt bob | 향수 광고 / Fragrance campaign |
 | IDOL-024 | [<img src="../public/assets/idols/IDOL-024-thumb.webp" alt="Rapper · Ash blond" width="160">](../public/assets/idols/IDOL-024.webp) | 래퍼 · 은빛 애쉬 블론드 / Rapper · Ash blond | 컴백 티저 촬영 / Comeback teaser |
 | IDOL-023 | [<img src="../public/assets/idols/IDOL-023-thumb.webp" alt="Center · Half-up waves" width="160">](../public/assets/idols/IDOL-023.webp) | 센터 · 반묶음과 잔머리 / Center · Half-up waves | 여름 뷰티 화보 / Summer beauty editorial |
 | IDOL-022 | [<img src="../public/assets/idols/IDOL-022-thumb.webp" alt="Actor vocalist · Swept fringe" width="160">](../public/assets/idols/IDOL-022.webp) | 배우 겸 보컬 · 흑발 쉼표 머리 / Actor vocalist · Swept fringe | 영화제 레드카펫 / Festival red carpet |
