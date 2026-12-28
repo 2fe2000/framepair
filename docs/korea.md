@@ -159,3 +159,7 @@ KR-194의 첫 시안은 더블 재킷 단추 배열에 오류가 있어 제외�
 ### [여성 무대 의상 · Women’s stagewear](stage.md)
 
 KR-457–480 · 기존 가상 아이돌 IDOL-089–092의 어깨선과 허리선을 참고해 겨울 특집, 투어, 음악방송용 의상을 새로 디자인했습니다. Original 2020s stage designs inspired by the shoulder and waist silhouettes in Framepair portraits IDOL-089–092.
+
+### [겨울 무대 · Winter stage](stage.md)
+
+KR-481–488 · [홀리데이 화보](holiday.md)의 IDOL-101과 102를 참고해 벨벳 하트넥과 플레어 스커트를 러플, 맞주름과 바지 형태로 변주했습니다. The two Framepair holiday portraits informed the necklines, fitted waists and stage silhouettes.
