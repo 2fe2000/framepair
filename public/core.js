@@ -83,10 +83,15 @@ export function compose(refs, lang, style = 0, brief = "", six = false) {
             ? "Replace clothing with the separate outfit"
             : "Retain the original outfit"),
       };
+  const pair = refs.some((r) => r.pair);
   const base = [
-    ko
-      ? "성인 한 명을 한 장면에 담는다. 각 참고 이미지에서 지정된 요소만 반영한다."
-      : "Depict one adult in a single scene. Use each reference only for its assigned role.",
+    pair
+      ? ko
+        ? "성인 두 명을 한 장면에 담고 얼굴과 의상 참고는 첫 번째 인물에게만 적용한다. 두 사람의 자세와 상대 위치를 유지한다."
+        : "Depict two adults in one scene. Apply identity and outfit references only to the first subject. Preserve both poses and relative positions."
+      : ko
+        ? "성인 한 명을 한 장면에 담는다. 각 참고 이미지에서 지정된 요소만 반영한다."
+        : "Depict one adult in a single scene. Use each reference only for its assigned role.",
     ...refs.map(
       (r, i) =>
         (ko ? "참고 이미지 " : "Reference ") +
@@ -97,6 +102,11 @@ export function compose(refs, lang, style = 0, brief = "", six = false) {
         roles[r.type] +
         ".",
     ),
+    refs.some((r) => r.id.endsWith(":depth"))
+      ? ko
+        ? "깊이 지도의 명암은 거리 정보로만 해석하고 자연스러운 색상으로 표현한다."
+        : "Interpret depth values as distance only and render in natural colors."
+      : "",
     styles[style][n + 2],
     brief.trim(),
     ko
@@ -148,4 +158,26 @@ export function suggest(rows, style, random = Math.random) {
     return a[Math.floor(random() * a.length)];
   };
   return { look: choose(pools[0]), pose: choose(pools[1]) };
+}
+
+export function variants(row) {
+  return [
+    row,
+    ...[
+      ...(row.views || []),
+      ...(row.depth
+        ? [{ ...row.depth, ko: "깊이 지도", en: "Depth map" }]
+        : []),
+    ].map((v) => ({
+      ...row,
+      ...v,
+      ko: row.ko + " · " + v.ko,
+      en: row.en + " · " + v.en,
+      base: row.id,
+    })),
+  ];
+}
+export function resolveRef(rows, id) {
+  const row = rows.find((r) => r.id === id.split(":")[0]);
+  return row && variants(row).find((x) => x.id === id);
 }

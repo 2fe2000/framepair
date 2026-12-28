@@ -2,7 +2,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
 import { readFileSync } from "node:fs";
-import { types, search, compose } from "./public/core.js";
+import { resolveRef, types, search, compose } from "./public/core.js";
 const rows = JSON.parse(
   readFileSync(new URL("./public/catalog.json", import.meta.url)),
 );
@@ -16,13 +16,21 @@ server.registerTool(
     description:
       "Find references in Korean or English. 인물, 의상, 포즈, 캐릭터 검색",
     inputSchema: {
+      includeMature: z
+        .boolean()
+        .default(false)
+        .describe("Only for adults who explicitly request mature content"),
       type: z.enum(types),
       query: z.string().default(""),
       offset: z.number().int().nonnegative().default(0),
     },
   },
-  ({ type, query, offset }) => {
-    const hits = search(rows, type, query);
+  ({ type, query, offset, includeMature }) => {
+    const hits = search(
+      rows.filter((r) => includeMature || !r.adult),
+      type,
+      query,
+    );
     return result({
       total: hits.length,
       items: hits.slice(offset, offset + 12),
@@ -35,6 +43,10 @@ server.registerTool(
     description:
       "Compose one or six prompts. Attach images in returned order. 인물과 캐릭터는 하나만 선택. Style 0 daylight, 1 fashion, 2 film, 3 illustration.",
     inputSchema: {
+      includeMature: z
+        .boolean()
+        .default(false)
+        .describe("Only for adults who explicitly request mature content"),
       ids: z.array(z.string()).min(1).max(3),
       lang: z.enum(["ko", "en"]),
       style: z.number().int().min(0).max(3).default(0),
@@ -42,8 +54,13 @@ server.registerTool(
       six: z.boolean().default(false),
     },
   },
-  ({ ids, lang, style, brief, six }) => {
-    const refs = ids.map((id) => rows.find((r) => r.id === id));
+  ({ ids, lang, style, brief, six, includeMature }) => {
+    const refs = ids.map((id) =>
+      resolveRef(
+        rows.filter((r) => includeMature || !r.adult),
+        id,
+      ),
+    );
     if (refs.includes(undefined)) throw Error("Unknown ID");
     return result({
       images: refs.map((x) => x.url),

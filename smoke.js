@@ -30,6 +30,13 @@ try {
       { timeout: 15000 },
     );
     await page.screenshot({ path: "/tmp/framepair-" + width + ".png" });
+    await click("#variants button:nth-child(2)");
+    assert.match(await page.inputValue("#prompt"), /깊이 지도/);
+    assert.match(
+      await page.locator("#slots a").last().getAttribute("href"),
+      /img\/depth/,
+    );
+    await click("#variants button:first-child");
     await click("#language");
     assert.match(await page.inputValue("#prompt"), /High angle/);
     assert.equal(await page.inputValue("#brief"), "");
@@ -46,6 +53,11 @@ try {
     const download = page.waitForEvent("download");
     await click("#save");
     assert.equal((await download).suggestedFilename(), "framepair-ko.txt");
+    page.on("dialog", (d) => d.accept());
+    await click("#adult");
+    assert.match(await page.innerText("#count"), /1,000/);
+    await click("#adult");
+    assert.match(await page.innerText("#count"), /620/);
     console.log(width, "ok");
     await page.close();
   }

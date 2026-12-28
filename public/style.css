@@ -256,3 +256,16 @@ input {
   width: 100%;
   background: #e8f3d7;
 }
+#variants {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+#variants button {
+  padding: 7px;
+  font-size: 12px;
+}
+nav {
+  margin-bottom: 12px;
+}

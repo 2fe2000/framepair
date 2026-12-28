@@ -1,3 +1,4 @@
+import { resolveRef } from "./public/core.js";
 import http from "node:http";
 import { readFile } from "node:fs/promises";
 const port = Number(process.env.PORT || 4317);
@@ -75,7 +76,7 @@ export const server = http
         )
           blob = await (await fetch(photo)).blob();
         else {
-          const row = rows.find((x) => x.id === id);
+          const row = resolveRef(rows, id);
           if (!row) throw Error();
           const response = await fetch(row.url, {
             redirect: "error",

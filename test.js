@@ -3,10 +3,16 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
-import { compose, search, suggest } from "./public/core.js";
+import {
+  resolveRef,
+  variants,
+  compose,
+  search,
+  suggest,
+} from "./public/core.js";
 const rows = JSON.parse(readFileSync("public/catalog.json"));
 test("Every entry has Korean and English instructions", () => {
-  assert.equal(rows.length, 4986);
+  assert.equal(rows.length, 7162);
   for (const r of rows) {
     const ko = compose([r], "ko")[0],
       en = compose([r], "en")[0];
@@ -62,8 +68,8 @@ test("Mock image provider receives exact prompt and references in order", async 
   const original = global.fetch;
   const refs = [
     rows[0],
-    rows.find((x) => x.type === "look"),
-    rows.find((x) => x.type === "pose"),
+    resolveRef(rows, "shisei-C001:back"),
+    resolveRef(rows, "full_single_P001_front:depth"),
   ];
   let received;
   global.fetch = async (url, options) => {
@@ -91,5 +97,21 @@ test("Mock image provider receives exact prompt and references in order", async 
   } finally {
     global.fetch = original;
     server.close();
+  }
+});
+test("Full file inventory and pair prompts", () => {
+  const urls = new Set(
+    rows
+      .flatMap(variants)
+      .flatMap((x) => [x.url, x.thumb])
+      .filter((u) => u.startsWith("https://ai-pose-gallery.anhao.app/")),
+  );
+  assert.equal(urls.size, 14022);
+  assert.equal(rows.filter((r) => !r.adult).length, 4986);
+  assert.equal(rows.filter((r) => r.depth).length, 1439);
+  assert.equal(rows.flatMap((r) => r.views || []).length, 227);
+  for (const r of rows.filter((r) => r.pair)) {
+    assert.match(compose([r], "ko")[0], /성인 두 명/);
+    assert.match(compose([r], "en")[0], /two adults/);
   }
 });

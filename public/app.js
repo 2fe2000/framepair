@@ -1,4 +1,4 @@
-import { types, compose, styles, search, suggest } from "./core.js";
+import { variants, types, compose, styles, search, suggest } from "./core.js";
 const $ = (id) => document.getElementById(id);
 let ui = localStorage.ui || (navigator.language.startsWith("ko") ? "ko" : "en");
 let type = "face",
@@ -34,7 +34,26 @@ const img = (x) => {
   };
   return el;
 };
-const rows = await fetch("/catalog.json").then((r) => r.json());
+const allRows = await fetch("/catalog.json").then((r) => r.json());
+let rows = allRows.filter((x) => !x.adult);
+$("adult").onchange = () => {
+  if (
+    $("adult").checked &&
+    !confirm(
+      t(
+        "성인용 참고 이미지가 포함됩니다. 성인이며 열람을 원하시나요?",
+        "Includes mature references. Are you an adult and wish to continue?",
+      ),
+    )
+  )
+    $("adult").checked = false;
+  rows = allRows.filter((x) => $("adult").checked || !x.adult);
+  for (const x of refs())
+    if (x.adult && !$("adult").checked) delete chosen[x.type];
+  limit = 24;
+  gallery();
+  studio();
+};
 const { enabled } = await fetch("/status").then((r) => r.json());
 $("output").value = localStorage.output || ui;
 const briefs = { ko: "", en: "" };
@@ -66,7 +85,11 @@ function gallery() {
     pick(hits[Math.floor(Math.random() * hits.length)]);
   $("grid").replaceChildren(
     ...hits.slice(0, limit).map((x) => {
-      const b = button(x[ui], () => pick(x), chosen[type]?.id === x.id);
+      const b = button(
+        x[ui],
+        () => pick(x),
+        (chosen[type]?.base || chosen[type]?.id) === x.id,
+      );
       b.title = x[ui] + " · " + x.id;
       b.prepend(img(x));
       return b;
@@ -110,9 +133,31 @@ function studio() {
       ? rows
           .filter((r) => r.group === chosen.pose.group)
           .map((r) =>
-            button(r[ui].split(" · ").at(-1), () => pick(r), r === chosen.pose),
+            button(
+              r[ui].split(" · ").at(-1),
+              () => pick(chosen.pose.base ? variants(r)[1] : r),
+              r.id === (chosen.pose.base || chosen.pose.id),
+            ),
           )
       : []),
+  );
+  $("variants").replaceChildren(
+    ...refs()
+      .filter((x) => x.depth || x.views)
+      .flatMap((x) => {
+        const original = rows.find((r) => r.id === (x.base || x.id));
+        return variants(original).map((v, i) =>
+          button(
+            i
+              ? v[ui].split(" · ").at(-1)
+              : x.depth
+                ? t("기본 포즈", "Mannequin")
+                : t("기본 의상", "Default outfit"),
+            () => pick(v),
+            x.id === v.id,
+          ),
+        );
+      }),
   );
   const lang = $("output").value;
   $("brief").placeholder =
@@ -169,6 +214,11 @@ function render() {
     ["recipe", "프롬프트 작업실", "Prompt studio"],
     ["reset", "초기화", "Reset"],
     ["styleLabel", "표현 스타일", "Style"],
+    [
+      "adultLabel",
+      "성인용 포함 · 전체 7,162개",
+      "Include mature references · all 7,162",
+    ],
     ["outputLabel", "프롬프트 언어", "Prompt language"],
     ["sixLabel", "구도 6가지 만들기", "Create six compositions"],
     ["copy", "프롬프트 복사", "Copy prompt"],
@@ -203,7 +253,13 @@ $("query").oninput = () => {
   gallery();
 };
 $("suggest").onclick = () => {
-  Object.assign(chosen, suggest(rows, +$("style").value));
+  Object.assign(
+    chosen,
+    suggest(
+      rows.filter((r) => !r.adult),
+      +$("style").value,
+    ),
+  );
   shot = 0;
   $("six").checked = true;
   gallery();
