@@ -76,3 +76,13 @@ Each try-on was generated with a single outfit reference and the saved Framepair
 - **097–104 계절의 한복 / Hanbok through the Seasons** — 석주선기념박물관 복식 자료를 참고한 현대 창작복입니다. 다례복 치마에 나타난 목련 무늬를 한영 설명에 반영했습니다.
 - **105–112 일하는 손 / Working Hands** — 한지 공방의 긴 방수 앞치마와 남대문 수선사의 짧은 허리 앞치마 등 작업 동작에 맞춰 상상한 촬영용 의상입니다.
 - **113–120 서울의 주말 / Seoul Weekends** — 위 한국민족문화대백과사전의 시대별 바지 자료를 참고해 1970년대 명동부터 2020년대 뚝섬까지 일상복의 기장과 신발을 달리했습니다.
+
+## KR-121–160 · 일과가 보이는 옷 / A Day in Costume
+
+- **121–128 극장 앞에서 / Outside the Theater** — 위 드라마 의상 분석과 청바지 변천 자료를 참고했습니다. 매표원의 골덴 멜빵치마와 식자공의 면 작업복은 앞여밈과 주머니 위치를 달리했습니다.
+- **129–136 무대의 질감 / Stage Textures** — SSENSE 스타일리스트 인터뷰를 바탕으로 무대 동작에 따라 데님 점프수트, 타탄 랩스커트, 튈 겹치마를 구성했습니다.
+- **137–144 한옥의 사계 / Hanok Seasons** — 석주선기념박물관의 복식 전시와 제주 갈옷 자료를 참고해 모시 저고리의 짧은 소매, 감물 배자와 누비 두루마기의 겹침을 현대적으로 해석했습니다.
+- **145–152 작업대 옆에서 / At the Workbench** — 위 앞치마 소재와 조리 현장 자료를 참고했습니다. 미용사 앞치마의 사선 밑단과 조경 현장 조끼의 덧붙인 주머니를 사진에 맞춰 기록했습니다.
+- **153–160 서울의 약속 / Meeting in Seoul** — 한국민족문화대백과사전의 나팔바지·청바지 항목과 Vogue 서울 거리 사진을 참고해 충무로 극장 앞의 통굽 구두부터 서촌의 겨울 장보기 차림까지 구성했습니다.
+
+단독 의상 40벌의 여밈, 주름, 신발과 바닥 그림자를 검수했습니다. 사진기자의 잔체크 셔츠와 서점 대표의 종아리 길이 원피스 등 결과에 맞춰 설명을 다듬었습니다. The 40 standalone outfits were reviewed for fastenings, drape, footwear and contact shadows. Captions reflect the finished images, while the catalog retains the original generation prompts.
