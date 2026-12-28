@@ -8,6 +8,7 @@ export async function bundled() {
     );
   return [
     ...(await load("korea")),
+    ...(await load("cast")),
     ...(await load("originals")),
     ...(await load("shisei")),
   ];

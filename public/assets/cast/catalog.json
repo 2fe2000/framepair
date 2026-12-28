@@ -1,0 +1,574 @@
+[
+  {
+    "id": "PHOTO-022",
+    "type": "card",
+    "cast": {
+      "ko": "현장",
+      "en": "Documentary"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "윤여정",
+      "en": "Youn Yuh-jung"
+    },
+    "ko": "바람에 흩날리는 흰머리와 둥근 안경, 밝은 야외 배경",
+    "en": "Windblown grey hair and round glasses against a bright outdoor background",
+    "tags": "윤여정 Youn Yuh-jung 2026 현장 Documentary 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-022.webp",
+    "thumb": "/assets/cast/PHOTO-022-thumb.webp",
+    "credit": {
+      "author": "TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:Youn_Yuh-jung_in_February_2026.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0"
+    },
+    "width": 420,
+    "height": 582
+  },
+  {
+    "id": "PHOTO-010",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2019",
+    "title": {
+      "ko": "마동석",
+      "en": "Don Lee"
+    },
+    "ko": "마이크를 들고 말하는 순간, 흰 셔츠 주름과 회색 배경",
+    "en": "Caught mid-sentence holding a microphone, creased white shirt against a grey backdrop",
+    "tags": "마동석 Don Lee 2019 행사 Events 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-010.webp",
+    "thumb": "/assets/cast/PHOTO-010-thumb.webp",
+    "credit": {
+      "author": "Gage Skidmore",
+      "source": "https://commons.wikimedia.org/wiki/File:Don_Lee_by_Gage_Skidmore.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0",
+      "label": "CC BY-SA 3.0"
+    },
+    "width": 420,
+    "height": 587
+  },
+  {
+    "id": "PHOTO-006",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "한소희",
+      "en": "Han So-hee"
+    },
+    "ko": "영화제 플래시가 어깨와 뺨에 닿는 비스듬한 구도",
+    "en": "Festival flash on cheek and shoulder in a three-quarter view",
+    "tags": "한소희 Han So-hee 2025 행사 Events 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-006.webp",
+    "thumb": "/assets/cast/PHOTO-006-thumb.webp",
+    "credit": {
+      "author": "Desmond Herzfelder",
+      "source": "https://commons.wikimedia.org/wiki/File:Han_So-Hee_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0"
+    },
+    "width": 420,
+    "height": 563
+  },
+  {
+    "id": "PHOTO-045",
+    "type": "card",
+    "cast": {
+      "ko": "무대",
+      "en": "Stage"
+    },
+    "year": "2012",
+    "title": {
+      "ko": "전통 무용",
+      "en": "Traditional dance"
+    },
+    "ko": "쪽진 머리와 장식의 뒷모습, 따뜻한 무대 반사광",
+    "en": "Back view of a decorated hair bun under warm reflected stage light",
+    "tags": "전통 무용 Traditional dance 2012 무대 Stage 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-045.webp",
+    "thumb": "/assets/cast/PHOTO-045-thumb.webp",
+    "credit": {
+      "author": "cloud.shepherd",
+      "source": "https://commons.wikimedia.org/wiki/File:Hair_style_for_traditional_Korean_dance_%288015361870%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "label": "CC BY 2.0"
+    },
+    "width": 420,
+    "height": 258
+  },
+  {
+    "id": "PHOTO-013",
+    "type": "card",
+    "cast": {
+      "ko": "패션",
+      "en": "Fashion"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "뷔",
+      "en": "V"
+    },
+    "ko": "밝은 통로의 역광, 헝클어진 앞머리와 느슨한 타이",
+    "en": "Backlit walkway, tousled fringe and loosely knotted tie",
+    "tags": "뷔 V 2025 패션 Fashion 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-013.webp",
+    "thumb": "/assets/cast/PHOTO-013-thumb.webp",
+    "credit": {
+      "author": "티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:BTS%27s_V_20251004_04.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0"
+    },
+    "width": 420,
+    "height": 508
+  },
+  {
+    "id": "PHOTO-074",
+    "type": "card",
+    "cast": {
+      "ko": "현장",
+      "en": "Documentary"
+    },
+    "year": "2016",
+    "title": {
+      "ko": "계단의 뒷모습",
+      "en": "Stairwell"
+    },
+    "ko": "역광이 들어오는 계단에 멈춘 뒷모습을 담은 흑백사진",
+    "en": "Black and white rear view of a person pausing on backlit stairs",
+    "tags": "계단의 뒷모습 Stairwell 2016 현장 Documentary 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-074.webp",
+    "thumb": "/assets/cast/PHOTO-074-thumb.webp",
+    "credit": {
+      "author": "Roberto Ciucci",
+      "source": "https://commons.wikimedia.org/wiki/File:Think_for_a_minute_%2826739532413%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "label": "CC BY 2.0"
+    },
+    "width": 420,
+    "height": 716
+  },
+  {
+    "id": "PHOTO-007",
+    "type": "card",
+    "cast": {
+      "ko": "패션",
+      "en": "Fashion"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "정호연",
+      "en": "HoYeon Jung"
+    },
+    "ko": "야외의 확산광과 자연스럽게 풀린 긴 웨이브",
+    "en": "Soft outdoor daylight on loose natural waves",
+    "tags": "정호연 HoYeon Jung 2026 패션 Fashion 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-007.webp",
+    "thumb": "/assets/cast/PHOTO-007-thumb.webp",
+    "credit": {
+      "author": "Gabriel Hutchinson",
+      "source": "https://commons.wikimedia.org/wiki/File:Jung_Ho-Yeon_at_the_2026_Cannes_Film_Festival_03_%28cropped2%29.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "label": "CC BY-SA 4.0"
+    },
+    "width": 420,
+    "height": 527
+  },
+  {
+    "id": "PHOTO-037",
+    "type": "card",
+    "cast": {
+      "ko": "무대",
+      "en": "Stage"
+    },
+    "year": "2010",
+    "title": {
+      "ko": "부활 공연",
+      "en": "Boohwal live"
+    },
+    "ko": "관객 너머로 본 밴드 무대, 녹색 조명과 어두운 전경",
+    "en": "Concert seen over the audience with green stage lights and dark foreground",
+    "tags": "부활 공연 Boohwal live 2010 무대 Stage 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-037.webp",
+    "thumb": "/assets/cast/PHOTO-037-thumb.webp",
+    "credit": {
+      "author": "Newone310 at English Wikipedia",
+      "source": "https://commons.wikimedia.org/wiki/File:2010_Boohwal_US_concert.png",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0",
+      "label": "CC BY-SA 3.0"
+    },
+    "width": 420,
+    "height": 315
+  },
+  {
+    "id": "PHOTO-017",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "손예진",
+      "en": "Son Ye-jin"
+    },
+    "ko": "밝게 웃을 때 눈가에 생기는 주름, 어깨 위 진주 장식",
+    "en": "Creases at the corners of the eyes during a broad smile and pearl shoulder details",
+    "tags": "손예진 Son Ye-jin 2026 행사 Events 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-017.webp",
+    "thumb": "/assets/cast/PHOTO-017-thumb.webp",
+    "credit": {
+      "author": "TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:Son_Ye-jin_in_May_2026.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0"
+    },
+    "width": 420,
+    "height": 571
+  },
+  {
+    "id": "PHOTO-042",
+    "type": "card",
+    "cast": {
+      "ko": "현장",
+      "en": "Documentary"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "야구장",
+      "en": "Ballpark"
+    },
+    "ko": "그물 너머로 본 야구 선수의 전신과 공을 던지는 순간",
+    "en": "Full-length ballplayer seen through netting with the ball in midair",
+    "tags": "야구장 Ballpark 2025 현장 Documentary 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-042.webp",
+    "thumb": "/assets/cast/PHOTO-042-thumb.webp",
+    "credit": {
+      "author": "Seohae1999",
+      "source": "https://commons.wikimedia.org/wiki/File:Choi_Minseok_2025.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "label": "CC BY-SA 4.0"
+    },
+    "width": 420,
+    "height": 560
+  },
+  {
+    "id": "PHOTO-005",
+    "type": "card",
+    "cast": {
+      "ko": "인물",
+      "en": "Portrait"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "공유",
+      "en": "Gong Yoo"
+    },
+    "ko": "고개를 살짝 돌리고 위를 보는 시선, 검정 터틀넥과 따뜻한 배경",
+    "en": "Slight head turn with an upward glance, black turtleneck against a warm backdrop",
+    "tags": "공유 Gong Yoo 2026 인물 Portrait 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-005.webp",
+    "thumb": "/assets/cast/PHOTO-005-thumb.webp",
+    "credit": {
+      "author": "Republic of Korea",
+      "source": "https://commons.wikimedia.org/wiki/File:Gong_Yoo_in_2026.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "label": "CC BY-SA 4.0"
+    },
+    "width": 420,
+    "height": 566
+  },
+  {
+    "id": "PHOTO-014",
+    "type": "card",
+    "cast": {
+      "ko": "패션",
+      "en": "Fashion"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "제니",
+      "en": "Jennie"
+    },
+    "ko": "흰색 테두리가 있는 검정 의상, 중립적인 배경에 긴 웨이브",
+    "en": "Long waves against a neutral backdrop and a black outfit with white edging",
+    "tags": "제니 Jennie 2026 패션 Fashion 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-014.webp",
+    "thumb": "/assets/cast/PHOTO-014-thumb.webp",
+    "credit": {
+      "author": "티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:20260526_Jennie_Kim_04.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0"
+    },
+    "width": 420,
+    "height": 535
+  },
+  {
+    "id": "PHOTO-009",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "김고은",
+      "en": "Kim Go-eun"
+    },
+    "ko": "어깨 너머를 돌아보는 동작, 옆으로 흐르는 단발",
+    "en": "Glancing back over one shoulder with a moving bob",
+    "tags": "김고은 Kim Go-eun 2026 행사 Events 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-009.webp",
+    "thumb": "/assets/cast/PHOTO-009-thumb.webp",
+    "credit": {
+      "author": "TV10 / Ten Asia",
+      "source": "https://commons.wikimedia.org/wiki/File:050826_Kim_Go-eun_at_the_2026_Baeksang_Arts_Awards.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0"
+    },
+    "width": 420,
+    "height": 560
+  },
+  {
+    "id": "PHOTO-000",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "아이유",
+      "en": "IU"
+    },
+    "ko": "따뜻한 실내 행사 조명, 손을 들어 인사하는 순간",
+    "en": "Warm indoor event light and a hand raised in greeting",
+    "tags": "아이유 IU 2026 행사 Events 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-000.webp",
+    "thumb": "/assets/cast/PHOTO-000-thumb.webp",
+    "credit": {
+      "author": "티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:IU_at_the_Est%C3%A9e_Lauder_launch_event%2C_26_February_2026_%2810%29.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0"
+    },
+    "width": 420,
+    "height": 596
+  },
+  {
+    "id": "PHOTO-011",
+    "type": "card",
+    "cast": {
+      "ko": "인물",
+      "en": "Portrait"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "이정재",
+      "en": "Lee Jung-jae"
+    },
+    "ko": "정면에서 옅은 미소, 어두운 재킷과 적갈색 배경",
+    "en": "Frontal portrait with a small smile, dark jacket and russet backdrop",
+    "tags": "이정재 Lee Jung-jae 2024 인물 Portrait 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-011.webp",
+    "thumb": "/assets/cast/PHOTO-011-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:240305_Lee_Jung-jae_%28cropped%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0"
+    },
+    "width": 420,
+    "height": 561
+  },
+  {
+    "id": "PHOTO-012",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "지수",
+      "en": "Jisoo"
+    },
+    "ko": "보랏빛 무대에서 두 손을 모은 반신 구도",
+    "en": "Hands loosely clasped in a waist-up view on a lavender stage",
+    "tags": "지수 Jisoo 2026 행사 Events 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-012.webp",
+    "thumb": "/assets/cast/PHOTO-012-thumb.webp",
+    "credit": {
+      "author": "티비텐 TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:Jisoo_at_Boyfriend_on_Demand_press_conference_on_26022026_%2812%29.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0"
+    },
+    "width": 420,
+    "height": 655
+  },
+  {
+    "id": "PHOTO-002",
+    "type": "card",
+    "cast": {
+      "ko": "인물",
+      "en": "Portrait"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "김수현",
+      "en": "Kim Soo-hyun"
+    },
+    "ko": "푸른 행사 배경, 어깨를 비스듬히 돌린 검정 정장",
+    "en": "Blue event backdrop, shoulders turned at an angle in a black suit",
+    "tags": "김수현 Kim Soo-hyun 2024 인물 Portrait 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-002.webp",
+    "thumb": "/assets/cast/PHOTO-002-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:Kim_Soo-hyun_in_August_2024_-_2.png",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0"
+    },
+    "width": 420,
+    "height": 532
+  },
+  {
+    "id": "PHOTO-015",
+    "type": "card",
+    "cast": {
+      "ko": "인물",
+      "en": "Portrait"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "정국",
+      "en": "Jung Kook"
+    },
+    "ko": "한쪽으로 향한 시선과 어두운 배경에 비친 행사 조명",
+    "en": "Off-axis gaze with event lighting against a dark wall",
+    "tags": "정국 Jung Kook 2026 인물 Portrait 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-015.webp",
+    "thumb": "/assets/cast/PHOTO-015-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:Jung_Kook_of_BTS%2C_February_12%2C_2026_%281%29.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0"
+    },
+    "width": 420,
+    "height": 604
+  },
+  {
+    "id": "PHOTO-016",
+    "type": "card",
+    "cast": {
+      "ko": "패션",
+      "en": "Fashion"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "박서준",
+      "en": "Park Seo-joon"
+    },
+    "ko": "적갈색 재킷의 가죽 질감, 옆머리에 비친 보랏빛 조명",
+    "en": "Russet leather jacket with violet light grazing the hair",
+    "tags": "박서준 Park Seo-joon 2026 패션 Fashion 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-016.webp",
+    "thumb": "/assets/cast/PHOTO-016-thumb.webp",
+    "credit": {
+      "author": "TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:Park_Seo-joon_in_March_2026.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0"
+    },
+    "width": 420,
+    "height": 588
+  },
+  {
+    "id": "PHOTO-019",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "송혜교",
+      "en": "Song Hye-kyo"
+    },
+    "ko": "베이지 재킷과 분홍 배경의 은은한 색 대비, 인사하는 손",
+    "en": "Pale beige jacket against a pink backdrop, hand raised in greeting",
+    "tags": "송혜교 Song Hye-kyo 2026 행사 Events 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-019.webp",
+    "thumb": "/assets/cast/PHOTO-019-thumb.webp",
+    "credit": {
+      "author": "Republic of Korea",
+      "source": "https://commons.wikimedia.org/wiki/File:Song_Hye-kyo_in_2026.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "label": "CC BY-SA 4.0"
+    },
+    "width": 420,
+    "height": 561
+  },
+  {
+    "id": "PHOTO-020",
+    "type": "card",
+    "cast": {
+      "ko": "패션",
+      "en": "Fashion"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "지드래곤",
+      "en": "G-Dragon"
+    },
+    "ko": "보타이와 꽃 브로치가 있는 턱시도, 옆을 보는 시선",
+    "en": "Sideways glance in a tuxedo with a bow tie and floral brooch",
+    "tags": "지드래곤 G-Dragon 2025 패션 Fashion 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-020.webp",
+    "thumb": "/assets/cast/PHOTO-020-thumb.webp",
+    "credit": {
+      "author": "티비텐 TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:G-Dragon_in_October_2025.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0"
+    },
+    "width": 420,
+    "height": 586
+  },
+  {
+    "id": "PHOTO-021",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2023",
+    "title": {
+      "ko": "RM",
+      "en": "RM"
+    },
+    "ko": "정면 플래시로 벽에 생긴 그림자와 데님 레이어",
+    "en": "Direct flash casting a shadow on the wall behind a denim layer",
+    "tags": "RM RM 2023 행사 Events 사진 실사 real photo Korean",
+    "url": "/assets/cast/PHOTO-021.webp",
+    "thumb": "/assets/cast/PHOTO-021-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0"
+    },
+    "width": 420,
+    "height": 514
+  }
+]

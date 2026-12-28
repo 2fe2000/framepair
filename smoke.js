@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 const catalog = JSON.parse(readFileSync("public/assets/korea/catalog.json"));
+
 import { chromium } from "@playwright/test";
 import assert from "node:assert/strict";
 const browser = await chromium.launch({ channel: "chrome" });
@@ -12,13 +13,35 @@ try {
     page.on("pageerror", (err) => console.error(err));
     await page.goto("http://127.0.0.1:4317");
     const click = (s) => page.locator(s).first().click();
+    await click("#grid article > button:first-child");
+    assert.equal(await page.locator("#credit a").count(), 2);
+    await click(".heart");
+    await click("#saved");
+    assert.equal(await page.locator("#grid article").count(), 1);
+    await page.selectOption("#layout", "3x3");
+    assert.match(await page.inputValue("#prompt"), /9컷/);
+    await page.selectOption("#layout", "cast");
+    assert.match(await page.inputValue("#prompt"), /서로 다른/);
+    await click("#saved");
+    await click("#reset");
+    await page.waitForFunction(
+      () => document.querySelector("#grid img")?.naturalWidth > 0,
+    );
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.waitForFunction(() =>
+      [...document.querySelectorAll("#grid img")]
+        .slice(0, 8)
+        .every((x) => x.naturalWidth > 0),
+    );
+    await page.screenshot({ path: "/tmp/cast-" + width + ".png" });
+    await click("nav button:nth-child(2)");
     await page.locator("#collections button").getByText("한국 컬렉션").click();
     assert.equal(
       await page.innerText("#count"),
       catalog.length.toLocaleString("ko-KR") + "개",
     );
     await click("#fits");
-    assert.equal(await page.locator("#grid button").count(), 10);
+    assert.equal(await page.locator("#grid article").count(), 10);
     await click("#grid button");
     await page.waitForFunction(
       () =>
@@ -38,7 +61,7 @@ try {
     await click("#fits");
     await page.locator("#collections button").getByText("한복").click();
     await page.locator("#eraBar button").getByText("16세기").click();
-    assert.ok((await page.locator("#grid button").count()) >= 1);
+    assert.ok((await page.locator("#grid article").count()) >= 1);
     await click("#grid button");
     assert.match(await page.inputValue("#prompt"), /긴 저고리/);
     await click("#language");
@@ -96,10 +119,11 @@ try {
     await click("#save");
     assert.equal((await download).suggestedFilename(), "framepair-ko.txt");
     page.on("dialog", (d) => d.accept());
+    await page.getByText("External cards", { exact: true }).click();
     await click("#adult");
-    assert.match(await page.innerText("#count"), /1,000/);
+    assert.equal(await page.innerText("#count"), "1,000 references");
     await click("#adult");
-    assert.match(await page.innerText("#count"), /620/);
+    assert.equal(await page.innerText("#count"), "620 references");
     console.log(width, "ok");
     await page.close();
   }

@@ -48,7 +48,7 @@ server.registerTool(
   "compose",
   {
     description:
-      "Compose one or six prompts. Attach images in returned order. 인물과 캐릭터는 하나만 선택. Style 0 daylight, 1 fashion, 2 film, 3 illustration.",
+      "Compose one or six prompts. Attach images in returned order. 인물과 캐릭터는 하나만 선택. Style 0 daylight, 1 fashion, 2 film, 3 illustration, 4 documentary, 5 cinema. Grid layout returns a single prompt and requires six=false.",
     inputSchema: {
       includeMature: z
         .boolean()
@@ -56,12 +56,13 @@ server.registerTool(
         .describe("Only for adults who explicitly request mature content"),
       ids: z.array(z.string()).min(1).max(3),
       lang: z.enum(["ko", "en"]),
-      style: z.number().int().min(0).max(3).default(0),
+      style: z.number().int().min(0).max(5).default(0),
       brief: z.string().default(""),
+      layout: z.enum(["single", "2x2", "3x2", "3x3", "cast"]).default("single"),
       six: z.boolean().default(false),
     },
   },
-  ({ ids, lang, style, brief, six, includeMature }) => {
+  ({ ids, lang, style, brief, six, layout, includeMature }) => {
     const refs = ids.map((id) =>
       resolveRef(
         rows.filter((r) => includeMature || !r.adult),
@@ -71,7 +72,7 @@ server.registerTool(
     if (refs.includes(undefined)) throw Error("Unknown ID");
     return result({
       images: refs.map((x) => x.url),
-      prompts: compose(refs, lang, style, brief, six),
+      prompts: compose(refs, lang, style, brief, six, layout),
     });
   },
 );

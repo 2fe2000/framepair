@@ -6,7 +6,10 @@
   /><title>Framepair — Reference Studio</title
   ><link rel="stylesheet" href="/style.css" />
   <header>
-    <strong><i></i>Framepair</strong><button id="language">English</button>
+    <strong><i></i>Framepair</strong><input type="search" id="query" /><button
+      id="saved"
+    ></button
+    ><button id="language">English</button>
   </header>
   <main>
     <section>
@@ -22,6 +25,7 @@
         /></label>
       </div>
       <nav></nav>
+      <div id="themes"></div>
       <div id="collections"></div>
       <div id="eraBar"></div>
       <label id="fitToggle" class="check"
@@ -30,19 +34,21 @@
       <label class="check"
         ><input id="adult" type="checkbox" /><span id="adultLabel"></span
       ></label>
-      <input type="search" id="query" />
+
       <div class="line">
         <small id="count"></small><button id="random"></button>
       </div>
+      <p id="empty" hidden></p>
       <div id="grid"></div>
       <button id="more"></button>
     </section>
-    <aside>
+    <aside id="studio">
       <div class="line">
         <h2 id="recipe"></h2>
         <button id="reset"></button>
       </div>
       <div id="slots"></div>
+      <small id="credit" hidden></small>
       <div id="detail" hidden></div>
       <div id="compare" hidden></div>
       <div id="angles"></div>
@@ -60,11 +66,16 @@
       >
       <button id="suggest"></button
       ><textarea id="brief" rows="2" maxlength="1500"></textarea>
+      <label
+        ><span id="layoutLabel"></span
+        ><select id="layout"></select
+      ></label>
+      <div id="sheetInfo"></div>
       <label class="check"
         ><input id="six" type="checkbox" /><span id="sixLabel"></span
       ></label>
       <div id="shots"></div>
-      <textarea id="prompt" readonly rows="10"></textarea>
+      <textarea id="prompt" readonly rows="5"></textarea>
       <div class="actions">
         <button id="copy"></button><button id="save"></button>
       </div>
@@ -73,6 +84,7 @@
       ><a id="result" download="framepair.png"></a>
     </aside>
   </main>
+  <a href="#studio" id="jump"></a>
   <footer>
     Framepair ·
     <a href="https://github.com/anhao/ai-pose-gallery-zh"

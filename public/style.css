@@ -125,7 +125,7 @@ footer {
   gap: 14px 11px;
   margin: 10px 0 20px;
 }
-#grid button {
+#grid article > button:first-child {
   overflow: hidden;
   padding: 0 0 11px;
   text-align: left;
@@ -145,7 +145,7 @@ img {
   background: #eeefea;
   margin-bottom: 11px;
 }
-#grid button.active {
+#grid article > button:first-child.active {
   outline: 3px solid #aedc4e;
 }
 aside {
@@ -324,4 +324,347 @@ nav {
   object-fit: contain;
   border-radius: 8px;
   margin-bottom: 4px;
+}
+
+/* Library and composer */
+:root {
+  --ink: #19191d;
+  --accent: #6041dc;
+  --line: #e7e6ec;
+  --fog: #f5f5f8;
+}
+body {
+  background: white;
+  color: var(--ink);
+  font-size: 14px;
+}
+header,
+main,
+footer {
+  max-width: 1920px;
+  padding: 20px 3vw;
+}
+header {
+  gap: 18px;
+  border-color: var(--line);
+}
+header strong {
+  margin-right: 2vw;
+}
+i {
+  border-color: var(--ink);
+  box-shadow: 5px 3px #a994ff;
+}
+#query {
+  flex: 1;
+  margin: 0;
+  background: var(--fog);
+  border: 1px solid transparent;
+  border-radius: 32px;
+  padding: 14px 22px;
+}
+button,
+select,
+textarea,
+.upload {
+  border-color: var(--line);
+}
+button:hover,
+.upload:hover {
+  border-color: var(--accent);
+}
+:focus-visible,
+#query:focus {
+  outline: 3px solid #ae9afa;
+  outline-offset: 2px;
+}
+button.active,
+#copy {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+#copy {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+#saved,
+.upload,
+#language {
+  border-radius: 24px;
+  padding: 10px 16px;
+}
+main {
+  grid-template-columns: minmax(0, 1fr) clamp(325px, 27vw, 410px);
+  gap: 2.4vw;
+}
+section {
+  min-width: 0;
+}
+h1 {
+  font-size: 26px;
+  margin: 8px 0 15px;
+}
+nav {
+  justify-content: flex-start;
+  border-bottom: 1px solid var(--line);
+  gap: 20px;
+}
+nav button,
+nav button.active {
+  color: #74737c;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  flex: none;
+  width: auto;
+  padding: 12px 2px;
+  font-size: 16px;
+  border-bottom: 3px solid transparent;
+}
+nav button.active {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+#themes {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 10px 0 16px;
+}
+#themes:empty {
+  display: none;
+}
+#themes button,
+#collections button,
+#eraBar button {
+  background: var(--fog);
+  border: 0;
+  border-radius: 24px;
+  font-size: 13px;
+  padding: 8px 13px;
+}
+#themes button.active,
+#collections button.active,
+#eraBar button.active {
+  background: var(--ink);
+  color: white;
+}
+#themes button:hover,
+#collections button:hover,
+#eraBar button:hover {
+  box-shadow: inset 0 0 0 1px #ad9aff;
+}
+.check,
+#sheetInfo {
+  font-size: 12px;
+  color: #656370;
+  font-weight: 500;
+  line-height: 1.5;
+}
+input {
+  accent-color: var(--accent);
+}
+#grid {
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 20px 14px;
+  margin-top: 4px;
+}
+article {
+  position: relative;
+  min-width: 0;
+}
+#grid article > button:first-child {
+  border: 0;
+  width: 100%;
+  padding: 0 0 5px;
+  text-indent: 2px;
+  background: white;
+  color: var(--ink);
+  font-size: 14px;
+  border-radius: 15px 15px 4px 4px;
+}
+#grid article > button:first-child.active {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 14px;
+}
+#grid img {
+  border-radius: 14px;
+  background: var(--fog);
+  margin-bottom: 9px;
+}
+#grid .portrait img {
+  object-fit: cover;
+  object-position: 50% 25%;
+}
+#credit {
+  display: block;
+  margin-bottom: 12px;
+}
+#credit a {
+  color: var(--accent);
+}
+#grid small {
+  display: block;
+  color: #72717e;
+  font-size: 12px;
+  font-weight: 450;
+  margin-top: 2px;
+}
+.heart {
+  position: absolute;
+  right: 9px;
+  top: 9px;
+  border: 0;
+  background: #fffffff0;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font: 21px/1 system-ui;
+  padding: 0;
+  box-shadow: 0 1px 7px #10082015;
+}
+.heart[aria-pressed="true"] {
+  color: #cf2652;
+}
+article:hover img {
+  filter: brightness(0.95);
+}
+aside {
+  border-color: var(--line);
+  box-shadow: 0 6px 32px #211c3b08;
+  top: 16px;
+  max-height: calc(100dvh - 32px);
+}
+#slots button,
+#prompt,
+#detail {
+  background: var(--fog);
+}
+#slots button {
+  font-size: 12px;
+  padding: 5px;
+}
+#slots img {
+  object-fit: contain;
+}
+#generate,
+#suggest {
+  background: #f1edff;
+  color: #4b31b5;
+  border: 0;
+}
+#suggest {
+  margin: 2px 0 4px;
+}
+#jump {
+  display: none;
+}
+#more {
+  background: var(--fog);
+  border: 0;
+}
+@media (max-width: 900px) {
+  header {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 4vw;
+  }
+  header strong {
+    font-size: 21px;
+    margin-right: auto;
+  }
+  #saved,
+  #language,
+  .upload {
+    font-size: 12px;
+    padding: 9px;
+  }
+  #query {
+    order: 4;
+    flex-basis: 100%;
+    padding: 12px 16px;
+  }
+  main {
+    display: block;
+    padding: 10px 4vw;
+  }
+  nav {
+    justify-content: space-between;
+    gap: 4px;
+  }
+  nav button,
+  nav button.active {
+    font-size: 14px;
+  }
+  #themes,
+  #collections,
+  #eraBar {
+    flex-wrap: nowrap;
+    overflow: auto;
+    scrollbar-width: none;
+  }
+  #themes button,
+  #collections button,
+  #eraBar button {
+    flex-shrink: 0;
+  }
+  #grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(145px, 45%), 1fr));
+    max-height: 58dvh;
+    gap: 14px 10px;
+    overscroll-behavior: auto;
+  }
+  #jump {
+    display: block;
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #21007830;
+  }
+
+  aside {
+    max-height: none;
+    position: static;
+  }
+}
+#grid.photos {
+  display: block;
+  columns: 185px;
+  column-gap: 14px;
+}
+#grid.photos article {
+  break-inside: avoid;
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 16px;
+  vertical-align: top;
+}
+#grid.photos .portrait img {
+  aspect-ratio: auto;
+  height: auto;
+  object-fit: contain;
+}
+#grid.photos article > button:first-child {
+  display: block;
+}
+#angles:empty,
+#variants:empty,
+#shots:empty {
+  display: none;
+}
+@media (max-width: 900px) {
+  #grid.photos {
+    display: grid;
+    columns: auto;
+    align-items: start;
+  }
+  #grid.photos article {
+    margin: 0;
+  }
 }

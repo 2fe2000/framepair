@@ -13,8 +13,9 @@ import {
 const rows = JSON.parse(readFileSync("public/catalog.json"));
 const korean = JSON.parse(readFileSync("public/assets/korea/catalog.json"));
 const count = korean.length;
+const cast = JSON.parse(readFileSync("public/assets/cast/catalog.json"));
 test("Every entry has Korean and English instructions", () => {
-  assert.equal(rows.length, 8807 + count);
+  assert.equal(rows.length, 8807 + count + cast.length);
   for (const r of rows) {
     const ko = compose([r], "ko")[0],
       en = compose([r], "en")[0];
@@ -63,6 +64,14 @@ test("Real MCP stdio search and compose", async () => {
     });
     assert.equal(b.images[0], a.items[0].url);
     assert.equal(b.prompts.length, 6);
+    const c = await call("compose", {
+      ids: [cast[0].id],
+      lang: "en",
+      style: 5,
+      layout: "3x2",
+    });
+    assert.equal(c.prompts.length, 1);
+    assert.match(c.prompts[0], /3 columns and 2 rows/);
   } finally {
     await client.close();
   }
@@ -119,7 +128,7 @@ test("Full file inventory and pair prompts", () => {
       .filter((u) => u.startsWith("https://ai-pose-gallery.anhao.app/")),
   );
   assert.equal(urls.size, 13568);
-  assert.equal(rows.filter((r) => !r.adult).length, 5793 + count);
+  assert.equal(rows.filter((r) => !r.adult).length, 5793 + count + cast.length);
   assert.equal(rows.filter((r) => r.depth).length, 2383);
   assert.equal(rows.flatMap((r) => r.views || []).length, 1889);
   for (const r of rows.filter((r) => r.pair)) {
@@ -134,7 +143,7 @@ test("Every bundled image has a local WebP file", () => {
       .flatMap((x) => [x.url, x.thumb, x.fit].filter(Boolean))
       .filter((x) => x.startsWith("/assets/")),
   );
-  assert.equal(urls.size, 10000 + 2 * count);
+  assert.equal(urls.size, 10000 + 2 * (count + cast.length));
   for (const url of urls)
     assert.equal(
       readFileSync("public" + url).toString("ascii", 8, 12),
@@ -164,5 +173,40 @@ test("Korean collection search, era filters, prompt fidelity and examples", asyn
   for (const x of looks) {
     assert.match(compose([x], "ko")[0], /장식의 수/);
     assert.match(compose([x], "en")[0], /trim placement/);
+  }
+});
+
+test("Bilingual contact sheets keep single prompt and separate casting from identity", () => {
+  assert.ok(cast.length >= 12);
+  for (const x of cast) {
+    assert.ok(
+      x.credit.source.startsWith("https://commons.wikimedia.org/wiki/File:"),
+    );
+    assert.ok(x.credit.label.startsWith("CC BY"));
+    assert.ok(x.credit.author);
+    assert.ok(x.credit.license.includes("creativecommons.org"));
+    assert.match(compose([x], "en")[0], /without copying/);
+  }
+  assert.equal(new Set(cast.map((x) => x.ko)).size, cast.length);
+  assert.equal(
+    new Set(cast.map((x) => readFileSync("public" + x.url).toString("base64")))
+      .size,
+    cast.length,
+  );
+  for (const lang of ["ko", "en"]) {
+    for (const layout of ["2x2", "3x2", "3x3"]) {
+      const a = compose([cast[0], korean[0]], lang, 4, "", false, layout);
+      assert.equal(a.length, 1);
+      assert.equal(
+        a[0].match(/^\d+\. /gm).length,
+        layout.split("x").reduce((a, b) => a * b),
+      );
+      assert.doesNotMatch(a[0], /Exclude grids|분할 화면/);
+      assert.ok(a[0].includes(cast[0][lang]));
+      assert.throws(() => compose([cast[0]], lang, 0, "", true, layout));
+    }
+    const [p] = compose([cast[0]], lang, 5, "", false, "cast");
+    assert.match(p, /서로 다른|four different/);
+    assert.doesNotMatch(p, /Preserve facial|비대칭/);
   }
 });

@@ -12,7 +12,10 @@ const $ = (id) => document.getElementById(id);
 let ui = localStorage.ui || (navigator.language.startsWith("ko") ? "ko" : "en");
 let collection = "all",
   era = "";
-let type = "look",
+let theme = "",
+  savedOnly = false;
+const saved = new Set(JSON.parse(localStorage.framepairSaved || "[]"));
+let type = "card",
   limit = 24,
   chosen = {},
   shot = 0,
@@ -80,6 +83,7 @@ function pick(x) {
 }
 function tab(k) {
   type = k;
+  theme = "";
   limit = 24;
   $("query").value = "";
   gallery();
@@ -89,10 +93,36 @@ function gallery() {
     .querySelector("nav")
     .replaceChildren(
       ...types
-        .filter((k) => !offline || ["look", "pose"].includes(k))
+        .filter((k) => !offline || ["card", "look", "pose"].includes(k))
         .map((k) => button(name(k), () => tab(k), type === k)),
     );
   const isLook = type === "look";
+  $("saved").textContent =
+    t("저장함", "Saved") + " " + rows.filter((x) => saved.has(x.id)).length;
+  $("saved").classList.toggle("active", savedOnly);
+  $("saved").setAttribute("aria-pressed", savedOnly);
+  const themes = new Map(
+    rows.filter((r) => r.cast).map((r) => [r.cast.en, r.cast]),
+  );
+  $("themes").replaceChildren(
+    ...(type === "card"
+      ? [
+          ["", t("실제 촬영", "Photography")],
+          ...Array.from(themes, ([id, val]) => [id, val[ui]]),
+          ...(offline ? [] : [["legacy", t("외부 카드", "External cards")]]),
+        ].map(([key, label]) =>
+          button(
+            label,
+            () => {
+              theme = key;
+              limit = 24;
+              gallery();
+            },
+            theme === key,
+          ),
+        )
+      : []),
+  );
   $("collections").replaceChildren(
     ...(isLook
       ? Object.entries(collections).map(([key, labels]) =>
@@ -146,12 +176,33 @@ function gallery() {
     isLook && era ? looks.filter((x) => x.era === era) : looks,
     type,
     $("query").value,
-  ).filter((x) => !isLook || !$("fits").checked || x.fit);
+  ).filter(
+    (x) =>
+      (!isLook || !$("fits").checked || x.fit) &&
+      (type !== "card" ||
+        (theme === "legacy"
+          ? !x.cast
+          : theme
+            ? x.cast?.en === theme
+            : savedOnly || !!x.cast)) &&
+      (!savedOnly || saved.has(x.id)),
+  );
   $("count").textContent =
     hits.length.toLocaleString() + t("개", " references");
   $("random").disabled = !hits.length;
   $("random").onclick = () =>
     pick(hits[Math.floor(Math.random() * hits.length)]);
+  $("empty").hidden = hits.length > 0;
+  $("empty").textContent = savedOnly
+    ? t(
+        "이 분류에 저장한 항목이 없습니다. ♡를 눌러 저장하세요.",
+        "No saves in this category. Use ♡ to save a reference.",
+      )
+    : t("검색 조건을 바꿔 보세요.", "Try another search or filter.");
+  $("grid").classList.toggle(
+    "photos",
+    type === "card" && hits.length > 0 && hits.every((r) => r.credit),
+  );
   $("grid").replaceChildren(
     ...hits.slice(0, limit).map((x) => {
       const b = button(
@@ -160,10 +211,42 @@ function gallery() {
         (chosen[type]?.base || chosen[type]?.id) === x.id,
       );
       b.title = x[ui] + " · " + x.id;
-      b.prepend(
-        img(isLook && $("fits").checked && x.fit ? { ...x, thumb: x.fit } : x),
+      const preview = img(
+        isLook && $("fits").checked && x.fit ? { ...x, thumb: x.fit } : x,
       );
-      return b;
+      if (x.credit) {
+        preview.width = x.width;
+        preview.height = x.height;
+      }
+      b.prepend(preview);
+      const tile = document.createElement("article");
+      const heart = button(
+        saved.has(x.id) ? "♥" : "♡",
+        () => {
+          if (saved.has(x.id)) saved.delete(x.id);
+          else saved.add(x.id);
+          localStorage.framepairSaved = JSON.stringify([...saved]);
+          gallery();
+          document.getElementById(heart.id)?.focus({ preventScroll: true });
+        },
+        saved.has(x.id),
+      );
+      heart.id = "heart-" + x.id;
+      heart.className = "heart";
+      heart.setAttribute(
+        "aria-label",
+        (saved.has(x.id) ? t("저장 취소 ", "Unsave ") : t("저장 ", "Save ")) +
+          x[ui],
+      );
+      heart.setAttribute("aria-pressed", saved.has(x.id));
+      if (x.cast) {
+        b.classList.add("portrait");
+        const meta = document.createElement("small");
+        meta.textContent = x.cast[ui] + " · " + x.year;
+        b.append(meta);
+      }
+      tile.append(b, heart);
+      return tile;
     }),
   );
   $("more").hidden = hits.length <= limit;
@@ -172,9 +255,9 @@ function studio() {
   const look = chosen.look;
   $("detail").hidden = !look?.groupName;
   $("detail").textContent = look?.groupName ? look.id + " · " + look[ui] : "";
-  $("compare").hidden = !look?.fit;
+  $("compare").hidden = !look?.fit || !$("fits").checked;
   $("compare").replaceChildren();
-  if (look?.fit) {
+  if (look?.fit && $("fits").checked) {
     for (const [url, caption] of [
       [look.url, t("참고 의상", "Outfit")],
       [look.fit, t("AI 착장 예시", "AI try-on")],
@@ -186,6 +269,28 @@ function studio() {
       link.append(img({ ...look, url, thumb: url }), caption);
       $("compare").append(link);
     }
+  }
+  const photo = chosen.card?.credit;
+  $("credit").hidden = !photo;
+  $("credit").replaceChildren();
+  if (photo) {
+    for (const [url, title] of [
+      [photo.source, photo.author],
+      [photo.license, photo.label],
+    ]) {
+      const a = document.createElement("a");
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noreferrer";
+      a.textContent = title;
+      $("credit").append(a, " · ");
+    }
+    $("credit").append(
+      t(
+        "실제 촬영 · 크기 및 포맷 변환. 표정·조명·구도만 참고합니다.",
+        "Photograph · Resized and converted. Expression, light and framing only.",
+      ),
+    );
   }
   $("slots").replaceChildren(
     ...[chosen.card ? "card" : "face", "look", "pose"].map((k) => {
@@ -265,7 +370,14 @@ function studio() {
       : "Add a scene or mood, e.g. Seoul after rain";
   $("brief").value = briefs[lang];
   prompts = refs().length
-    ? compose(refs(), lang, +$("style").value, briefs[lang], $("six").checked)
+    ? compose(
+        refs(),
+        lang,
+        +$("style").value,
+        briefs[lang],
+        $("six").checked,
+        $("layout").value,
+      )
     : [];
   if (shot >= prompts.length) shot = 0;
   $("shots").replaceChildren(
@@ -283,6 +395,19 @@ function studio() {
       : []),
   );
   $("prompt").value = prompts[shot] || "";
+  $("sheetInfo").textContent =
+    $("layout").value === "single"
+      ? ""
+      : $("layout").value === "cast"
+        ? t(
+            "참고 사진의 분위기만 살려 새로운 얼굴 4명을 만듭니다.",
+            "Use the visual mood only for four new identities.",
+          )
+        : t(
+            "한 장에 같은 인물을 여러 구도로 담습니다. 칸이 많을수록 세부 묘사가 줄어듭니다.",
+            "One sheet, same subject. More panels reduce detail per view.",
+          );
+  $("jump").textContent = t("작업실", "Studio") + " · " + refs().length + " ↓";
   $("copy").disabled = $("save").disabled = !prompts.length;
   $("generate").disabled = !enabled || !prompts.length || busy;
   $("hint").textContent =
@@ -305,8 +430,9 @@ function render() {
       "스타일에 맞춰 의상·포즈 추천",
       "Suggest outfit & pose for style",
     ],
-    ["fitsLabel", "착장 예시가 있는 의상만", "Only looks with AI try-ons"],
-    ["library", "레퍼런스", "References"],
+    ["fitsLabel", "AI 착장 예시 보기", "Only looks with AI try-ons"],
+    ["library", "레퍼런스 탐색", "Explore references"],
+    ["layoutLabel", "출력 구성", "Layout"],
     ["language", "English", "한국어"],
     ["uploadLabel", "＋ 내 사진", "＋ My photo"],
     ["random", "무작위 선택 ↗", "Pick random ↗"],
@@ -320,7 +446,7 @@ function render() {
       "Include mature references · all " + allRows.length.toLocaleString(),
     ],
     ["outputLabel", "프롬프트 언어", "Prompt language"],
-    ["sixLabel", "구도 6가지 만들기", "Create six compositions"],
+    ["sixLabel", "개별 프롬프트 6개", "Six separate prompts"],
     ["copy", "프롬프트 복사", "Copy prompt"],
     ["save", "전체 저장 ↓", "Export all ↓"],
     ["generate", "선택한 한 장 생성 · 유료", "Render this shot · paid"],
@@ -330,6 +456,18 @@ function render() {
     "한국어 또는 영어로 검색",
     "Search in English or Korean",
   );
+  $("query").setAttribute("aria-label", $("query").placeholder);
+  const layout = $("layout").value || "single";
+  $("layout").replaceChildren(
+    ...[
+      ["single", "단일 컷", "Single frame"],
+      ["2x2", "2 × 2  ·  같은 인물 4컷", "2 × 2  ·  Four views"],
+      ["3x2", "3 × 2  ·  같은 인물 6컷", "3 × 2  ·  Six views"],
+      ["3x3", "3 × 3  ·  같은 인물 9컷", "3 × 3  ·  Nine views"],
+      ["cast", "2 × 2  ·  다른 인물 4명", "2 × 2  ·  Four different people"],
+    ].map(([v, k, e]) => new Option(t(k, e), v)),
+  );
+  $("layout").value = layout;
   const s = $("style").value || 0;
   $("style").replaceChildren(
     ...styles.map(([ko, en], i) => new Option(t(ko, en), i)),
@@ -349,6 +487,7 @@ $("language").onclick = () => {
   render();
 };
 $("fits").onchange = () => {
+  studio();
   limit = 24;
   gallery();
 };
@@ -376,7 +515,7 @@ $("suggest").onclick = () => {
       chosen.look = pool[Math.floor(Math.random() * pool.length)];
   }
   shot = 0;
-  $("six").checked = true;
+  $("six").checked = $("layout").value === "single";
   gallery();
   studio();
 };
@@ -388,7 +527,26 @@ $("output").onchange = () => {
   localStorage.output = $("output").value;
   studio();
 };
-$("style").onchange = $("six").onchange = studio;
+$("saved").onclick = () => {
+  savedOnly = !savedOnly;
+  theme = "";
+  collection = "all";
+  era = "";
+  $("fits").checked = false;
+  $("query").value = "";
+  limit = 24;
+  gallery();
+};
+$("layout").onchange = () => {
+  if ($("layout").value !== "single") $("six").checked = false;
+  shot = 0;
+  studio();
+};
+$("six").onchange = () => {
+  if ($("six").checked) $("layout").value = "single";
+  studio();
+};
+$("style").onchange = studio;
 $("brief").oninput = () => {
   briefs[$("output").value] = $("brief").value;
   studio();
@@ -398,6 +556,7 @@ $("reset").onclick = () => {
   briefs.ko = briefs.en = "";
   $("file").value = "";
   $("style").value = 0;
+  $("layout").value = "single";
   $("six").checked = false;
   $("status").textContent = "";
   $("result").replaceChildren();
@@ -506,3 +665,7 @@ $("generate").onclick = async () => {
   }
 };
 render();
+
+new IntersectionObserver(([entry]) => {
+  $("jump").hidden = entry.isIntersecting;
+}).observe($("studio"));
