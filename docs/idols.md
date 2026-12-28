@@ -8,14 +8,16 @@ All portraits show fictional adults. Select a thumbnail for its individual image
 
 | ID | 얼굴 · Face | 역할 · Role | 장면 · Scene |
 |---|---|---|---|
+| IDOL-101 | [<img src="../public/assets/idols/IDOL-101-thumb.webp" alt="Center · Holiday ribbon" width="160">](../public/assets/idols/IDOL-101.webp) | 센터 · 홀리데이 리본 / Center · Holiday ribbon | 핑크빛 연말 화보 / Blush holiday editorial |
+| IDOL-102 | [<img src="../public/assets/idols/IDOL-102-thumb.webp" alt="Vocal · Winter velvet" width="160">](../public/assets/idols/IDOL-102.webp) | 보컬 · 윈터 벨벳 / Vocal · Winter velvet | 홀리데이 쇼케이스 / Holiday showcase |
 | IDOL-100 | [<img src="../public/assets/idols/IDOL-100-thumb.webp" alt="Vocal · Midnight ribbon" width="160">](../public/assets/idols/IDOL-100.webp) | 보컬 · 미드나이트 리본 / Vocal · Midnight ribbon | 음악방송 엔딩 인사 / Music show farewell |
 | IDOL-099 | [<img src="../public/assets/idols/IDOL-099-thumb.webp" alt="Center · Silk rose" width="160">](../public/assets/idols/IDOL-099.webp) | 센터 · 실크 로즈 / Center · Silk rose | 로즈빛 쇼케이스 / Rose showcase |
 | IDOL-021 | [<img src="../public/assets/idols/IDOL-021-thumb.webp" alt="Dancer · Rose brown layers" width="160">](../public/assets/idols/IDOL-021.webp) | 댄서 · 로즈 브라운 레이어드 / Dancer · Rose brown layers | 음악 방송 엔딩 / Music show finale |
 | IDOL-095 | [<img src="../public/assets/idols/IDOL-095-thumb.webp" alt="Center · Ruby velvet" width="160">](../public/assets/idols/IDOL-095.webp) | 센터 · 루비 벨벳 / Center · Ruby velvet | 연말 무대 / Holiday stage |
-| IDOL-096 | [<img src="../public/assets/idols/IDOL-096-thumb.webp" alt="Vocal · Black rosette" width="160">](../public/assets/idols/IDOL-096.webp) | 보컬 · 블랙 로제트 / Vocal · Black rosette | 앙코르 인사 / Encore greeting |
-| IDOL-081 | [<img src="../public/assets/idols/IDOL-081-thumb.webp" alt="Center · Rose stage" width="160">](../public/assets/idols/IDOL-081.webp) | 센터 · 장밋빛 무대 / Center · Rose stage | 음악 방송 엔딩 / Music show finale |
 | IDOL-087 | [<img src="../public/assets/idols/IDOL-087-thumb.webp" alt="Actor vocalist · Soft part" width="160">](../public/assets/idols/IDOL-087.webp) | 배우 겸 보컬 · 깔끔한 가르마 / Actor vocalist · Soft part | 제작 발표회 / Drama press call |
 | IDOL-094 | [<img src="../public/assets/idols/IDOL-094-thumb.webp" alt="Vocal · Charcoal suit" width="160">](../public/assets/idols/IDOL-094.webp) | 보컬 · 차콜 수트 / Vocal · Charcoal suit | 제작 발표회 포토타임 / Press call |
+| IDOL-096 | [<img src="../public/assets/idols/IDOL-096-thumb.webp" alt="Vocal · Black rosette" width="160">](../public/assets/idols/IDOL-096.webp) | 보컬 · 블랙 로제트 / Vocal · Black rosette | 앙코르 인사 / Encore greeting |
+| IDOL-081 | [<img src="../public/assets/idols/IDOL-081-thumb.webp" alt="Center · Rose stage" width="160">](../public/assets/idols/IDOL-081.webp) | 센터 · 장밋빛 무대 / Center · Rose stage | 음악 방송 엔딩 / Music show finale |
 | IDOL-089 | [<img src="../public/assets/idols/IDOL-089-thumb.webp" alt="Center · Velvet holiday" width="160">](../public/assets/idols/IDOL-089.webp) | 센터 · 벨벳 홀리데이 / Center · Velvet holiday | 겨울 팬미팅 / Winter fan meeting |
 | IDOL-098 | [<img src="../public/assets/idols/IDOL-098-thumb.webp" alt="Solo · Cherry ribbon" width="160">](../public/assets/idols/IDOL-098.webp) | 솔로 · 체리 리본 / Solo · Cherry ribbon | 쇼케이스 피날레 / Showcase finale |
 | IDOL-090 | [<img src="../public/assets/idols/IDOL-090-thumb.webp" alt="Vocal · Cranberry bow" width="160">](../public/assets/idols/IDOL-090.webp) | 보컬 · 와인색 리본 / Vocal · Cranberry bow | 연말 콘서트 / Year end concert |
