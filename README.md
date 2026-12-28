@@ -4,13 +4,17 @@
 
 사진 한 장에서 여섯 가지 구도까지. 인물, 의상, 포즈를 조합해 한국어와 영어 이미지 프롬프트를 만드는 로컬 웹 앱입니다. 캐릭터 카드는 인물 대신 선택할 수 있습니다.
 
+[![Field jacket](public/assets/originals/FP-001-thumb.webp)](public/assets/originals/FP-001.webp) [![Tweed](public/assets/originals/FP-003-thumb.webp)](public/assets/originals/FP-003.webp) [![Hanbok](public/assets/originals/FP-006-thumb.webp)](public/assets/originals/FP-006.webp)
+
+[Framepair Originals · 새 의상 6세트와 생성 프롬프트](public/assets/originals/catalog.json)
+
 ## 실행
 
-Node.js 20.20 이상과 인터넷이 필요합니다. 처음에는 아래 명령을 순서대로 실행하세요.
+Node.js 20.20 이상에서 아래 명령으로 시작하세요. 설치 후 포함된 의상과 포즈 1,702건은 오프라인에서도 탐색할 수 있습니다. 처음부터 외부 참고 자료까지 사용하려면 `prepare:local` 대신 `prepare:data`를 실행하세요. 전환 후에는 서버를 재시작하세요.
 
 ```sh
 npm ci
-npm run prepare:data
+npm run prepare:local
 npm start
 ```
 
@@ -24,6 +28,8 @@ npm start
 검색과 조합은 키 없이 쓸 수 있습니다. 서버 환경에 `OPENAI_API_KEY`를 설정하고 재시작하면 유료 생성이 활성화됩니다. 확인할 때마다 선택한 한 구도와 참고 이미지를 OpenAI Images Edits로 전송합니다. 생성 결과는 새로고침 전에 저장하세요. 이 서버는 개인 로컬용입니다. 외부에 노출하지 마세요.
 
 ## English
+
+The setup above runs the bundled library with 1,702 entries. For the optional full index, run `npm run prepare:data` and restart the server. Only full mode includes external portrait and character catalogs. Uploaded photos work in both modes.
 
 A local bilingual portrait prompt studio. Run the three setup commands above with Node 20.20+ and open [Framepair](http://127.0.0.1:4317). Select a portrait or character, then an outfit and pose. Try “finger heart” or “니트”. Style suggestions sample curated ID ranges and replace the outfit and pose. Choose a prompt language independently of the UI. Write your scene in that language, e.g. “A Seoul alley after rain, neon reflected on wet pavement.” Notes are separate per language and are never machine translated.
 
@@ -49,12 +55,12 @@ After setup, add this local stdio server to your client. Replace the path with y
 
 ## Scope & attribution / 출처와 범위
 
-Independent implementation using [Anhao’s pinned data](https://github.com/anhao/ai-pose-gallery-zh/tree/b32ad4dbb17cedd50ff4735730bc8f076552dbda/data). 1,499 portraits, 3,224 outfits, 1,439 pose views and 1,000 character sheets. All 7,162 entries are indexed. The 14,022 upstream files include thumbnails, originals, 1,439 depth maps and multiple angles for historical outfits. Another 1,760 entries use external hosts. Mature categories are hidden by default. Adults may opt in for the current session or pass `includeMature: true` to both MCP tools. This filter uses metadata and is not access control. The images have not been individually reviewed. Choose a depth map or outfit view after selecting the reference. MCP clients can pass the ID from `depth` or `views` to compose. Korean descriptions use tags and templates. English titles use upstream metadata. These descriptions differ in detail. Reference images guide the model. Output fidelity depends on the model.
+Independent implementation using [Anhao’s pinned data](https://github.com/anhao/ai-pose-gallery-zh/tree/b32ad4dbb17cedd50ff4735730bc8f076552dbda/data). Full mode has 8,807 entries including 1,499 portraits, 3,657 outfits, 2,651 pose views and 1,000 character sheets. Local MCP references use file URLs. Mature categories are hidden by default. Adults may opt in for the current session or pass `includeMature: true` to both MCP tools. This filter uses metadata and is not access control. The images have not been individually reviewed. Choose a depth map or outfit view after selecting the reference. MCP clients can pass the ID from `depth` or `views` to compose. Korean descriptions use tags and templates. English titles use upstream metadata. These descriptions differ in detail. Reference images guide the model. Output fidelity depends on the model.
 
-The MIT license covers software. Image rights remain with their creators including [ギア](https://x.com/giaaibusi), [CharaDB](https://github.com/taki-ttt/charadb/blob/main/LICENSE), Shisei and [Anhao](https://github.com/anhao/ai-pose-gallery-zh). No images are bundled. Browsing requests thumbnails directly from third-party hosts. Availability may change. Respect upstream terms and portrait rights. Do not resell the gallery.
+The MIT license covers software. Image rights remain with their creators including [ギア](https://x.com/giaaibusi), [CharaDB](https://github.com/taki-ttt/charadb/blob/main/LICENSE), Shisei and [Anhao](https://github.com/anhao/ai-pose-gallery-zh). Bundled images include six AI-generated Framepair outfits and [Shisei CC0 images](https://github.com/wquguru/shisei/tree/4ad9e43c96dafbeec74b453a58b83e3708aa617d/images) with [license](public/assets/shisei/LICENSE-images) and [notice](public/assets/shisei/NOTICE). The CC0 dedication excludes third-party pose names and categories. Full mode requests additional thumbnails from third-party hosts. Do not redistribute external images or mirror the galleries. See the [pose](https://ai-pose-gallery.pages.dev/), [outfit](https://ai-costume-gallery.pages.dev/) and [portrait](https://ai-portrait-gallery.pages.dev/) terms. Availability may change. Respect upstream terms and portrait rights. Do not resell the gallery.
 
-전체 7,162건 중 기본 4,986건이 보입니다. 성인용 포함에 체크하고 성인임을 확인하면 모든 분류가 표시됩니다. 원본 저장소 이미지 14,022개는 썸네일과 원본, 깊이 지도와 시대복의 여러 각도를 포함합니다. 별도로 1,760건은 외부 출처에 연결됩니다. 포즈나 시대복을 선택하면 작업실에서 깊이 지도나 각도를 변경할 수 있습니다. 성인용 필터는 표시 설정이며 접근을 차단하지 않습니다. 모든 사진을 개별 검수하지는 않았습니다. 한국어는 태그와 동작 설명을 조합하고 영어는 원본 영문 제목을 사용하므로 세부 표현은 다릅니다. 미리보기는 외부 출처에 직접 요청합니다. MIT는 소프트웨어에 적용되며 이미지별 권리는 원작자에게 있습니다. 원본의 이용 조건을 지키고 갤러리를 재판매하지 마세요.
+전체 모드 8,807건 중 기본 5,793건이 보입니다. 성인용 포함에 체크하고 성인임을 확인하면 모든 분류가 표시됩니다. 저장소에 포함된 WebP 9,990개는 직접 생성한 의상과 Shisei 이미지로 구성되며 썸네일과 깊이 지도, 입체 모형도 포함합니다. 포즈나 시대복을 선택하면 작업실에서 깊이 지도나 각도를 변경할 수 있습니다. 성인용 필터는 표시 설정이며 접근을 차단하지 않습니다. 모든 사진을 개별 검수하지는 않았습니다. 한국어는 태그와 동작 설명을 조합하고 영어는 원본 영문 제목을 사용하므로 세부 표현은 다릅니다. 전체 모드에서 추가 자료는 외부 출처에 요청합니다. MIT는 소프트웨어에 적용되며 이미지별 권리는 원작자에게 있습니다. 원본의 이용 조건을 지키고 갤러리를 재판매하지 마세요.
 
 ## Tests
 
-`npm test` checks both languages, the MCP stdio exchange and a mocked image request. With the server running and Google Chrome installed, run `node smoke.js` for desktop and mobile viewport checks.
+After `npm run prepare:data`, `npm test` checks both languages, the MCP stdio exchange and a mocked image request. With the server running and Google Chrome installed, run `node smoke.js` for desktop and mobile viewport checks.

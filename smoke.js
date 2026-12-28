@@ -10,13 +10,20 @@ try {
     page.on("pageerror", (err) => console.error(err));
     await page.goto("http://127.0.0.1:4317");
     const click = (s) => page.locator(s).first().click();
+    await page.fill("#query", "FP-006");
+    await page.waitForFunction(
+      () => document.querySelector("#grid img")?.naturalWidth > 0,
+    );
+    await click("#grid button");
+    assert.match(await page.inputValue("#prompt"), /한복/);
+    await click("nav button:first-child");
     await click("#grid button");
     await click("nav button:nth-child(2)");
     await page.fill("#query", "니트");
     await click("#grid button");
     await click("nav button:nth-child(3)");
     await click("#grid button");
-    await click("#angles button:nth-child(2)");
+    await page.locator("#angles button").getByText("하이앵글").click();
     await page.fill("#brief", "서울 거리");
     await click("#six");
     assert.equal(await page.locator("#shots button").count(), 6);
@@ -30,11 +37,11 @@ try {
       { timeout: 15000 },
     );
     await page.screenshot({ path: "/tmp/framepair-" + width + ".png" });
-    await click("#variants button:nth-child(2)");
+    await click("#variants button:last-child");
     assert.match(await page.inputValue("#prompt"), /깊이 지도/);
     assert.match(
       await page.locator("#slots a").last().getAttribute("href"),
-      /img\/depth/,
+      /depth/,
     );
     await click("#variants button:first-child");
     await click("#language");

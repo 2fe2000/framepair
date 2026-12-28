@@ -12,6 +12,16 @@ const files = {
 const rows = JSON.parse(
   await readFile(new URL("./public/catalog.json", import.meta.url)),
 );
+const localFiles = new Set(
+  rows
+    .flatMap((x) => [x, ...(x.views || []), x.depth, x.clay].filter(Boolean))
+    .flatMap((x) => [x.url, x.thumb])
+    .filter((url) => url.startsWith("/assets/")),
+);
+function asset(url) {
+  if (!localFiles.has(url)) throw Error("Unknown asset");
+  return readFile(new URL("./public" + url, import.meta.url));
+}
 const mime = {
   html: "text/html",
   js: "text/javascript",
@@ -27,6 +37,10 @@ export const server = http
       ) {
         res.writeHead(403).end();
         return;
+      }
+      if (req.method === "GET" && localFiles.has(req.url)) {
+        res.setHeader("Content-Type", "image/webp");
+        return res.end(await asset(req.url));
       }
       if (req.method === "GET" && Object.hasOwn(files, req.url)) {
         const f = files[req.url];
@@ -78,12 +92,16 @@ export const server = http
         else {
           const row = resolveRef(rows, id);
           if (!row) throw Error();
-          const response = await fetch(row.url, {
-            redirect: "error",
-            signal: AbortSignal.timeout(25000),
-          });
-          if (!response.ok) throw Error();
-          blob = await response.blob();
+          if (localFiles.has(row.url))
+            blob = new Blob([await asset(row.url)], { type: "image/webp" });
+          else {
+            const response = await fetch(row.url, {
+              redirect: "error",
+              signal: AbortSignal.timeout(25000),
+            });
+            if (!response.ok) throw Error();
+            blob = await response.blob();
+          }
         }
         if (!["image/png", "image/jpeg", "image/webp"].includes(blob.type))
           throw Error();

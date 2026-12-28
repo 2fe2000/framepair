@@ -7,7 +7,8 @@
     "prepare:data": "node catalog.js",
     "start": "node server.js",
     "test": "node --test test.js",
-    "mcp": "node mcp.js"
+    "mcp": "node mcp.js",
+    "prepare:local": "node bundled.js --offline"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",

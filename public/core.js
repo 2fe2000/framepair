@@ -153,7 +153,13 @@ export function suggest(rows, style, random = Math.random) {
     [/^gia-anime-SPR-/, /^upper80v2_P0(01|02|03|04|19)_/],
   ][style];
   const choose = (re) => {
-    const a = rows.filter((x) => re.test(x.id) && !/_low$/.test(x.id));
+    let a = rows.filter((x) => re.test(x.id) && !/_low$/.test(x.id));
+    if (!a.length)
+      a = rows.filter((x) =>
+        re === pools[0]
+          ? x.id.startsWith("FP-")
+          : x.id.startsWith("shisei-P") && !x.adult,
+      );
     if (!a.length) throw Error("Missing references");
     return a[Math.floor(random() * a.length)];
   };
@@ -165,6 +171,7 @@ export function variants(row) {
     row,
     ...[
       ...(row.views || []),
+      ...(row.clay ? [{ ...row.clay, ko: "입체 모형", en: "Clay" }] : []),
       ...(row.depth
         ? [{ ...row.depth, ko: "깊이 지도", en: "Depth map" }]
         : []),

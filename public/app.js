@@ -1,7 +1,7 @@
 import { variants, types, compose, styles, search, suggest } from "./core.js";
 const $ = (id) => document.getElementById(id);
 let ui = localStorage.ui || (navigator.language.startsWith("ko") ? "ko" : "en");
-let type = "face",
+let type = "look",
   limit = 24,
   chosen = {},
   shot = 0,
@@ -13,7 +13,7 @@ const labels = () =>
     ["인물", "의상", "포즈", "캐릭터"],
     ["Portrait", "Outfit", "Pose", "Character"],
   );
-const name = (k) => labels()[types.indexOf(k)];
+const name = (k) => labels()[["face", "look", "pose", "card"].indexOf(k)];
 const refs = () =>
   [chosen.face || chosen.card, chosen.look, chosen.pose].filter(Boolean);
 const button = (text, fn, active = false) => {
@@ -30,7 +30,7 @@ const img = (x) => {
   el.referrerPolicy = "no-referrer";
   el.src = x.thumb;
   el.onerror = () => {
-    if (el.src !== x.url) el.src = x.url;
+    if (el.src !== new URL(x.url, location.href).href) el.src = x.url;
   };
   return el;
 };
@@ -54,6 +54,8 @@ $("adult").onchange = () => {
   gallery();
   studio();
 };
+const offline = allRows.every((x) => x.url.startsWith("/assets/"));
+
 const { enabled } = await fetch("/status").then((r) => r.json());
 $("output").value = localStorage.output || ui;
 const briefs = { ko: "", en: "" };
@@ -75,7 +77,9 @@ function gallery() {
   document
     .querySelector("nav")
     .replaceChildren(
-      ...types.map((k) => button(name(k), () => tab(k), type === k)),
+      ...types
+        .filter((k) => !offline || ["look", "pose"].includes(k))
+        .map((k) => button(name(k), () => tab(k), type === k)),
     );
   const hits = search(rows, type, $("query").value);
   $("count").textContent =
@@ -105,6 +109,7 @@ function studio() {
       if (!x) {
         box.append(
           button("+ " + name(k), () => {
+            if (offline && k === "face") return $("file").click();
             tab(k);
             $("library").scrollIntoView();
           }),
@@ -135,7 +140,14 @@ function studio() {
           .map((r) =>
             button(
               r[ui].split(" · ").at(-1),
-              () => pick(chosen.pose.base ? variants(r)[1] : r),
+              () =>
+                pick(
+                  chosen.pose.base
+                    ? variants(r).find((v) =>
+                        v.id.endsWith(":" + chosen.pose.id.split(":")[1]),
+                      ) || r
+                    : r,
+                ),
               r.id === (chosen.pose.base || chosen.pose.id),
             ),
           )
@@ -151,7 +163,9 @@ function studio() {
             i
               ? v[ui].split(" · ").at(-1)
               : x.depth
-                ? t("기본 포즈", "Mannequin")
+                ? x.clay
+                  ? t("선화", "Line art")
+                  : t("기본 포즈", "Mannequin")
                 : t("기본 의상", "Default outfit"),
             () => pick(v),
             x.id === v.id,
@@ -216,8 +230,8 @@ function render() {
     ["styleLabel", "표현 스타일", "Style"],
     [
       "adultLabel",
-      "성인용 포함 · 전체 7,162개",
-      "Include mature references · all 7,162",
+      "성인용 포함 · 전체 " + allRows.length.toLocaleString() + "개",
+      "Include mature references · all " + allRows.length.toLocaleString(),
     ],
     ["outputLabel", "프롬프트 언어", "Prompt language"],
     ["sixLabel", "구도 6가지 만들기", "Create six compositions"],
@@ -340,7 +354,7 @@ $("save").onclick = () => {
               ". " +
               (x.id === "local"
                 ? t("내 사진 별도 첨부", "Attach your photo")
-                : x.url),
+                : new URL(x.url, location.href).href),
           ),
           ...prompts,
         ].join("\n\n"),

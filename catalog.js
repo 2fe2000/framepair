@@ -1,3 +1,4 @@
+import { bundled } from "./bundled.js";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 const revision = "b32ad4dbb17cedd50ff4735730bc8f076552dbda";
 await mkdir(".cache/i18n/en", { recursive: true });
@@ -146,7 +147,7 @@ for (const x of people)
     dict[x.发长] + " · " + dict[x.发型名称],
     terms[x.发长] + " · " + terms[x.发型名称],
   );
-for (const x of [...looks, ...gia, ...anime, ...history]) {
+for (const x of [...looks, ...gia, ...anime]) {
   const adult =
     /内衣|性感|泳装|睡衣/.test(x.分类) ||
     x.标签.some((t) => /比基尼|文胸|内裤|泳衣/.test(t));
@@ -200,6 +201,7 @@ for (const x of cards) {
     { adult },
   );
 }
+rows.unshift(...(await bundled()));
 if (new Set(rows.map((x) => x.id)).size !== rows.length)
   throw Error("Duplicate ID");
 await writeFile("public/catalog.json", JSON.stringify(rows));

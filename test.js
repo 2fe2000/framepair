@@ -12,7 +12,7 @@ import {
 } from "./public/core.js";
 const rows = JSON.parse(readFileSync("public/catalog.json"));
 test("Every entry has Korean and English instructions", () => {
-  assert.equal(rows.length, 7162);
+  assert.equal(rows.length, 8807);
   for (const r of rows) {
     const ko = compose([r], "ko")[0],
       en = compose([r], "en")[0];
@@ -31,7 +31,13 @@ test("Equivalent searches, six unique shots, consistent references", () => {
   for (let i = 0; i < 4; i++) {
     const { look, pose } = suggest(rows, i, () => 0);
     for (const lang of ["ko", "en"]) {
-      const a = compose([rows[0], look, pose], lang, i, "", true);
+      const a = compose(
+        [rows.find((r) => r.type === "face"), look, pose],
+        lang,
+        i,
+        "",
+        true,
+      );
       assert.equal(new Set(a).size, 6);
       assert.ok(a.every((p) => p.indexOf(look[lang]) < p.indexOf(pose[lang])));
     }
@@ -67,7 +73,7 @@ test("Mock image provider receives exact prompt and references in order", async 
   const origin = "http://127.0.0.1:" + server.address().port;
   const original = global.fetch;
   const refs = [
-    rows[0],
+    rows.find((r) => r.type === "face"),
     resolveRef(rows, "shisei-C001:back"),
     resolveRef(rows, "full_single_P001_front:depth"),
   ];
@@ -91,7 +97,11 @@ test("Mock image provider receives exact prompt and references in order", async 
       assert.equal(received.get("prompt"), prompt);
       assert.deepEqual(
         await Promise.all(received.getAll("image[]").map((x) => x.text())),
-        refs.map((x) => x.url),
+        refs.map((x) =>
+          x.url.startsWith("/assets/")
+            ? readFileSync("public" + x.url, "utf8")
+            : x.url,
+        ),
       );
     }
   } finally {
@@ -106,12 +116,27 @@ test("Full file inventory and pair prompts", () => {
       .flatMap((x) => [x.url, x.thumb])
       .filter((u) => u.startsWith("https://ai-pose-gallery.anhao.app/")),
   );
-  assert.equal(urls.size, 14022);
-  assert.equal(rows.filter((r) => !r.adult).length, 4986);
-  assert.equal(rows.filter((r) => r.depth).length, 1439);
-  assert.equal(rows.flatMap((r) => r.views || []).length, 227);
+  assert.equal(urls.size, 13568);
+  assert.equal(rows.filter((r) => !r.adult).length, 5793);
+  assert.equal(rows.filter((r) => r.depth).length, 2383);
+  assert.equal(rows.flatMap((r) => r.views || []).length, 1889);
   for (const r of rows.filter((r) => r.pair)) {
     assert.match(compose([r], "ko")[0], /성인 두 명/);
     assert.match(compose([r], "en")[0], /two adults/);
   }
+});
+test("Every bundled image has a local WebP file", () => {
+  const urls = new Set(
+    rows
+      .flatMap(variants)
+      .flatMap((x) => [x.url, x.thumb])
+      .filter((x) => x.startsWith("/assets/")),
+  );
+  assert.equal(urls.size, 9990);
+  for (const url of urls)
+    assert.equal(
+      readFileSync("public" + url).toString("ascii", 8, 12),
+      "WEBP",
+      url,
+    );
 });
