@@ -96,3 +96,13 @@ Each try-on was generated with a single outfit reference and the saved Framepair
 - **193–200 서울의 여가 / Seoul at Leisure** — Vogue 서울 거리 사진과 청바지 변천 자료를 참고해 음악회, 테니스장, 야외 영화관 등 장소에 맞는 겉옷과 신발을 골랐습니다.
 
 KR-194의 첫 시안은 더블 재킷 단추 배열에 오류가 있어 제외했습니다. 새로 제작한 싱글 재킷만 수록했습니다. The first KR-194 sample had a missing button. Only the revised single-breasted suit counts toward the 40 new outfits.
+
+## KR-201–240 · 골목에서 객석까지 / From Alley to Auditorium
+
+- **201–208 동네의 하루 일과 / Neighborhood Shifts** — 위 드라마 의상 분석과 청바지 변천 자료를 참고했습니다. 1970년대 양장점의 체크 원피스와 1990년대 독서실의 아가일 조끼처럼 시대별로 무늬와 여밈을 달리했습니다.
+- **209–216 리듬과 옷자락 / Rhythm and Hemlines** — SSENSE 스타일리스트 인터뷰를 참고해 디스코의 나팔바지, 락킹의 넉넉한 멜빵바지와 탱고의 사선 프릴을 구성했습니다.
+- **217–224 빛과 겹 / Light and Layers** — 석주선기념박물관의 전시와 제주 갈옷 자료에서 소재를 참고해 감물 바지와 면 등거리, 세로로 조각보를 댄 치마를 현대적으로 해석했습니다.
+- **225–232 손이 닿는 자리 / Within Reach** — 위 앞치마 소재 및 근무복 자료를 참고해 제본 장인의 낮은 도구 주머니, 반려견 미용사의 옆지퍼와 항만 신호수의 반사띠 위치를 구분했습니다.
+- **233–240 서울의 주말 풍경 / Weekends in Seoul** — 한국민족문화대백과사전의 나팔바지·청바지 자료와 Vogue 서울 거리 사진을 참고해 종로 음악감상실에서 잠실 아이스링크까지 여덟 장면을 구성했습니다.
+
+단독 의상 40벌의 재봉선과 여밈, 신발과 바닥 그림자를 확인했습니다. 탱고 댄스화의 버클과 굽을 확대 검수하고 찻집 접객원 치마의 기장을 사진에 맞춰 기록했습니다. All 40 standalone looks were checked for construction, drape and footwear. The captions reflect the finished garments.
