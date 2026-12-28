@@ -43,6 +43,20 @@ try {
     await checkOriginal(
       JSON.parse(readFileSync("public/assets/idols/catalog.json")),
     );
+    await page.fill("#query", "IDOL-021");
+    await click("#grid .portrait");
+    for (const [label, suffix] of [
+      ["레드 벨벳", "-ruby"],
+      ["펄 화이트", "-pearl"],
+      ["얼굴 원본", ""],
+    ]) {
+      await page.locator("#variants button").getByText(label).click();
+      assert.equal(
+        await page.locator("#slots a").first().getAttribute("href"),
+        "/assets/idols/IDOL-021" + suffix + ".webp",
+      );
+    }
+    await click("#reset");
     await click("nav button:nth-child(4)");
     await click("#scenes button");
     assert.match(await page.inputValue("#prompt"), /젓가락/);

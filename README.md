@@ -4,7 +4,9 @@
 
 한 컷부터 3×3 격자까지. 인물, 의상, 포즈를 조합해 한국어와 영어 이미지 프롬프트를 만드는 로컬 웹 앱입니다. 캐릭터 카드는 인물 대신 선택할 수 있습니다.
 
-<a href="docs/idols.md"><img src="public/assets/idols/IDOL-095-thumb.webp" width="24%" alt="AI idol 95"> <img src="public/assets/idols/IDOL-096-thumb.webp" width="24%" alt="AI idol 96"> <img src="public/assets/idols/IDOL-089-thumb.webp" width="24%" alt="AI idol 89"> <img src="public/assets/idols/IDOL-097-thumb.webp" width="24%" alt="AI idol 97"></a>
+<a href="docs/idols.md"><img src="public/assets/idols/IDOL-100-thumb.webp" width="24%" alt="AI idol 100"> <img src="public/assets/idols/IDOL-099-thumb.webp" width="24%" alt="AI idol 099"> <img src="public/assets/idols/IDOL-021-ruby-thumb.webp" width="24%" alt="AI idol 021-ruby"> <img src="public/assets/idols/IDOL-095-thumb.webp" width="24%" alt="AI idol 095"></a>
+
+[IDOL-021 · 레드 벨벳과 펄 화이트 화보 및 프롬프트 / Two stage portraits and prompts](docs/IDOL-021.md)
 
 [여성 무대 의상 · 가상 아이돌 착장 · 생성 원문 / Stagewear, try-ons & prompts](docs/stage.md)
 
@@ -56,7 +58,7 @@ Under Outfit, filter by collection and era. Select “Only looks with AI try-ons
 
 ## 실행
 
-Node.js 20.20 이상에서 아래 명령으로 시작하세요. 설치 후 포함된 실사진, 가상 아이돌, 의상과 포즈 2,289건은 오프라인에서도 탐색할 수 있습니다. 처음부터 외부 참고 자료까지 사용하려면 `prepare:local` 대신 `prepare:data`를 실행하세요. 전환 후에는 서버를 재시작하세요.
+Node.js 20.20 이상에서 아래 명령으로 시작하세요. 설치 후 포함된 실사진, 가상 아이돌, 의상과 포즈 2,291건은 오프라인에서도 탐색할 수 있습니다. 처음부터 외부 참고 자료까지 사용하려면 `prepare:local` 대신 `prepare:data`를 실행하세요. 전환 후에는 서버를 재시작하세요.
 
 ```sh
 npm ci
@@ -75,7 +77,7 @@ npm start
 
 ## English
 
-The setup above runs the bundled library with 2,289 entries. For the optional full index, run `npm run prepare:data` and restart the server. Only full mode includes external portrait and character catalogs. Uploaded photos work in both modes.
+The setup above runs the bundled library with 2,291 entries. For the optional full index, run `npm run prepare:data` and restart the server. Only full mode includes external portrait and character catalogs. Uploaded photos work in both modes.
 
 A local bilingual portrait prompt studio. Run the three setup commands above with Node 20.20+ and open [Framepair](http://127.0.0.1:4317). Select a portrait or character, then an outfit and pose. Try “finger heart” or “니트”. Style suggestions sample curated ID ranges and replace the outfit and pose. Choose a prompt language independently of the UI. Write your scene in that language, e.g. “A Seoul alley after rain, neon reflected on wet pavement.” Notes are separate per language and are never machine translated.
 
@@ -101,11 +103,11 @@ After setup, add this local stdio server to your client. Replace the path with y
 
 ## Scope & attribution / 출처와 범위
 
-Independent implementation using [Anhao’s pinned data](https://github.com/anhao/ai-pose-gallery-zh/tree/b32ad4dbb17cedd50ff4735730bc8f076552dbda/data). Full mode has 9,394 entries including 1,584 portraits, 4,137 outfits, 2,651 pose views and 1,022 character references. Local MCP references use file URLs. Mature categories are hidden by default. Adults may opt in for the current session or pass `includeMature: true` to both MCP tools. This filter uses metadata and is not access control. The images have not been individually reviewed. Choose a depth map or outfit view after selecting the reference. MCP clients can pass the ID from `depth` or `views` to compose. Korean descriptions use tags and templates. English titles use upstream metadata. These descriptions differ in detail. Reference images guide the model. Output fidelity depends on the model.
+Independent implementation using [Anhao’s pinned data](https://github.com/anhao/ai-pose-gallery-zh/tree/b32ad4dbb17cedd50ff4735730bc8f076552dbda/data). Full mode has 9,396 entries including 1,586 portraits, 4,137 outfits, 2,651 pose views and 1,022 character references. Local MCP references use file URLs. Mature categories are hidden by default. Adults may opt in for the current session or pass `includeMature: true` to both MCP tools. This filter uses metadata and is not access control. The images have not been individually reviewed. Choose a depth map or outfit view after selecting the reference. MCP clients can pass the ID from `depth` or `views` to compose. Korean descriptions use tags and templates. English titles use upstream metadata. These descriptions differ in detail. Reference images guide the model. Output fidelity depends on the model.
 
 The MIT license covers software. [Photographs and thumbnails retain individual Creative Commons licenses](docs/cast/README.md). Image rights remain with their creators including [ギア](https://x.com/giaaibusi), [CharaDB](https://github.com/taki-ttt/charadb/blob/main/LICENSE), Shisei and [Anhao](https://github.com/anhao/ai-pose-gallery-zh). Bundled images include 486 AI-generated Framepair outfits, ten AI try-on examples and [Shisei CC0 images](https://github.com/wquguru/shisei/tree/4ad9e43c96dafbeec74b453a58b83e3708aa617d/images) with [license](public/assets/shisei/LICENSE-images) and [notice](public/assets/shisei/NOTICE). The CC0 dedication excludes third-party pose names and categories. Full mode requests additional thumbnails from third-party hosts. Do not redistribute external images or mirror the galleries. See the [pose](https://ai-pose-gallery.pages.dev/), [outfit](https://ai-costume-gallery.pages.dev/) and [portrait](https://ai-portrait-gallery.pages.dev/) terms. Availability may change. Respect upstream terms and portrait rights. Do not resell the gallery.
 
-전체 모드 9,394건 중 기본 6,380건이 보입니다. 성인용 포함에 체크하고 성인임을 확인하면 모든 분류가 표시됩니다. 앱이 참조하는 로컬 WebP 11,198개는 촬영 사진과 가상 아이돌, 생성 의상, Shisei 이미지로 구성되며 썸네일과 깊이 지도, 입체 모형도 포함합니다. 포즈나 시대복을 선택하면 작업실에서 깊이 지도나 각도를 변경할 수 있습니다. 성인용 필터는 표시 설정이며 접근을 차단하지 않습니다. 모든 사진을 개별 검수하지는 않았습니다. 한국어는 태그와 동작 설명을 조합하고 영어는 원본 영문 제목을 사용하므로 세부 표현은 다릅니다. 전체 모드에서 추가 자료는 외부 출처에 요청합니다. MIT는 소프트웨어에 적용되며 이미지별 권리는 원작자에게 있습니다. 원본의 이용 조건을 지키고 갤러리를 재판매하지 마세요.
+전체 모드 9,396건 중 기본 6,382건이 보입니다. 성인용 포함에 체크하고 성인임을 확인하면 모든 분류가 표시됩니다. 앱이 참조하는 로컬 WebP 11,206개는 촬영 사진과 가상 아이돌, 생성 의상, Shisei 이미지로 구성되며 썸네일과 깊이 지도, 입체 모형도 포함합니다. 포즈나 시대복을 선택하면 작업실에서 깊이 지도나 각도를 변경할 수 있습니다. 성인용 필터는 표시 설정이며 접근을 차단하지 않습니다. 모든 사진을 개별 검수하지는 않았습니다. 한국어는 태그와 동작 설명을 조합하고 영어는 원본 영문 제목을 사용하므로 세부 표현은 다릅니다. 전체 모드에서 추가 자료는 외부 출처에 요청합니다. MIT는 소프트웨어에 적용되며 이미지별 권리는 원작자에게 있습니다. 원본의 이용 조건을 지키고 갤러리를 재판매하지 마세요.
 
 ## Tests
 

@@ -1,5 +1,86 @@
 [
   {
+    "id": "IDOL-100",
+    "type": "face",
+    "idol": true,
+    "skinDetail": false,
+    "frame": "three",
+    "ko": "가상 성인 K팝 아이돌 · 보컬 · 미드나이트 리본 · 음악방송 엔딩 인사",
+    "en": "Fictional adult K-pop idol · Vocal · Midnight ribbon · Music show farewell",
+    "title": {
+      "ko": "보컬 · 미드나이트 리본",
+      "en": "Vocal · Midnight ribbon"
+    },
+    "scene": {
+      "ko": "음악방송 엔딩 인사",
+      "en": "Music show farewell"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait 반신 허벅지 three quarter",
+    "url": "/assets/idols/IDOL-100.webp",
+    "thumb": "/assets/idols/IDOL-100-thumb.webp",
+    "prompt": "One original fictional Korean female pop idol aged 25. Realistic South Korean music program press photo, tight 4:5 vertical from crown to mid thigh, whole face and complete short hem in shot. Fresh, strikingly lovely girl group visual with a delicate heart shaped face, bright slightly wide-set doe eyes, fine arched brows, softly rounded cheekbones, naturally smiling rosy lips, just a glimpse of upper teeth and one dimple. Long deep black silky hair with wispy side bangs, softly lifted at crown with little black ribbon. Black velvet off shoulder mini dress with a sculpted sweetheart neckline, ivory piping and a nipped waist, subtle flared pleated hem. Moment of warm eye contact as she steps forward, soft lavender and amber concert lights, one shoulder tipped slightly forward. Natural curvy adult figure with a prominent full bust, realistic proportions, opaque supportive bodice, defined waist. Balanced understated Seoul actress makeup, separated lashes, soft coral lip, no colored contacts. Gentle frontal bounced key with directional light on one cheek, hair edge light, clear natural skin with pores varying across nose, slight undereye creases, stray fine hairs and a few small marks. A candid tender expression in a real performance moment. 105mm editorial photograph, mild sensor grain. Avoid exaggerated chin, synthetic skin, retouching, uncanny eyes, text, logos and other people. No celebrity likeness."
+  },
+  {
+    "id": "IDOL-099",
+    "type": "face",
+    "idol": true,
+    "skinDetail": false,
+    "frame": "three",
+    "ko": "가상 성인 K팝 아이돌 · 센터 · 실크 로즈 · 로즈빛 쇼케이스",
+    "en": "Fictional adult K-pop idol · Center · Silk rose · Rose showcase",
+    "title": {
+      "ko": "센터 · 실크 로즈",
+      "en": "Center · Silk rose"
+    },
+    "scene": {
+      "ko": "로즈빛 쇼케이스",
+      "en": "Rose showcase"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait 반신 허벅지 three quarter",
+    "url": "/assets/idols/IDOL-099.webp",
+    "thumb": "/assets/idols/IDOL-099-thumb.webp",
+    "prompt": "One original fictional Korean female pop idol aged 25. Realistic South Korean music program press photo, tight 4:5 vertical from crown to mid thigh, whole face and complete short hem in shot. Quiet, exceptionally elegant leading actress beauty. Soft oval face, exceptionally clear warm dark almond eyes with a small natural double fold, straight low dark brows, soft full cheeks, graceful straight nose with a rounded tip, delicate Cupid's bow, a tiny closed smile that lifts the cheeks. Glossy dark chestnut long flowing layers parted slightly off center, one lock tucked behind a tiny diamond stud. A pearl blush pink off shoulder gathered silk sweetheart fitted mini dress with stitched waist shaping and softly flaring skirt, both arms relaxed. Live showcase with blurry charcoal background and cream circular lamps. Natural curvy adult figure with a prominent full bust, realistic proportions, opaque supportive bodice, defined waist. Balanced understated Seoul actress makeup, separated lashes, soft coral lip, no colored contacts. Gentle frontal bounced key with directional light on one cheek, hair edge light, clear natural skin with pores varying across nose, slight undereye creases, stray fine hairs and a few small marks. A candid tender expression in a real performance moment. 105mm editorial photograph, mild sensor grain. Avoid exaggerated chin, synthetic skin, retouching, uncanny eyes, text, logos and other people. No celebrity likeness."
+  },
+  {
+    "id": "IDOL-021",
+    "type": "face",
+    "idol": true,
+    "ko": "가상 성인 K팝 아이돌 · 댄서 · 로즈 브라운 레이어드 · 음악 방송 엔딩",
+    "en": "Fictional adult K-pop idol · Dancer · Rose brown layers · Music show finale",
+    "title": {
+      "ko": "댄서 · 로즈 브라운 레이어드",
+      "en": "Dancer · Rose brown layers"
+    },
+    "scene": {
+      "ko": "음악 방송 엔딩",
+      "en": "Music show finale"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait 레드 벨벳 Red velvet 펄 화이트 Pearl white",
+    "url": "/assets/idols/IDOL-021.webp",
+    "thumb": "/assets/idols/IDOL-021-thumb.webp",
+    "prompt": "Single 4:5 bust portrait photograph of one fictional adult Korean K-pop visual center, top-tier star casting, extraordinary photogenic beauty. 23 year old gorgeous Korean female girl group star. Petite oval face, bright doe eyes and softly highlighted lower lids, lash clusters, natural pink gradient lips, buoyant girlish closed smile, rose brown long flowing layers with wispy bangs, crystal ear cuff and white beaded stage shoulders, luminous lavender stage lights blurred behind, confident eye contact and subtle pearly shimmer. Elite Seoul salon styling, polished camera makeup, realistic anatomy and very fine detail, genuine lifelike expression. Professional Korean entertainment press agency image on full frame 85mm, full crown visible, both shoulders in frame. Real skin with fine pores under makeup, a few flyaways, natural iris size, no beauty filter, no waxy skin, no illustration, no lettering, no watermark. A unique imagined person, no celebrity likeness.",
+    "views": [
+      {
+        "id": "IDOL-021:ruby",
+        "frame": "three",
+        "ko": "자연스러운 상체 볼륨과 잘록한 허리선 · 레드 벨벳",
+        "en": "Naturally full bust and a defined waist · Red velvet",
+        "url": "/assets/idols/IDOL-021-ruby.webp",
+        "thumb": "/assets/idols/IDOL-021-ruby-thumb.webp",
+        "prompt": "Create one new 4:5 vertical candid music broadcast press photo of the SAME fictional 23 year old adult Korean K-pop dancer in reference 1, preserving her exact individual face, proportions of her facial features, eye spacing, tiny cheek marks, luminous soft pink smile, wispy fringe, long rose brown layers and crystal ear cuff. New three-quarter length framing from crown to mid thigh showing the full hem. She's an adult woman with a naturally full, distinctly prominent bust, defined waist and balanced curvy athletic build. Realistic weight and anatomy, natural shoulders, relaxed arms at her sides. She wears a rich garnet red velvet off shoulder sweetheart mini dress with a softly curved fitted bodice, delicate ivory fur edging just at neckline, shaped waist seams, fitted short sleeves, flared short skirt. Stepping toward the audience, slight turn, open joyful smile, warm amber rim lighting, dark emerald stage with distant round practical lamps. Opaque secure stage clothing. Unretouched press capture, soft frontal key, faint irregular pores and fine cheek texture, real flyaway strands and fabric folds, slight high ISO grain, no plastic skin, no extreme hourglass distortion, no retouch, no text, no collage."
+      },
+      {
+        "id": "IDOL-021:pearl",
+        "frame": "three",
+        "ko": "자연스러운 상체 볼륨과 잘록한 허리선 · 펄 화이트",
+        "en": "Naturally full bust and a defined waist · Pearl white",
+        "url": "/assets/idols/IDOL-021-pearl.webp",
+        "thumb": "/assets/idols/IDOL-021-pearl-thumb.webp",
+        "prompt": "Create one new 4:5 vertical candid music broadcast press photo of the SAME fictional 23 year old adult Korean K-pop dancer in reference 1, preserving her exact individual face, proportions of her facial features, eye spacing, tiny cheek marks, luminous soft pink smile, wispy fringe, long rose brown layers and crystal ear cuff. New three-quarter length framing from crown to mid thigh showing the full hem. She's an adult woman with a naturally full, distinctly prominent bust, defined waist and balanced curvy athletic build. Realistic weight and anatomy, natural shoulders, relaxed arms at her sides. Extend her original white pearl shoulder dress with fine draped pearl chains over bare shoulders, low rounded sweetheart neckline, fully lined ivory silk fitted princess seam bodice supporting her natural curves, small scattered crystal bead embroidery, short box pleated skirt. Facing the camera straight on with that slight closed smile, breathing after the final pose, blurred lavender live show lighting like the reference. Opaque secure stage clothing. Unretouched press capture, soft frontal key, faint irregular pores and fine cheek texture, real flyaway strands and fabric folds, slight high ISO grain, no plastic skin, no extreme hourglass distortion, no retouch, no text, no collage."
+      }
+    ]
+  },
+  {
     "id": "IDOL-095",
     "type": "face",
     "idol": true,
@@ -40,69 +121,6 @@
     "url": "/assets/idols/IDOL-096.webp",
     "thumb": "/assets/idols/IDOL-096-thumb.webp",
     "prompt": "A single vertical 4:5 unretouched Korean entertainment news photograph, tight three-quarter framing top of head to mid-thigh clearly including the entire short hem, one exceptionally beautiful fictional 26-year-old adult Korean female K-pop center performer. Glossy long dark hair swept over one shoulder, softly arched brows, a heart shaped face with a single dimple, bright doe eyes, soft closed smile to audience. Tailored black velvet off shoulder mini dress with draped sweetheart neckline, fitted waist, tiny ivory rose on one hip and a diagonal hem. Warm champagne stage curtains, hand raised in greeting. Polished Seoul music show makeup with individual lashes and sheer coral lip tint. Naturally curvy athletic build, realistic anatomy, open shoulders, defined waist, relaxed arms clear of torso. Opaque lined stagewear. Soft front light, warm hair rim, a trace of perspiration near hairline, irregular fine pores visible on cheeks, tiny flyaways, genuine facial asymmetry. 105 mm professional press capture, slight high ISO grain. No filter, no skin smoothing or waxy sheen, no exaggerated anatomy, no other people, no writing, watermark or logos."
-  },
-  {
-    "id": "IDOL-089",
-    "type": "face",
-    "idol": true,
-    "skinDetail": false,
-    "frame": "three",
-    "ko": "가상 성인 K팝 아이돌 · 센터 · 벨벳 홀리데이 · 겨울 팬미팅",
-    "en": "Fictional adult K-pop idol · Center · Velvet holiday · Winter fan meeting",
-    "title": {
-      "ko": "센터 · 벨벳 홀리데이",
-      "en": "Center · Velvet holiday"
-    },
-    "scene": {
-      "ko": "겨울 팬미팅",
-      "en": "Winter fan meeting"
-    },
-    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait 반신 허벅지 three quarter",
-    "url": "/assets/idols/IDOL-089.webp",
-    "thumb": "/assets/idols/IDOL-089-thumb.webp",
-    "prompt": "Single unretouched entertainment press photograph of one original fictional adult Korean star. Crown to mid thighs including waist, hips and hem. Head fully in frame. 25 year old extremely beautiful adult Korean female idol with long rose brown waves, elegant softly curvy hourglass figure, defined waist, graceful shoulders and naturally full bust and hips. Festive red velvet off-shoulder stage minidress, low curved sweetheart neckline framed with soft white faux fur, fitted opaque structured bodice with tonal vertical seams and tiny crystal snowflake at waist, flared skater skirt. No hat. Relaxed arms, bright tender direct smile, lilac and warm gold concert lights. Vertical 4:5 at eye level, natural anatomical proportions, no exaggerated anatomy. Real tailored garments under tension and gravity. Clear well-lit face, 85mm lens, gentle directional fill, sharp natural eyes, slightly irregular pores on cheeks and nose, faint smile lines, fine loose hairs, restrained broadcast makeup, natural soft shadows. No airbrushing, plastic gloss, logos, mic, text, other people or real likeness."
-  },
-  {
-    "id": "IDOL-097",
-    "type": "face",
-    "idol": true,
-    "skinDetail": false,
-    "frame": "three",
-    "ko": "가상 성인 K팝 아이돌 · 댄서 · 아이스 블루 · 겨울 음악방송",
-    "en": "Fictional adult K-pop idol · Dancer · Ice blue · Winter music show",
-    "title": {
-      "ko": "댄서 · 아이스 블루",
-      "en": "Dancer · Ice blue"
-    },
-    "scene": {
-      "ko": "겨울 음악방송",
-      "en": "Winter music show"
-    },
-    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait 반신 허벅지 three quarter",
-    "url": "/assets/idols/IDOL-097.webp",
-    "thumb": "/assets/idols/IDOL-097-thumb.webp",
-    "prompt": "A single vertical 4:5 unretouched Korean entertainment news photograph, tight three-quarter framing top of head to mid-thigh clearly including the entire short hem, one exceptionally beautiful fictional 26-year-old adult Korean female K-pop center performer. Chocolate brown high ponytail and airy wisps over forehead, clear catlike eyes, soft square jaw, subtle happy grin. Ice blue satin sweetheart cropped bodice with draped off shoulder straps, fitted waist, open midriff, white short asymmetric wrap skort with silver hip buckle. Cool blue TV LED wall, caught taking a step as she turns back towards camera. Polished Seoul music show makeup with individual lashes and sheer coral lip tint. Naturally curvy athletic build, realistic anatomy, open shoulders, defined waist, relaxed arms clear of torso. Opaque lined stagewear. Soft front light, warm hair rim, a trace of perspiration near hairline, irregular fine pores visible on cheeks, tiny flyaways, genuine facial asymmetry. 105 mm professional press capture, slight high ISO grain. No filter, no skin smoothing or waxy sheen, no exaggerated anatomy, no other people, no writing, watermark or logos."
-  },
-  {
-    "id": "IDOL-098",
-    "type": "face",
-    "idol": true,
-    "skinDetail": false,
-    "frame": "three",
-    "ko": "가상 성인 K팝 아이돌 · 솔로 · 체리 리본 · 쇼케이스 피날레",
-    "en": "Fictional adult K-pop idol · Solo · Cherry ribbon · Showcase finale",
-    "title": {
-      "ko": "솔로 · 체리 리본",
-      "en": "Solo · Cherry ribbon"
-    },
-    "scene": {
-      "ko": "쇼케이스 피날레",
-      "en": "Showcase finale"
-    },
-    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait 반신 허벅지 three quarter",
-    "url": "/assets/idols/IDOL-098.webp",
-    "thumb": "/assets/idols/IDOL-098-thumb.webp",
-    "prompt": "A single vertical 4:5 unretouched Korean entertainment news photograph, tight three-quarter framing top of head to mid-thigh clearly including the entire short hem, one exceptionally beautiful fictional 26-year-old adult Korean female K-pop center performer. Chestnut waves in a soft half up style, dark lively wide set eyes, oval cheeks, pretty curved lips, small beauty spot on cheek, laughing with eyes crinkling. Cherry red fitted halter minidress with a sculpted sweetheart neckline, a small velvet bow at the neck, fitted waist and a short pleated skirt. Standing relaxed against softly blurred red and gold show lights. Polished Seoul music show makeup with individual lashes and sheer coral lip tint. Naturally curvy athletic build, realistic anatomy, open shoulders, defined waist, relaxed arms clear of torso. Opaque lined stagewear. Soft front light, warm hair rim, a trace of perspiration near hairline, irregular fine pores visible on cheeks, tiny flyaways, genuine facial asymmetry. 105 mm professional press capture, slight high ISO grain. No filter, no skin smoothing or waxy sheen, no exaggerated anatomy, no other people, no writing, watermark or logos."
   },
   {
     "id": "IDOL-081",
@@ -166,6 +184,48 @@
     "url": "/assets/idols/IDOL-094.webp",
     "thumb": "/assets/idols/IDOL-094-thumb.webp",
     "prompt": "Single unretouched entertainment press photograph of one original fictional adult Korean star. Chest-up, whole crown, eye level, head upright, no smirk, no side-eye, realistic masculine features without glossy makeup. 26 year old exceptionally handsome adult Korean male romantic lead with a natural dark brown side swept fringe, warm skin, softly hooded eyes, naturally broad jaw, slight dimple, easy relaxed closed smile looking directly into the camera. Charcoal suit with pale blue open collar shirt, neutral warm grey press wall. Vertical 4:5 at eye level, natural anatomical proportions, no exaggerated anatomy. Real tailored garments under tension and gravity. Clear well-lit face, 85mm lens, gentle directional fill, sharp natural eyes, slightly irregular pores on cheeks and nose, faint smile lines, fine loose hairs, restrained broadcast makeup, natural soft shadows. No airbrushing, plastic gloss, logos, mic, text, other people or real likeness."
+  },
+  {
+    "id": "IDOL-089",
+    "type": "face",
+    "idol": true,
+    "skinDetail": false,
+    "frame": "three",
+    "ko": "가상 성인 K팝 아이돌 · 센터 · 벨벳 홀리데이 · 겨울 팬미팅",
+    "en": "Fictional adult K-pop idol · Center · Velvet holiday · Winter fan meeting",
+    "title": {
+      "ko": "센터 · 벨벳 홀리데이",
+      "en": "Center · Velvet holiday"
+    },
+    "scene": {
+      "ko": "겨울 팬미팅",
+      "en": "Winter fan meeting"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait 반신 허벅지 three quarter",
+    "url": "/assets/idols/IDOL-089.webp",
+    "thumb": "/assets/idols/IDOL-089-thumb.webp",
+    "prompt": "Single unretouched entertainment press photograph of one original fictional adult Korean star. Crown to mid thighs including waist, hips and hem. Head fully in frame. 25 year old extremely beautiful adult Korean female idol with long rose brown waves, elegant softly curvy hourglass figure, defined waist, graceful shoulders and naturally full bust and hips. Festive red velvet off-shoulder stage minidress, low curved sweetheart neckline framed with soft white faux fur, fitted opaque structured bodice with tonal vertical seams and tiny crystal snowflake at waist, flared skater skirt. No hat. Relaxed arms, bright tender direct smile, lilac and warm gold concert lights. Vertical 4:5 at eye level, natural anatomical proportions, no exaggerated anatomy. Real tailored garments under tension and gravity. Clear well-lit face, 85mm lens, gentle directional fill, sharp natural eyes, slightly irregular pores on cheeks and nose, faint smile lines, fine loose hairs, restrained broadcast makeup, natural soft shadows. No airbrushing, plastic gloss, logos, mic, text, other people or real likeness."
+  },
+  {
+    "id": "IDOL-098",
+    "type": "face",
+    "idol": true,
+    "skinDetail": false,
+    "frame": "three",
+    "ko": "가상 성인 K팝 아이돌 · 솔로 · 체리 리본 · 쇼케이스 피날레",
+    "en": "Fictional adult K-pop idol · Solo · Cherry ribbon · Showcase finale",
+    "title": {
+      "ko": "솔로 · 체리 리본",
+      "en": "Solo · Cherry ribbon"
+    },
+    "scene": {
+      "ko": "쇼케이스 피날레",
+      "en": "Showcase finale"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait 반신 허벅지 three quarter",
+    "url": "/assets/idols/IDOL-098.webp",
+    "thumb": "/assets/idols/IDOL-098-thumb.webp",
+    "prompt": "A single vertical 4:5 unretouched Korean entertainment news photograph, tight three-quarter framing top of head to mid-thigh clearly including the entire short hem, one exceptionally beautiful fictional 26-year-old adult Korean female K-pop center performer. Chestnut waves in a soft half up style, dark lively wide set eyes, oval cheeks, pretty curved lips, small beauty spot on cheek, laughing with eyes crinkling. Cherry red fitted halter minidress with a sculpted sweetheart neckline, a small velvet bow at the neck, fitted waist and a short pleated skirt. Standing relaxed against softly blurred red and gold show lights. Polished Seoul music show makeup with individual lashes and sheer coral lip tint. Naturally curvy athletic build, realistic anatomy, open shoulders, defined waist, relaxed arms clear of torso. Opaque lined stagewear. Soft front light, warm hair rim, a trace of perspiration near hairline, irregular fine pores visible on cheeks, tiny flyaways, genuine facial asymmetry. 105 mm professional press capture, slight high ISO grain. No filter, no skin smoothing or waxy sheen, no exaggerated anatomy, no other people, no writing, watermark or logos."
   },
   {
     "id": "IDOL-090",
@@ -1467,25 +1527,6 @@
     "prompt": "Single 4:5 bust portrait photograph of one fictional adult Korean K-pop visual center, top-tier star casting, extraordinary photogenic beauty. 27 year old dazzlingly handsome Korean male actor singer. Athletic defined neck, long elegant sharp jaw, high cheekbones, engaging slightly downturned puppy eyes and an easy open dimpled smile. Black hair side swept with one curved lock, charcoal tux and white shirt, caught turning into a realistic press flash at a festival, dark background with distant golden bulbs. Elite Seoul salon styling, polished camera makeup, realistic anatomy and very fine detail, genuine lifelike expression. Professional Korean entertainment press agency image on full frame 85mm, full crown visible, both shoulders in frame. Real skin with fine pores under makeup, a few flyaways, natural iris size, no beauty filter, no waxy skin, no illustration, no lettering, no watermark. A unique imagined person, no celebrity likeness."
   },
   {
-    "id": "IDOL-021",
-    "type": "face",
-    "idol": true,
-    "ko": "가상 성인 K팝 아이돌 · 댄서 · 로즈 브라운 레이어드 · 음악 방송 엔딩",
-    "en": "Fictional adult K-pop idol · Dancer · Rose brown layers · Music show finale",
-    "title": {
-      "ko": "댄서 · 로즈 브라운 레이어드",
-      "en": "Dancer · Rose brown layers"
-    },
-    "scene": {
-      "ko": "음악 방송 엔딩",
-      "en": "Music show finale"
-    },
-    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait",
-    "url": "/assets/idols/IDOL-021.webp",
-    "thumb": "/assets/idols/IDOL-021-thumb.webp",
-    "prompt": "Single 4:5 bust portrait photograph of one fictional adult Korean K-pop visual center, top-tier star casting, extraordinary photogenic beauty. 23 year old gorgeous Korean female girl group star. Petite oval face, bright doe eyes and softly highlighted lower lids, lash clusters, natural pink gradient lips, buoyant girlish closed smile, rose brown long flowing layers with wispy bangs, crystal ear cuff and white beaded stage shoulders, luminous lavender stage lights blurred behind, confident eye contact and subtle pearly shimmer. Elite Seoul salon styling, polished camera makeup, realistic anatomy and very fine detail, genuine lifelike expression. Professional Korean entertainment press agency image on full frame 85mm, full crown visible, both shoulders in frame. Real skin with fine pores under makeup, a few flyaways, natural iris size, no beauty filter, no waxy skin, no illustration, no lettering, no watermark. A unique imagined person, no celebrity likeness."
-  },
-  {
     "id": "IDOL-020",
     "type": "face",
     "idol": true,
@@ -1655,5 +1696,26 @@
     "url": "/assets/idols/IDOL-005.webp",
     "thumb": "/assets/idols/IDOL-005-thumb.webp",
     "prompt": "Single 4:5 vertical candid photograph for an original fictional adult K-pop idol casting archive, no real celebrity likeness. A 25 year old Korean female dance captain with a high black ponytail, flyaway baby hairs at temples, slightly square jaw, broad cheekbones, small eyes that crease when she laughs. Athletic dark red zip top. Staff member snaps a close photo of her looking slightly right of lens and laughing at a missed cue. Ordinary daylight on an outdoor stage, black stage rigging in background. Head and shoulders with entire head in frame, close enough to clearly see the eyes, both eyes visible and unobstructed. Emphasize individuality and everyday human proportions. Ordinary press camera detail at actual viewing distance, natural variations in skin tone, realistically small catchlights, unsmoothed skin. Avoid beauty filters, artificial blur, editorial grading or excessive sharpening. No visible lettering, logo, mic, hands, other people, or montage."
+  },
+  {
+    "id": "IDOL-097",
+    "type": "face",
+    "idol": true,
+    "skinDetail": false,
+    "frame": "three",
+    "ko": "가상 성인 K팝 아이돌 · 댄서 · 아이스 블루 · 겨울 음악방송",
+    "en": "Fictional adult K-pop idol · Dancer · Ice blue · Winter music show",
+    "title": {
+      "ko": "댄서 · 아이스 블루",
+      "en": "Dancer · Ice blue"
+    },
+    "scene": {
+      "ko": "겨울 음악방송",
+      "en": "Winter music show"
+    },
+    "tags": "아이돌 케이팝 Kpop AI 가상 인물 portrait 반신 허벅지 three quarter",
+    "url": "/assets/idols/IDOL-097.webp",
+    "thumb": "/assets/idols/IDOL-097-thumb.webp",
+    "prompt": "A single vertical 4:5 unretouched Korean entertainment news photograph, tight three-quarter framing top of head to mid-thigh clearly including the entire short hem, one exceptionally beautiful fictional 26-year-old adult Korean female K-pop center performer. Chocolate brown high ponytail and airy wisps over forehead, clear catlike eyes, soft square jaw, subtle happy grin. Ice blue satin sweetheart cropped bodice with draped off shoulder straps, fitted waist, open midriff, white short asymmetric wrap skort with silver hip buckle. Cool blue TV LED wall, caught taking a step as she turns back towards camera. Polished Seoul music show makeup with individual lashes and sheer coral lip tint. Naturally curvy athletic build, realistic anatomy, open shoulders, defined waist, relaxed arms clear of torso. Opaque lined stagewear. Soft front light, warm hair rim, a trace of perspiration near hairline, irregular fine pores visible on cheeks, tiny flyaways, genuine facial asymmetry. 105 mm professional press capture, slight high ISO grain. No filter, no skin smoothing or waxy sheen, no exaggerated anatomy, no other people, no writing, watermark or logos."
   }
 ]

@@ -142,7 +142,10 @@ test("Full file inventory and pair prompts", () => {
     5793 + count + cast.length + idols.length,
   );
   assert.equal(rows.filter((r) => r.depth).length, 2383);
-  assert.equal(rows.flatMap((r) => r.views || []).length, 1889);
+  assert.equal(
+    rows.filter((r) => !r.idol).flatMap((r) => r.views || []).length,
+    1889,
+  );
   for (const r of rows.filter((r) => r.pair)) {
     assert.match(compose([r], "ko")[0], /성인 두 명/);
     assert.match(compose([r], "en")[0], /two adults/);
@@ -158,6 +161,7 @@ test("Every bundled image has a local WebP file", () => {
   assert.equal(
     urls.size,
     9990 +
+      2 * idols.flatMap((x) => x.views || []).length +
       korean.filter((x) => x.fit).length +
       2 * (count + cast.length + idols.length),
   );
@@ -308,5 +312,15 @@ test("Stage try-ons have unique files, adult fictional references and source pro
     assert.ok(idols.some((face) => face.id === x.fitIdol && face.idol));
     assert.equal(x.fit, x.url.replace(".webp", "-fit.webp"));
     assert.ok(x.fitPrompt.includes(x.en));
+  }
+});
+
+test("021 stage portraits resolve to their own files and bilingual prompts", () => {
+  for (const color of ["ruby", "pearl"]) {
+    const v = resolveRef(rows, "IDOL-021:" + color);
+    assert.equal(v.base, "IDOL-021");
+    assert.ok(v.url.endsWith(color + ".webp"));
+    for (const lang of ["ko", "en"])
+      assert.ok(compose([v], lang)[0].includes(v[lang]));
   }
 });

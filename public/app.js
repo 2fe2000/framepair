@@ -214,27 +214,37 @@ function gallery() {
     isLook && era ? looks.filter((x) => x.era === era) : looks,
     type,
     $("query").value,
-  ).filter(
-    (x) =>
-      (!isLook || !$("fits").checked || x.fit) &&
-      (type !== "face" ||
-        (theme === "figure"
-          ? ["full", "three"].includes(x.frame)
-          : theme === "detail"
-            ? x.skinDetail
-            : theme === "external"
-              ? !x.idol
-              : savedOnly || !!x.idol)) &&
-      (type !== "card" ||
-        (theme === "artists"
-          ? x.artist
-          : theme === "legacy"
-            ? !x.cast
-            : theme
-              ? x.cast?.en === theme
-              : savedOnly || !!x.cast)) &&
-      (!savedOnly || saved.has(x.id)),
-  );
+  )
+    .map((x) =>
+      x.idol && x.views?.length
+        ? variants(x).find(
+            (v) =>
+              v.id === chosen.face?.id &&
+              (theme !== "figure" || v.frame === "three"),
+          ) || variants(x)[1]
+        : x,
+    )
+    .filter(
+      (x) =>
+        (!isLook || !$("fits").checked || x.fit) &&
+        (type !== "face" ||
+          (theme === "figure"
+            ? ["full", "three"].includes(x.frame)
+            : theme === "detail"
+              ? x.skinDetail
+              : theme === "external"
+                ? !x.idol
+                : savedOnly || !!x.idol)) &&
+        (type !== "card" ||
+          (theme === "artists"
+            ? x.artist
+            : theme === "legacy"
+              ? !x.cast
+              : theme
+                ? x.cast?.en === theme
+                : savedOnly || !!x.cast)) &&
+        (!savedOnly || saved.has(x.id)),
+    );
   $("count").textContent =
     hits.length.toLocaleString() + t("개", " references");
   $("random").disabled = !hits.length;
@@ -257,7 +267,7 @@ function gallery() {
       const b = button(
         x.title?.[ui] || x[ui],
         () => pick(x),
-        (chosen[type]?.base || chosen[type]?.id) === x.id,
+        (chosen[type]?.base || chosen[type]?.id) === (x.base || x.id),
       );
       b.title = x[ui] + " · " + x.id;
       const preview = img(
@@ -295,7 +305,7 @@ function gallery() {
         if (["full", "three"].includes(x.frame)) b.classList.add("figure");
         const meta = document.createElement("small");
         meta.textContent = x.idol
-          ? x.id.slice(-3) +
+          ? (x.base || x.id).slice(-3) +
             " · AI · " +
             (x.frame === "full"
               ? t("전신", "Full length")
@@ -462,7 +472,9 @@ function studio() {
                 ? x.clay
                   ? t("선화", "Line art")
                   : t("기본 포즈", "Mannequin")
-                : t("기본 의상", "Default outfit"),
+                : x.idol
+                  ? t("얼굴 원본", "Face original")
+                  : t("기본 의상", "Default outfit"),
             () => pick(v),
             x.id === v.id,
           ),
@@ -838,7 +850,7 @@ function inspectFace(start, faces) {
       if (x !== pin)
         slider.add(
           new Option(
-            x.id.slice(-3) + " · " + x.title[ui],
+            (x.base || x.id).slice(-3) + " · " + x.title[ui],
             x.id,
             false,
             x === current,
@@ -918,7 +930,7 @@ function inspectFace(start, faces) {
     $("proofActions").replaceChildren(
       prev,
       button(
-        current.id.slice(-3) + t(" 선택", " · Select"),
+        (current.base || current.id).slice(-3) + t(" 선택", " · Select"),
         () => {
           close();
           pick(current);
