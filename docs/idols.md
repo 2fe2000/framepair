@@ -6,6 +6,14 @@ All portraits show fictional adults. Select a thumbnail for its individual image
 
 | ID | 얼굴 · Face | 역할 · Role | 장면 · Scene |
 |---|---|---|---|
+| IDOL-024 | [<img src="../public/assets/idols/IDOL-024-thumb.webp" alt="Rapper · Ash blond" width="160">](../public/assets/idols/IDOL-024.webp) | 래퍼 · 은빛 애쉬 블론드 / Rapper · Ash blond | 컴백 티저 촬영 / Comeback teaser |
+| IDOL-023 | [<img src="../public/assets/idols/IDOL-023-thumb.webp" alt="Center · Half-up waves" width="160">](../public/assets/idols/IDOL-023.webp) | 센터 · 반묶음과 잔머리 / Center · Half-up waves | 여름 뷰티 화보 / Summer beauty editorial |
+| IDOL-022 | [<img src="../public/assets/idols/IDOL-022-thumb.webp" alt="Actor vocalist · Swept fringe" width="160">](../public/assets/idols/IDOL-022.webp) | 배우 겸 보컬 · 흑발 쉼표 머리 / Actor vocalist · Swept fringe | 영화제 레드카펫 / Festival red carpet |
+| IDOL-021 | [<img src="../public/assets/idols/IDOL-021-thumb.webp" alt="Dancer · Rose brown layers" width="160">](../public/assets/idols/IDOL-021.webp) | 댄서 · 로즈 브라운 레이어드 / Dancer · Rose brown layers | 음악 방송 엔딩 / Music show finale |
+| IDOL-020 | [<img src="../public/assets/idols/IDOL-020-thumb.webp" alt="Performer · Espresso waves" width="160">](../public/assets/idols/IDOL-020.webp) | 퍼포머 · 짙은 갈색 웨이브 / Performer · Espresso waves | 콘서트 포토월 / Concert photocall |
+| IDOL-019 | [<img src="../public/assets/idols/IDOL-019-thumb.webp" alt="Center · Waves and pearls" width="160">](../public/assets/idols/IDOL-019.webp) | 센터 · 검은 웨이브와 진주 / Center · Waves and pearls | 주얼리 화보 / Jewelry campaign |
+| IDOL-018 | [<img src="../public/assets/idols/IDOL-018-thumb.webp" alt="Vocal · Airy black part" width="160">](../public/assets/idols/IDOL-018.webp) | 보컬 · 검은 시스루 가르마 / Vocal · Airy black part | 로맨스 드라마 프로필 / Romantic lead portrait |
+| IDOL-017 | [<img src="../public/assets/idols/IDOL-017-thumb.webp" alt="Vocal · Sunlit long hair" width="160">](../public/assets/idols/IDOL-017.webp) | 보컬 · 햇살 속 긴 생머리 / Vocal · Sunlit long hair | 봄날 배우 프로필 / Spring casting portrait |
 | IDOL-001 | [<img src="../public/assets/idols/IDOL-001-thumb.webp" alt="Vocal · Chestnut bob" width="160">](../public/assets/idols/IDOL-001.webp) | 보컬 · 밤색 단발 / Vocal · Chestnut bob | 팬 사인회 / Fan signing |
 | IDOL-002 | [<img src="../public/assets/idols/IDOL-002-thumb.webp" alt="Dancer · Short black hair" width="160">](../public/assets/idols/IDOL-002.webp) | 댄서 · 짧은 흑발 / Dancer · Short black hair | 안무 연습 / Dance practice |
 | IDOL-003 | [<img src="../public/assets/idols/IDOL-003-thumb.webp" alt="Rapper · Silver layers" width="160">](../public/assets/idols/IDOL-003.webp) | 래퍼 · 은회색 레이어드 / Rapper · Silver layers | 방송국 출근길 / Studio arrival |
