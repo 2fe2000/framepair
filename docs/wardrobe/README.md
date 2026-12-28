@@ -1,6 +1,6 @@
 # 한국 의상 전체 보기 · Korean collection
 
-480개 의상 · 10개 착장 예시 · [조사 자료](../korea.md) · [첫 40벌과 착장 비교](../lookbook.md)
+480개 의상 · 34개 착장 예시 · [조사 자료](../korea.md) · [첫 40벌과 착장 비교](../lookbook.md)
 
 이미지를 누르면 원본이 열립니다. Select a thumbnail for the full image. All outfits are AI-generated.
 

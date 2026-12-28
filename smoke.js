@@ -119,6 +119,18 @@ try {
       catalog.filter((x) => x.womenStage).length + "개",
     );
     await click("#grid button");
+    const firstFit = catalog.find((x) => x.womenStage);
+    assert.equal(await page.locator("#compare img").count(), 2);
+    assert.equal(
+      await page.locator("#grid img").first().getAttribute("src"),
+      firstFit.fit,
+    );
+    await page.locator("#sources summary").last().click();
+    await page.locator("#sources button").last().click();
+    assert.equal(
+      await page.evaluate(() => navigator.clipboard.readText()),
+      firstFit.fitPrompt,
+    );
     await checkOriginal(catalog);
     await click("nav button:nth-child(2)");
     await page.locator("#collections button").getByText("한국 컬렉션").click();
@@ -127,8 +139,16 @@ try {
       catalog.length.toLocaleString("ko-KR") + "개",
     );
     await click("#fits");
-    assert.equal(await page.locator("#grid article").count(), 10);
+    assert.equal(
+      await page.innerText("#count"),
+      catalog.filter((x) => x.fit).length + "개",
+    );
     await click("#grid button");
+    await page
+      .locator("#grid img, #compare img")
+      .evaluateAll((images) =>
+        images.forEach((img) => (img.loading = "eager")),
+      );
     await page.waitForFunction(
       () =>
         document.querySelectorAll("#compare img").length === 2 &&

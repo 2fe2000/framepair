@@ -155,7 +155,12 @@ test("Every bundled image has a local WebP file", () => {
       .flatMap((x) => [x.url, x.thumb, x.fit].filter(Boolean))
       .filter((x) => x.startsWith("/assets/")),
   );
-  assert.equal(urls.size, 10000 + 2 * (count + cast.length + idols.length));
+  assert.equal(
+    urls.size,
+    9990 +
+      korean.filter((x) => x.fit).length +
+      2 * (count + cast.length + idols.length),
+  );
   for (const url of urls)
     assert.equal(
       readFileSync("public" + url).toString("ascii", 8, 12),
@@ -177,7 +182,7 @@ test("Korean collection search, era filters, prompt fidelity and examples", asyn
   for (const key of ["pop", "drama", "hanbok", "street", "work"]) {
     const group = looks.filter((r) => matchesCollection(r, key, ""));
     assert.ok(group.length >= 8);
-    assert.equal(group.filter((r) => r.fit).length, 2);
+    assert.equal(group.filter((r) => r.fit && !r.fitIdol).length, 2);
   }
   assert.ok(search(looks, "look", "Kpop").length >= 8);
   assert.equal(search(looks, "look", "한복 16세기")[0].id, "KR-011");
@@ -292,5 +297,16 @@ test("Featured figure shots keep the body framing unless overridden", () => {
       compose([face], "en", 9)[0],
       frame === "full" ? /shoes/ : /mid-thigh/,
     );
+  }
+});
+
+test("Stage try-ons have unique files, adult fictional references and source prompts", () => {
+  const fits = korean.filter((x) => x.fitIdol);
+  assert.ok(fits.length >= 24);
+  assert.equal(new Set(fits.map((x) => x.fit)).size, fits.length);
+  for (const x of fits) {
+    assert.ok(idols.some((face) => face.id === x.fitIdol && face.idol));
+    assert.equal(x.fit, x.url.replace(".webp", "-fit.webp"));
+    assert.ok(x.fitPrompt.includes(x.en));
   }
 });

@@ -179,6 +179,8 @@ function gallery() {
   const looks = isLook
     ? rows.filter((x) => matchesCollection(x, collection, ""))
     : rows;
+  if (isLook && collection === "womenStage")
+    looks.sort((a, b) => (a.stageRank ?? Infinity) - (b.stageRank ?? Infinity));
   const eras = [
     ...new Set(
       looks
@@ -259,7 +261,9 @@ function gallery() {
       );
       b.title = x[ui] + " · " + x.id;
       const preview = img(
-        isLook && $("fits").checked && x.fit ? { ...x, thumb: x.fit } : x,
+        isLook && ($("fits").checked || collection === "womenStage") && x.fit
+          ? { ...x, thumb: x.fit }
+          : x,
       );
       if (x.credit) {
         preview.width = x.width;
@@ -325,6 +329,10 @@ function studio() {
   const originals = [
     chosen.face?.idol && chosen.face,
     look?.groupName && look,
+    look?.fitPrompt && {
+      id: t("착장 ", "Try-on ") + look.fitIdol + " × " + look.id,
+      prompt: look.fitPrompt,
+    },
   ].filter((x) => x?.prompt);
   sources.hidden = !originals.length;
   sources.replaceChildren(
@@ -348,9 +356,9 @@ function studio() {
   );
   $("detail").hidden = !look?.groupName;
   $("detail").textContent = look?.groupName ? look.id + " · " + look[ui] : "";
-  $("compare").hidden = !look?.fit || !$("fits").checked;
+  $("compare").hidden = !look?.fit || (!look.fitIdol && !$("fits").checked);
   $("compare").replaceChildren();
-  if (look?.fit && $("fits").checked) {
+  if (!$("compare").hidden) {
     for (const [url, caption] of [
       [look.url, t("참고 의상", "Outfit")],
       [look.fit, t("AI 착장 예시", "AI try-on")],
