@@ -167,3 +167,7 @@ KR-481–488 · [홀리데이 화보](holiday.md)의 IDOL-101과 102를 참고�
 ### [라운지 라이브 · Lounge live](stage.md)
 
 KR-489–496 · [IDOL-101 가로 스냅](holiday.md)의 실내광과 앉은 자세에서 보이는 허리 절개선, [IDOL-021](IDOL-021.md)의 원단을 참고했습니다. The indoor holiday portrait and rose brown dancer inspired the fitted bodices and layered skirts.
+
+### [고름과 색동 · Ribbons and stripes](stage.md)
+
+KR-497–504 · [한복 자료](#한복--historical-dress)와 [KR-476](stage.md#kr-476--국악-퓨전-댄서)의 고름을 참고해 동정, 매듭 단추, 색동 소매를 현대 무대복에 적용했습니다. These stage designs reinterpret hanbok ties, contrasting collars and striped sleeves. [가로 스냅](holiday.md)의 자연스러운 실내광을 참고했습니다.
