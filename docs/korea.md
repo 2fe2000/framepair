@@ -191,3 +191,7 @@ KR-529–536 · [팬미팅의 하루](stage.md#kr-521--팬미팅-입장-센터)�
 ### [한옥 쇼케이스 · Hanok showcase](stage.md)
 
 KR-537–544 · [한복 자료](#한복--historical-dress)에서 저고리와 고름의 형태를, [뮤직비디오 세트 투어](stage.md#kr-529--회전목마-센터)에서 동작과 조명을 참고했습니다. The stage designs draw on jeogori jackets and goreum ties, with lighting and movement from the music video series.
+
+### [극장의 하루 · A day at the cinema](stage.md)
+
+KR-545–552 · [뮤직비디오 세트 투어](stage.md#kr-529--회전목마-센터)의 소품 연출과 [한옥 쇼케이스](stage.md#kr-537--부채춤-센터)의 동작을 참고했습니다. The music video and hanok sets informed the prop handling and movement in these cinema-inspired stage looks.
