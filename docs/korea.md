@@ -183,3 +183,7 @@ KR-513–520 · [리허설 화보](stage.md#kr-505--리허설-입장-센터)와 
 ### [팬미팅의 하루 · Fan meeting day](stage.md)
 
 KR-521–528 · [라디오 공개방송](stage.md#kr-513--라디오-오프닝-진행자)과 [실내 스냅](holiday.md)의 조명과 손동작을 참고했습니다. These eight looks use the indoor portraits and radio showcase as references for lighting and gestures.
+
+### [뮤직비디오 세트 투어 · Music video set tour](stage.md)
+
+KR-529–536 · [팬미팅의 하루](stage.md#kr-521--팬미팅-입장-센터)의 소품 동작과 [실내 스냅](holiday.md)의 부드러운 조명을 참고했습니다. The fan meeting series informed prop handling and the indoor portraits informed lighting.
