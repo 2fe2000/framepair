@@ -171,3 +171,7 @@ KR-489–496 · [IDOL-101 가로 스냅](holiday.md)의 실내광과 앉은 자�
 ### [고름과 색동 · Ribbons and stripes](stage.md)
 
 KR-497–504 · [한복 자료](#한복--historical-dress)와 [KR-476](stage.md#kr-476--국악-퓨전-댄서)의 고름을 참고해 동정, 매듭 단추, 색동 소매를 현대 무대복에 적용했습니다. These stage designs reinterpret hanbok ties, contrasting collars and striped sleeves. [가로 스냅](holiday.md)의 자연스러운 실내광을 참고했습니다.
+
+### [리허설의 여덟 순간 · Eight moments in rehearsal](stage.md)
+
+KR-505–512 · [라운지 라이브](#라운지-라이브--lounge-live)의 실내광과 [IDOL-101](holiday.md)의 시선을 참고했습니다. 입장, 회전, 가창, 팬 인사 등 각 동작에 맞춰 표정을 달리했습니다. Each portrait pairs a rehearsal gesture with a different expression, using the lounge series and the IDOL-101 candid as references.

@@ -10,6 +10,262 @@ Open a photo for the full image or expand its English generation prompt below.
 
 AI try-on on the left, original outfit on the right. Attach the linked idol first and the outfit second when using the try-on prompt.
 
+## KR-505 · 리허설 입장 센터
+
+걸으며 뒤돌아보기 · 옆눈 미소 / Walking and looking back · Sideways smile
+
+<a href="../public/assets/korea/KR-505-fit.webp"><img src="../public/assets/korea/KR-505-fit.webp" width="420" alt="AI try-on KR-505"></a> <a href="../public/assets/korea/KR-505.webp"><img src="../public/assets/korea/KR-505-thumb.webp" width="210" alt="2020s rehearsal arrival center"></a>
+
+[가상 성인 아이돌 · IDOL-101](../public/assets/idols/IDOL-101.webp) × KR-505
+
+<details>
+<summary>착장 생성 원문 · Try-on prompt</summary>
+
+```text
+Single horizontal landscape 16:9 unfiltered phone candid behind the scenes at a Seoul live music rehearsal, photograph of the fictional 26-year-old Korean female idol from reference 1, wearing ONLY the exact complete outfit in product reference 2. Keep her individual face, natural proportions, hairstyle, individual features and subtle makeup, changing expression as directed. Replace all original clothing. Match product shape, neckline, fitted waist, exposed shoulders or midriff exactly as designed, opaque fabric, same hem, sleeves, colors and footwear. 2020s rehearsal arrival center. Women's ruby velvet fitted cap sleeve skater mini dress with a broad ivory satin sailor collar framing an open sweetheart neckline, piped princess seams and a short circular skirt with a single inverted center pleat. Cream slingback pumps. Walking briskly through a warm peach backstage corridor, captured mid stride with natural opposite arm swing and torso turned three quarters back toward a friend behind the camera. Chin tilted down, shy side glance and a fine closed smile. Keep the ivory sailor collar visible. Leave space toward the movement in the landscape composition, dynamic medium three quarter shot following the described action from just above the head to the upper thighs, showing the dress hem and defined waist, shoes deliberately outside frame. Natural full bust and realistic curvy build. Keep the focus on her face. One natural unposed instant, candid eye expression, real fabric tension and weight, relaxed fingers, normal anatomy, authentic pores and uneven skin tone, little flyaways, unretouched fine texture around eyes, real cheek color variation, soft bounced room light, natural modest phone camera softness, slight uneven exposure, 40mm field of view. No smoothing, beauty filter, artificial body reshaping, letters, watermarks, collage or bystanders.
+```
+
+</details>
+
+2020년대 K팝 · 리허설 입장 센터 · 루비색 벨벳 하트넥 미니 드레스와 흰 새틴 세일러 칼라, 크림 슬링백
+
+2020s rehearsal arrival center. Women's ruby velvet fitted cap sleeve skater mini dress with a broad ivory satin sailor collar framing an open sweetheart neckline, piped princess seams and a short circular skirt with a single inverted center pleat. Cream slingback pumps.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s rehearsal arrival center. Women's ruby velvet fitted cap sleeve skater mini dress with a broad ivory satin sailor collar framing an open sweetheart neckline, piped princess seams and a short circular skirt with a single inverted center pleat. Cream slingback pumps.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-506 · 턴 연습 댄서
+
+회전 · 놀란 표정 / Dance turn · Surprise
+
+<a href="../public/assets/korea/KR-506-fit.webp"><img src="../public/assets/korea/KR-506-fit.webp" width="420" alt="AI try-on KR-506"></a> <a href="../public/assets/korea/KR-506.webp"><img src="../public/assets/korea/KR-506-thumb.webp" width="210" alt="2020s turn rehearsal dancer"></a>
+
+[가상 성인 아이돌 · IDOL-089](../public/assets/idols/IDOL-089.webp) × KR-506
+
+<details>
+<summary>착장 생성 원문 · Try-on prompt</summary>
+
+```text
+Single horizontal landscape 16:9 unfiltered phone candid behind the scenes at a Seoul live music rehearsal, photograph of the fictional 26-year-old Korean female idol from reference 1, wearing ONLY the exact complete outfit in product reference 2. Keep her individual face, natural proportions, hairstyle, individual features and subtle makeup, changing expression as directed. Replace all original clothing. Match product shape, neckline, fitted waist, exposed shoulders or midriff exactly as designed, opaque fabric, same hem, sleeves, colors and footwear. 2020s turn rehearsal dancer. Women's periwinkle chiffon one shoulder fitted crop bodice with a soft short flutter sleeve, waist gap, matching lined mini skirt with overlapping diagonal knife pleats fanning out over concealed dance shorts. Silver ankle strap pumps. Caught in a half turn during dance rehearsal on a honey wood floor, weight on one leg, arms swept low and out, hair and pleated skirt still moving out to one side, eyes wide and mouth forming a small surprised O at a missed cue. Front of costume visible, sharp eyes and a little blur only on flying hem. Leave space toward the movement in the landscape composition, dynamic medium three quarter shot following the described action from just above the head to the upper thighs, showing the dress hem and defined waist, shoes deliberately outside frame. Natural full bust and realistic curvy build. Keep the focus on her face. One natural unposed instant, candid eye expression, real fabric tension and weight, relaxed fingers, normal anatomy, authentic pores and uneven skin tone, little flyaways, unretouched fine texture around eyes, real cheek color variation, soft bounced room light, natural modest phone camera softness, slight uneven exposure, 40mm field of view. No smoothing, beauty filter, artificial body reshaping, letters, watermarks, collage or bystanders.
+```
+
+</details>
+
+2020년대 K팝 · 턴 연습 댄서 · 청보라색 시폰 원숄더 크롭톱과 사선 겹주름 스커트, 은색 스트랩 힐
+
+2020s turn rehearsal dancer. Women's periwinkle chiffon one shoulder fitted crop bodice with a soft short flutter sleeve, waist gap, matching lined mini skirt with overlapping diagonal knife pleats fanning out over concealed dance shorts. Silver ankle strap pumps.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s turn rehearsal dancer. Women's periwinkle chiffon one shoulder fitted crop bodice with a soft short flutter sleeve, waist gap, matching lined mini skirt with overlapping diagonal knife pleats fanning out over concealed dance shorts. Silver ankle strap pumps.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-507 · 사운드체크 보컬
+
+마이크를 들고 노래 · 눈 감기 / Singing into a microphone · Eyes closed
+
+<a href="../public/assets/korea/KR-507-fit.webp"><img src="../public/assets/korea/KR-507-fit.webp" width="420" alt="AI try-on KR-507"></a> <a href="../public/assets/korea/KR-507.webp"><img src="../public/assets/korea/KR-507-thumb.webp" width="210" alt="2020s soundcheck vocalist"></a>
+
+[가상 성인 아이돌 · IDOL-099](../public/assets/idols/IDOL-099.webp) × KR-507
+
+<details>
+<summary>착장 생성 원문 · Try-on prompt</summary>
+
+```text
+Single horizontal landscape 16:9 unfiltered phone candid behind the scenes at a Seoul live music rehearsal, photograph of the fictional 26-year-old Korean female idol from reference 1, wearing ONLY the exact complete outfit in product reference 2. Keep her individual face, natural proportions, hairstyle, individual features and subtle makeup, changing expression as directed. Replace all original clothing. Match product shape, neckline, fitted waist, exposed shoulders or midriff exactly as designed, opaque fabric, same hem, sleeves, colors and footwear. 2020s soundcheck vocalist. Women's fitted black denim zip front pinafore mini dress with broad straps, curved sweetheart bib, fitted waist and panelled A line skirt, layered over an ivory ribbed off shoulder long sleeve top. Black lace up boots. Standing at a sound check, singing a sustained note with eyes softly closed and lips open, head slightly tilted upward. One hand holds a matte black wireless microphone just beside her mouth, other hand lowered. Dark acoustic curtains and an out of focus upright piano. Mid zip and ivory sleeves visible. Leave space toward the movement in the landscape composition, dynamic medium three quarter shot following the described action from just above the head to the upper thighs, showing the dress hem and defined waist, shoes deliberately outside frame. Natural full bust and realistic curvy build. Keep the focus on her face. One natural unposed instant, candid eye expression, real fabric tension and weight, relaxed fingers, normal anatomy, authentic pores and uneven skin tone, little flyaways, unretouched fine texture around eyes, real cheek color variation, soft bounced room light, natural modest phone camera softness, slight uneven exposure, 40mm field of view. No smoothing, beauty filter, artificial body reshaping, letters, watermarks, collage or bystanders.
+```
+
+</details>
+
+2020년대 K팝 · 사운드체크 보컬 · 흰 골지 오프숄더 톱과 흑청 지퍼 미니 원피스, 검정 워커
+
+2020s soundcheck vocalist. Women's fitted black denim zip front pinafore mini dress with broad straps, curved sweetheart bib, fitted waist and panelled A line skirt, layered over an ivory ribbed off shoulder long sleeve top. Black lace up boots.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s soundcheck vocalist. Women's fitted black denim zip front pinafore mini dress with broad straps, curved sweetheart bib, fitted waist and panelled A line skirt, layered over an ivory ribbed off shoulder long sleeve top. Black lace up boots.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-508 · 팬 인사 리더
+
+손 흔들기 · 윙크 / Waving · Wink
+
+<a href="../public/assets/korea/KR-508-fit.webp"><img src="../public/assets/korea/KR-508-fit.webp" width="420" alt="AI try-on KR-508"></a> <a href="../public/assets/korea/KR-508.webp"><img src="../public/assets/korea/KR-508-thumb.webp" width="210" alt="2020s fan greeting leader"></a>
+
+[가상 성인 아이돌 · IDOL-102](../public/assets/idols/IDOL-102.webp) × KR-508
+
+<details>
+<summary>착장 생성 원문 · Try-on prompt</summary>
+
+```text
+Single horizontal landscape 16:9 unfiltered phone candid behind the scenes at a Seoul live music rehearsal, photograph of the fictional 26-year-old Korean female idol from reference 1, wearing ONLY the exact complete outfit in product reference 2. Keep her individual face, natural proportions, hairstyle, individual features and subtle makeup, changing expression as directed. Replace all original clothing. Match product shape, neckline, fitted waist, exposed shoulders or midriff exactly as designed, opaque fabric, same hem, sleeves, colors and footwear. 2020s fan greeting leader. Women's dusty rose boucle sleeveless sweetheart short dress with four pearl buttons down the fitted bodice, ivory braided edging, two tiny welt pockets and short box pleats below waist. Burgundy Mary Jane heels. Leaning playfully sideways into the doorway of a light filled lounge, winking one eye, genuine open grin. One small relaxed wave beside her face with palm visible, other arm resting naturally against doorframe. Four pearl buttons visible. Leave space toward the movement in the landscape composition, dynamic medium three quarter shot following the described action from just above the head to the upper thighs, showing the dress hem and defined waist, shoes deliberately outside frame. Natural full bust and realistic curvy build. Keep the focus on her face. One natural unposed instant, candid eye expression, real fabric tension and weight, relaxed fingers, normal anatomy, authentic pores and uneven skin tone, little flyaways, unretouched fine texture around eyes, real cheek color variation, soft bounced room light, natural modest phone camera softness, slight uneven exposure, 40mm field of view. No smoothing, beauty filter, artificial body reshaping, letters, watermarks, collage or bystanders.
+```
+
+</details>
+
+2020년대 K팝 · 팬 인사 리더 · 장미색 부클 하트넥 미니 원피스와 진주 단추, 와인색 메리제인
+
+2020s fan greeting leader. Women's dusty rose boucle sleeveless sweetheart short dress with four pearl buttons down the fitted bodice, ivory braided edging, two tiny welt pockets and short box pleats below waist. Burgundy Mary Jane heels.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s fan greeting leader. Women's dusty rose boucle sleeveless sweetheart short dress with four pearl buttons down the fitted bodice, ivory braided edging, two tiny welt pockets and short box pleats below waist. Burgundy Mary Jane heels.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-509 · 안무 디렉터
+
+한 팔 뻗기 · 집중한 정면 응시 / Overhead reach · Focused gaze
+
+<a href="../public/assets/korea/KR-509-fit.webp"><img src="../public/assets/korea/KR-509-fit.webp" width="420" alt="AI try-on KR-509"></a> <a href="../public/assets/korea/KR-509.webp"><img src="../public/assets/korea/KR-509-thumb.webp" width="210" alt="2020s choreography director"></a>
+
+[가상 성인 아이돌 · IDOL-100](../public/assets/idols/IDOL-100.webp) × KR-509
+
+<details>
+<summary>착장 생성 원문 · Try-on prompt</summary>
+
+```text
+Single horizontal landscape 16:9 unfiltered phone candid behind the scenes at a Seoul live music rehearsal, photograph of the fictional 26-year-old Korean female idol from reference 1, wearing ONLY the exact complete outfit in product reference 2. Keep her individual face, natural proportions, hairstyle, individual features and subtle makeup, changing expression as directed. Replace all original clothing. Match product shape, neckline, fitted waist, exposed shoulders or midriff exactly as designed, opaque fabric, same hem, sleeves, colors and footwear. 2020s choreography director. Women's black matte jersey draped halter crop top with crossed lower bands and an open midriff above high waisted black wide leg crepe dance trousers with a single broad ivory satin stripe down each side. Black low top sneakers. Focused rehearsal pause by a pale studio wall, turned 30 degrees, standing tall with one arm stretched up overhead and the other hand planted on hip, looking directly at lens with a calm determined unsmiling expression and gently set brows. Include black crossover bands and white trouser side stripes. Leave space toward the movement in the landscape composition, dynamic medium three quarter shot following the described action from just above the head to the upper thighs, showing the dress hem and defined waist, shoes deliberately outside frame. Natural full bust and realistic curvy build. Keep the focus on her face. One natural unposed instant, candid eye expression, real fabric tension and weight, relaxed fingers, normal anatomy, authentic pores and uneven skin tone, little flyaways, unretouched fine texture around eyes, real cheek color variation, soft bounced room light, natural modest phone camera softness, slight uneven exposure, 40mm field of view. No smoothing, beauty filter, artificial body reshaping, letters, watermarks, collage or bystanders.
+```
+
+</details>
+
+2020년대 K팝 · 안무 디렉터 · 검정 저지 홀터 크롭톱과 흰 옆선 와이드 팬츠, 검정 운동화
+
+2020s choreography director. Women's black matte jersey draped halter crop top with crossed lower bands and an open midriff above high waisted black wide leg crepe dance trousers with a single broad ivory satin stripe down each side. Black low top sneakers.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s choreography director. Women's black matte jersey draped halter crop top with crossed lower bands and an open midriff above high waisted black wide leg crepe dance trousers with a single broad ivory satin stripe down each side. Black low top sneakers.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-510 · 어쿠스틱 앙코르 보컬
+
+의자에 앉아 머리 넘기기 · 활짝 웃음 / Seated hair tuck · Laughter
+
+<a href="../public/assets/korea/KR-510-fit.webp"><img src="../public/assets/korea/KR-510-fit.webp" width="420" alt="AI try-on KR-510"></a> <a href="../public/assets/korea/KR-510.webp"><img src="../public/assets/korea/KR-510-thumb.webp" width="210" alt="2020s unplugged encore vocalist"></a>
+
+[가상 성인 아이돌 · IDOL-095](../public/assets/idols/IDOL-095.webp) × KR-510
+
+<details>
+<summary>착장 생성 원문 · Try-on prompt</summary>
+
+```text
+Single horizontal landscape 16:9 unfiltered phone candid behind the scenes at a Seoul live music rehearsal, photograph of the fictional 26-year-old Korean female idol from reference 1, wearing ONLY the exact complete outfit in product reference 2. Keep her individual face, natural proportions, hairstyle, individual features and subtle makeup, changing expression as directed. Replace all original clothing. Match product shape, neckline, fitted waist, exposed shoulders or midriff exactly as designed, opaque fabric, same hem, sleeves, colors and footwear. 2020s unplugged encore vocalist. Women's pale butter yellow cotton eyelet off shoulder mini dress with soft elastic upper edge, short puff sleeves and scalloped tiered skirt, wide fitted waist with slim brown leather buckle belt. Tan western calf boots. Sideways on a high wooden stool near a sunlit window, torso rotated back toward camera, one hand lightly touching the hair beside her ear, head tipping back in a spontaneous eyes crinkled laugh with teeth visible. Keep the belt and scalloped tiers visible. Leave space toward the movement in the landscape composition, dynamic medium three quarter shot following the described action from just above the head to the upper thighs, showing the dress hem and defined waist, shoes deliberately outside frame. Natural full bust and realistic curvy build. Keep the focus on her face. One natural unposed instant, candid eye expression, real fabric tension and weight, relaxed fingers, normal anatomy, authentic pores and uneven skin tone, little flyaways, unretouched fine texture around eyes, real cheek color variation, soft bounced room light, natural modest phone camera softness, slight uneven exposure, 40mm field of view. No smoothing, beauty filter, artificial body reshaping, letters, watermarks, collage or bystanders.
+```
+
+</details>
+
+2020년대 K팝 · 어쿠스틱 앙코르 보컬 · 버터색 아일릿 오프숄더 드레스와 갈색 가죽 벨트, 갈색 카우보이 부츠
+
+2020s unplugged encore vocalist. Women's pale butter yellow cotton eyelet off shoulder mini dress with soft elastic upper edge, short puff sleeves and scalloped tiered skirt, wide fitted waist with slim brown leather buckle belt. Tan western calf boots.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s unplugged encore vocalist. Women's pale butter yellow cotton eyelet off shoulder mini dress with soft elastic upper edge, short puff sleeves and scalloped tiered skirt, wide fitted waist with slim brown leather buckle belt. Tan western calf boots.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-511 · 대기실 래퍼
+
+벽에 기대기 · 한쪽 입꼬리 올리기 / Wall lean · Smirk
+
+<a href="../public/assets/korea/KR-511-fit.webp"><img src="../public/assets/korea/KR-511-fit.webp" width="420" alt="AI try-on KR-511"></a> <a href="../public/assets/korea/KR-511.webp"><img src="../public/assets/korea/KR-511-thumb.webp" width="210" alt="2020s green room rapper"></a>
+
+[가상 성인 아이돌 · IDOL-081](../public/assets/idols/IDOL-081.webp) × KR-511
+
+<details>
+<summary>착장 생성 원문 · Try-on prompt</summary>
+
+```text
+Single horizontal landscape 16:9 unfiltered phone candid behind the scenes at a Seoul live music rehearsal, photograph of the fictional 26-year-old Korean female idol from reference 1, wearing ONLY the exact complete outfit in product reference 2. Keep her individual face, natural proportions, hairstyle, individual features and subtle makeup, changing expression as directed. Replace all original clothing. Match product shape, neckline, fitted waist, exposed shoulders or midriff exactly as designed, opaque fabric, same hem, sleeves, colors and footwear. 2020s green room rapper. Women's fitted dark cherry leather strapless sweetheart bustier with matte silver zip and notched hem, high rise black pinstripe wool shorts with asymmetric wrap flap and polished side buckle. Black mid calf buckle boots. Standing leaning one shoulder against a muted teal wall, one thumb hooked lightly at waistband and other arm hanging loosely. Relaxed lifted eyebrow and playful one sided smirk, eyes looking past lens to her left, soft cool daylight, zipper and shorts buckle visible. Leave space toward the movement in the landscape composition, dynamic medium three quarter shot following the described action from just above the head to the upper thighs, showing the dress hem and defined waist, shoes deliberately outside frame. Natural full bust and realistic curvy build. Keep the focus on her face. One natural unposed instant, candid eye expression, real fabric tension and weight, relaxed fingers, normal anatomy, authentic pores and uneven skin tone, little flyaways, unretouched fine texture around eyes, real cheek color variation, soft bounced room light, natural modest phone camera softness, slight uneven exposure, 40mm field of view. No smoothing, beauty filter, artificial body reshaping, letters, watermarks, collage or bystanders.
+```
+
+</details>
+
+2020년대 K팝 · 대기실 래퍼 · 체리색 가죽 뷔스티에와 검정 핀스트라이프 랩 쇼츠, 버클 부츠
+
+2020s green room rapper. Women's fitted dark cherry leather strapless sweetheart bustier with matte silver zip and notched hem, high rise black pinstripe wool shorts with asymmetric wrap flap and polished side buckle. Black mid calf buckle boots.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s green room rapper. Women's fitted dark cherry leather strapless sweetheart bustier with matte silver zip and notched hem, high rise black pinstripe wool shorts with asymmetric wrap flap and polished side buckle. Black mid calf buckle boots.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-512 · 피날레 인사 솔로
+
+두 손 모아 인사 · 눈웃음 / Bow with hands together · Smiling eyes
+
+<a href="../public/assets/korea/KR-512-fit.webp"><img src="../public/assets/korea/KR-512-fit.webp" width="420" alt="AI try-on KR-512"></a> <a href="../public/assets/korea/KR-512.webp"><img src="../public/assets/korea/KR-512-thumb.webp" width="210" alt="2020s finale bow soloist"></a>
+
+[가상 성인 아이돌 · IDOL-096](../public/assets/idols/IDOL-096.webp) × KR-512
+
+<details>
+<summary>착장 생성 원문 · Try-on prompt</summary>
+
+```text
+Single horizontal landscape 16:9 unfiltered phone candid behind the scenes at a Seoul live music rehearsal, photograph of the fictional 26-year-old Korean female idol from reference 1, wearing ONLY the exact complete outfit in product reference 2. Keep her individual face, natural proportions, hairstyle, individual features and subtle makeup, changing expression as directed. Replace all original clothing. Match product shape, neckline, fitted waist, exposed shoulders or midriff exactly as designed, opaque fabric, same hem, sleeves, colors and footwear. 2020s finale bow soloist. Women's fitted ivory satin sweetheart mini dress with attached sheer black organza off shoulder puff sleeves, a narrow black velvet waist band and opaque ivory flared godet skirt with black piped hem. Black bow pumps. Giving a small forward thank you bow from the waist, both hands gently overlapped in front of her skirt, smiling with her eyes looking up to the camera, upper teeth barely visible, black sleeves distinct against a cream dressing room wall lit by a row of frosted bulbs. Leave space toward the movement in the landscape composition, dynamic medium three quarter shot following the described action from just above the head to the upper thighs, showing the dress hem and defined waist, shoes deliberately outside frame. Natural full bust and realistic curvy build. Keep the focus on her face. One natural unposed instant, candid eye expression, real fabric tension and weight, relaxed fingers, normal anatomy, authentic pores and uneven skin tone, little flyaways, unretouched fine texture around eyes, real cheek color variation, soft bounced room light, natural modest phone camera softness, slight uneven exposure, 40mm field of view. No smoothing, beauty filter, artificial body reshaping, letters, watermarks, collage or bystanders.
+```
+
+</details>
+
+2020년대 K팝 · 피날레 인사 솔로 · 상아색 새틴 하트넥 미니 드레스와 검은 오간자 소매, 검정 리본 힐
+
+2020s finale bow soloist. Women's fitted ivory satin sweetheart mini dress with attached sheer black organza off shoulder puff sleeves, a narrow black velvet waist band and opaque ivory flared godet skirt with black piped hem. Black bow pumps.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s finale bow soloist. Women's fitted ivory satin sweetheart mini dress with attached sheer black organza off shoulder puff sleeves, a narrow black velvet waist band and opaque ivory flared godet skirt with black piped hem. Black bow pumps.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
 ## KR-489 · 라운지 쇼케이스 센터
 
 <a href="../public/assets/korea/KR-489-fit.webp"><img src="../public/assets/korea/KR-489-fit.webp" width="420" alt="AI try-on KR-489"></a> <a href="../public/assets/korea/KR-489.webp"><img src="../public/assets/korea/KR-489-thumb.webp" width="210" alt="2020s lounge showcase center"></a>
