@@ -175,3 +175,7 @@ KR-497–504 · [한복 자료](#한복--historical-dress)와 [KR-476](stage.md#
 ### [리허설의 여덟 순간 · Eight moments in rehearsal](stage.md)
 
 KR-505–512 · [라운지 라이브](#라운지-라이브--lounge-live)의 실내광과 [IDOL-101](holiday.md)의 시선을 참고했습니다. 입장, 회전, 가창, 팬 인사 등 각 동작에 맞춰 표정을 달리했습니다. Each portrait pairs a rehearsal gesture with a different expression, using the lounge series and the IDOL-101 candid as references.
+
+### [라디오 공개방송 · Radio showcase](stage.md)
+
+KR-513–520 · [리허설 화보](stage.md#kr-505--리허설-입장-센터)와 [실내 스냅](holiday.md)의 동작과 조명을 참고했습니다. 헤드폰, 건반 조절부, 손편지와 셰이커를 쥔 손을 확대해 확인했습니다. The rehearsal series and indoor candid informed eight radio studio poses and expressions.
