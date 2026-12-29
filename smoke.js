@@ -179,6 +179,13 @@ try {
       await page.evaluate(() => navigator.clipboard.readText()),
       firstFit.fitPrompt,
     );
+    await page.locator("#compare button").click();
+    assert.ok(
+      (await page.locator("#slots a").first().getAttribute("href")).includes(
+        firstFit.fitIdol,
+      ),
+    );
+    await page.locator("#slots button").first().click();
     await checkOriginal(catalog);
     await click("nav button:nth-child(2)");
     await page.locator("#collections button").getByText("한국 컬렉션").click();

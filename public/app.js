@@ -184,8 +184,12 @@ function gallery() {
   const looks = isLook
     ? rows.filter((x) => matchesCollection(x, collection, ""))
     : rows;
-  if (isLook && collection === "womenStage")
-    looks.sort((a, b) => (a.stageRank ?? Infinity) - (b.stageRank ?? Infinity));
+  if (isLook && ["all", "korea", "womenStage", "pop"].includes(collection))
+    looks.sort(
+      (a, b) =>
+        Number(!!b.fit) - Number(!!a.fit) ||
+        (a.stageRank ?? Infinity) - (b.stageRank ?? Infinity),
+    );
   const eras = [
     ...new Set(
       looks
@@ -275,11 +279,7 @@ function gallery() {
         (chosen[type]?.base || chosen[type]?.id) === (x.base || x.id),
       );
       b.title = x[ui] + " · " + x.id;
-      const preview = img(
-        isLook && ($("fits").checked || collection === "womenStage") && x.fit
-          ? { ...x, thumb: x.fit }
-          : x,
-      );
+      const preview = img(isLook && x.fit ? { ...x, thumb: x.fit } : x);
       if (x.credit) {
         preview.width = x.width;
         preview.height = x.height;
@@ -323,6 +323,7 @@ function gallery() {
         b.append(meta);
       }
       if (x.idol && x.wide) tile.classList.add("widePortrait");
+      if (isLook && x.fitWide) tile.classList.add("wideFit");
       tile.append(b, heart);
       if (x.idol) {
         const open = button("⤢", () =>
@@ -374,12 +375,17 @@ function studio() {
   );
   $("detail").hidden = !look?.groupName;
   $("detail").textContent = look?.groupName ? look.id + " · " + look[ui] : "";
-  $("compare").hidden = !look?.fit || (!look.fitIdol && !$("fits").checked);
+  $("compare").hidden = !look?.fit;
+  $("compare").classList.toggle("wideFit", !!look?.fitWide);
   $("compare").replaceChildren();
   if (!$("compare").hidden) {
     for (const [url, caption] of [
+      [
+        look.fit,
+        t("AI 착장 예시", "AI try-on") +
+          (look.fitIdol ? " · " + look.fitIdol : ""),
+      ],
       [look.url, t("참고 의상", "Outfit")],
-      [look.fit, t("AI 착장 예시", "AI try-on")],
     ]) {
       const link = document.createElement("a");
       link.href = url;
@@ -387,6 +393,16 @@ function studio() {
       link.rel = "noreferrer";
       link.append(img({ ...look, url, thumb: url }), caption);
       $("compare").append(link);
+    }
+  }
+  if (look?.fitIdol) {
+    const model = rows.find((x) => x.id === look.fitIdol && x.idol);
+    if (model && (chosen.face?.base || chosen.face?.id) !== model.id) {
+      $("compare").append(
+        button(t("이 착장의 인물도 선택", "Use this model too"), () =>
+          pick(model),
+        ),
+      );
     }
   }
   const photo = chosen.card?.credit;
@@ -572,7 +588,7 @@ function render() {
       "스타일에 맞춰 의상·포즈 추천",
       "Suggest outfit & pose for style",
     ],
-    ["fitsLabel", "AI 착장 예시 보기", "Only looks with AI try-ons"],
+    ["fitsLabel", "착장 사진 있는 의상만", "Only looks with AI try-ons"],
     ["library", "레퍼런스 탐색", "Explore references"],
     ["layoutLabel", "출력 구성", "Layout"],
     ["language", "English", "한국어"],
@@ -848,7 +864,19 @@ $("generate").onclick = async () => {
     studio();
   }
 };
+function openStage() {
+  if (location.hash !== "#stage") return;
+  type = "look";
+  collection = "womenStage";
+  theme = era = $("query").value = "";
+  savedOnly = false;
+  limit = 24;
+  $("fits").checked = true;
+  gallery();
+}
 render();
+openStage();
+window.addEventListener("hashchange", openStage);
 
 new IntersectionObserver(([entry]) => {
   $("jump").hidden = entry.isIntersecting;

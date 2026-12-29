@@ -842,3 +842,25 @@ aside {
 #grid.idols .widePortrait .figure img {
   aspect-ratio: 16/9;
 }
+
+#grid .wideFit {
+  grid-column: span 2;
+}
+#grid .wideFit img {
+  aspect-ratio: 16/9;
+}
+#compare.wideFit:not([hidden]) {
+  grid-template-columns: 2.55fr 1fr;
+  align-items: center;
+}
+#compare.wideFit a:first-child img {
+  aspect-ratio: 16/9;
+}
+@media (min-width: 761px) and (max-width: 850px) {
+  #grid .wideFit {
+    grid-column: 1/-1;
+  }
+}
+#compare button {
+  grid-column: 1/-1;
+}
