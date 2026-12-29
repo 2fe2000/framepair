@@ -179,3 +179,7 @@ KR-505–512 · [라운지 라이브](#라운지-라이브--lounge-live)의 실�
 ### [라디오 공개방송 · Radio showcase](stage.md)
 
 KR-513–520 · [리허설 화보](stage.md#kr-505--리허설-입장-센터)와 [실내 스냅](holiday.md)의 동작과 조명을 참고했습니다. 헤드폰, 건반 조절부, 손편지와 셰이커를 쥔 손을 확대해 확인했습니다. The rehearsal series and indoor candid informed eight radio studio poses and expressions.
+
+### [팬미팅의 하루 · Fan meeting day](stage.md)
+
+KR-521–528 · [라디오 공개방송](stage.md#kr-513--라디오-오프닝-진행자)과 [실내 스냅](holiday.md)의 조명과 손동작을 참고했습니다. These eight looks use the indoor portraits and radio showcase as references for lighting and gestures.
