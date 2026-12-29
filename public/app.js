@@ -1,5 +1,6 @@
 import {
   collections,
+  expressions,
   matchesCollection,
   variants,
   types,
@@ -49,7 +50,7 @@ const img = (x) => {
   };
   return el;
 };
-const allRows = await fetch("/catalog.json").then((r) => r.json());
+const allRows = await fetch("./catalog.json").then((r) => r.json());
 let rows = allRows.filter((x) => !x.adult);
 $("adult").onchange = () => {
   if (
@@ -69,9 +70,13 @@ $("adult").onchange = () => {
   gallery();
   studio();
 };
-const offline = allRows.every((x) => x.url.startsWith("/assets/"));
+const staticSite = document.documentElement.dataset.static === "true";
+const offline =
+  staticSite || allRows.every((x) => x.url.startsWith("/assets/"));
 
-const { enabled } = await fetch("/status").then((r) => r.json());
+const { enabled } = staticSite
+  ? { enabled: false }
+  : await fetch("/status").then((r) => r.json());
 $("output").value = localStorage.output || ui;
 const briefs = { ko: "", en: "" };
 let autoStyle = true;
@@ -501,6 +506,7 @@ function studio() {
           briefs[lang],
           $("six").checked,
           $("layout").value,
+          +$("expression").value,
         )
       : [];
   if (shot >= prompts.length) shot = 0;
@@ -536,21 +542,27 @@ function studio() {
   $("copy").disabled = $("save").disabled = !prompts.length;
   $("generate").disabled =
     !enabled || !refs().length || !prompts.length || busy;
-  $("hint").textContent = !refs().length
+  $("generate").hidden = staticSite;
+  $("hint").textContent = staticSite
     ? t(
-        "장면만으로도 프롬프트를 복사할 수 있습니다. 앱 내 유료 생성에는 참고 사진이 필요합니다.",
-        "Copy a scene prompt without images. Paid rendering here requires a reference.",
+        "프롬프트를 복사하고 선택한 순서대로 원본 사진을 첨부하세요. 이 사이트에서는 이미지를 생성하지 않습니다.",
+        "Copy the prompt and attach the original images in order. This site does not render images.",
       )
-    : t(
-        "원본은 위 썸네일을 클릭하세요. 다른 생성 도구에서는 선택한 순서대로 이미지를 첨부하세요.",
-        "Click thumbnails for originals. In other generators attach the images in the order shown.",
-      ) +
-      (enabled
-        ? ""
-        : t(
-            " 이미지 생성은 서버에 OPENAI_API_KEY가 필요합니다.",
-            " Set OPENAI_API_KEY on the server to enable rendering.",
-          ));
+    : !refs().length
+      ? t(
+          "장면만으로도 프롬프트를 복사할 수 있습니다. 앱 내 유료 생성에는 참고 사진이 필요합니다.",
+          "Copy a scene prompt without images. Paid rendering here requires a reference.",
+        )
+      : t(
+          "원본은 위 썸네일을 클릭하세요. 다른 생성 도구에서는 선택한 순서대로 이미지를 첨부하세요.",
+          "Click thumbnails for originals. In other generators attach the images in the order shown.",
+        ) +
+        (enabled
+          ? ""
+          : t(
+              " 이미지 생성은 서버에 OPENAI_API_KEY가 필요합니다.",
+              " Set OPENAI_API_KEY on the server to enable rendering.",
+            ));
 }
 function render() {
   document.documentElement.lang = ui;
@@ -569,6 +581,7 @@ function render() {
     ["more", "더 보기", "Load more"],
     ["recipe", "프롬프트 작업실", "Prompt studio"],
     ["reset", "초기화", "Reset"],
+    ["expressionLabel", "표정과 시선", "Expression and gaze"],
     ["styleLabel", "표현 스타일", "Style"],
     [
       "adultLabel",
@@ -587,6 +600,11 @@ function render() {
     "Search in English or Korean",
   );
   $("query").setAttribute("aria-label", $("query").placeholder);
+  const expression = $("expression").value || "0";
+  $("expression").replaceChildren(
+    ...expressions.map(([k, e], i) => new Option(t(k, e), i)),
+  );
+  $("expression").value = expression;
   const layout = $("layout").value || "single";
   $("layout").replaceChildren(
     ...[
@@ -705,6 +723,7 @@ $("six").onchange = () => {
   if ($("six").checked) $("layout").value = "single";
   studio();
 };
+$("expression").onchange = () => studio();
 $("style").onchange = () => {
   autoStyle = false;
   studio();
@@ -715,6 +734,7 @@ $("brief").oninput = () => {
 };
 $("reset").onclick = () => {
   chosen = {};
+  $("expression").value = "0";
   briefs.ko = briefs.en = "";
   $("file").value = "";
   autoStyle = true;

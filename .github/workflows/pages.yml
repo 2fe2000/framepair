@@ -1,0 +1,32 @@
+name: Publish Framepair
+on:
+  push:
+    branches: [main]
+    paths: ['public/**', 'bundled.js', 'pages.js', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node pages.js
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .cache/site
+      - uses: actions/deploy-pages@v4
+        id: publish

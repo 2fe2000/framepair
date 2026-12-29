@@ -324,3 +324,33 @@ test("021 stage portraits resolve to their own files and bilingual prompts", () 
       assert.ok(compose([v], lang)[0].includes(v[lang]));
   }
 });
+
+test("Expression and gaze stay bilingual for all shot formats", async () => {
+  const { expressions } = await import("./public/core.js");
+  const room = resolveRef(rows, "IDOL-101:room");
+  for (const [i, entry] of expressions.entries()) {
+    for (const [lang, j] of [
+      ["ko", 2],
+      ["en", 3],
+    ]) {
+      for (const layout of ["single", "2x2", "3x2", "3x3", "cast"]) {
+        for (const prompt of compose(
+          [room],
+          lang,
+          9,
+          "",
+          layout === "single",
+          layout,
+          i,
+        )) {
+          assert.ok(prompt.includes(entry[j]));
+          assert.ok(!prompt.includes("undefined"));
+        }
+      }
+    }
+  }
+  assert.throws(
+    () => compose([room], "ko", 9, "", false, "single", 99),
+    /expression/,
+  );
+});

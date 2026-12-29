@@ -24,6 +24,12 @@ try {
     assert.ok((await page.locator("#grid .figure").count()) >= 4);
     await click("#grid .figure");
     assert.match(await page.inputValue("#prompt"), /체형/);
+    await page.selectOption("#expression", "1");
+    assert.match(await page.inputValue("#prompt"), /입꼬리/);
+    await click("#language");
+    assert.equal(await page.inputValue("#expression"), "1");
+    assert.match(await page.inputValue("#prompt"), /corner of the mouth/);
+    await click("#language");
     await page
       .context()
       .grantPermissions(["clipboard-read", "clipboard-write"]);
@@ -152,8 +158,16 @@ try {
       await page.innerText("#count"),
       catalog.filter((x) => x.womenStage).length + "개",
     );
+    const ordered = catalog
+      .filter((x) => x.womenStage)
+      .sort((a, b) => (a.stageRank ?? Infinity) - (b.stageRank ?? Infinity));
+    const firstFit = ordered.find((x) => x.fit);
+    assert.equal(
+      await page.locator("#grid img").first().getAttribute("src"),
+      ordered[0].fit || ordered[0].thumb,
+    );
+    await page.fill("#query", firstFit.id);
     await click("#grid button");
-    const firstFit = catalog.find((x) => x.womenStage);
     assert.equal(await page.locator("#compare img").count(), 2);
     assert.equal(
       await page.locator("#grid img").first().getAttribute("src"),

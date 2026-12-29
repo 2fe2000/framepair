@@ -113,6 +113,57 @@ const frames = [
   ["낮은 시점에서 올려다본 전신.", "Low-angle full-length view."],
   ["높은 시점에서 내려다본 반신.", "High-angle waist-up portrait."],
 ];
+export const expressions = [
+  ["참고 사진 그대로", "As pictured", "", ""],
+  [
+    "옆을 보며 살짝 미소",
+    "Side glance",
+    "고개를 살짝 숙이고 옆을 보며 한쪽 입꼬리만 가볍게 올린다.",
+    "Lower the chin a little, glance to the side and lift one corner of the mouth slightly.",
+  ],
+  [
+    "눈웃음",
+    "Smiling eyes",
+    "눈꼬리에 잔주름이 살짝 잡히고 볼이 올라가도록 자연스럽게 웃는다.",
+    "Smile with gently lifted cheeks and faint creases at the outer corners of the eyes.",
+  ],
+  [
+    "입을 다문 미소",
+    "Closed-lip smile",
+    "입술에 힘을 빼고 다문 채 은은하게 미소 짓는다.",
+    "Relax the lips into a subtle closed-lip smile.",
+  ],
+  [
+    "웃음이 터진 순간",
+    "Candid laugh",
+    "웃음이 막 터진 순간처럼 눈이 살짝 접히고 윗니가 보이게 한다.",
+    "Capture the start of a spontaneous laugh with the upper teeth visible and eyes slightly narrowed.",
+  ],
+  [
+    "차분한 정면",
+    "Calm gaze",
+    "턱과 입가에 힘을 빼고 정면을 차분하게 응시한다.",
+    "Relax the jaw and mouth and look calmly into the lens.",
+  ],
+  [
+    "생각에 잠긴 표정",
+    "Thoughtful",
+    "시선을 조금 아래로 내리고 눈썹과 입가의 힘을 풀어 생각에 잠긴 느낌을 준다.",
+    "Gaze slightly down with relaxed brows and lips, lost in thought.",
+  ],
+  [
+    "자신감 있는 눈빛",
+    "Confident",
+    "턱을 살짝 들고 눈을 또렷하게 뜬 채 카메라를 응시한다.",
+    "Raise the chin slightly and hold clear, confident eye contact.",
+  ],
+  [
+    "놀란 순간",
+    "Surprised",
+    "눈썹이 살짝 올라가고 입술이 벌어지는 짧은 놀람을 담는다.",
+    "Catch a moment of surprise with slightly raised brows and parted lips.",
+  ],
+];
 export function compose(
   refs,
   lang,
@@ -120,6 +171,7 @@ export function compose(
   brief = "",
   six = false,
   layout = "single",
+  expression = 0,
 ) {
   const grid = layout !== "single";
   if (
@@ -138,7 +190,19 @@ export function compose(
     (refs.some((r) => r.type === "face") && refs.some((r) => r.type === "card"))
   )
     throw Error("Invalid recipe");
-  const direction = styles[style][n + 2];
+  if (!Number.isInteger(expression) || !expressions[expression])
+    throw Error("Invalid expression");
+  const direction = [
+    styles[style][n + 2],
+    expression
+      ? (ko
+          ? "표정과 시선은 다음 지시를 우선한다. "
+          : "For expression and gaze, prioritize this direction. ") +
+        expressions[expression][n + 2]
+      : "",
+  ]
+    .filter(Boolean)
+    .join("\n");
   const castingSource = refs.length
     ? ko
       ? "참고 이미지는 배색과 분위기에만 사용한다."

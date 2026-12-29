@@ -969,3 +969,155 @@ A single 2:3 vertical, exceptionally realistic fashion department wardrobe archi
 ```
 
 </details>
+
+## KR-489 · 라운지 쇼케이스 센터
+
+<a href="../public/assets/korea/KR-489.webp"><img src="../public/assets/korea/KR-489-thumb.webp" width="210" alt="2020s lounge showcase center"></a>
+
+2020년대 K팝 · 라운지 쇼케이스 센터 · 산딸기색 벨벳 스퀘어넥 미니 드레스와 흰 퍼 장식, 크림색 스트랩 힐
+
+2020s lounge showcase center. Women's raspberry velvet mini dress with broad gathered shoulder straps, low square neckline edged horizontally with thick ivory faux fur, fitted paneled waist and a short voluminous double flounce skirt over an opaque lining, cream ankle strap pumps.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s lounge showcase center. Women's raspberry velvet mini dress with broad gathered shoulder straps, low square neckline edged horizontally with thick ivory faux fur, fitted paneled waist and a short voluminous double flounce skirt over an opaque lining, cream ankle strap pumps.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-490 · 새벽 라이브 보컬
+
+<a href="../public/assets/korea/KR-490.webp"><img src="../public/assets/korea/KR-490-thumb.webp" width="210" alt="2020s early live singer"></a>
+
+2020년대 K팝 · 새벽 라이브 보컬 · 검정 새틴 하트넥 미니 드레스와 아이보리 리본, 검정 메리제인
+
+2020s early live singer. Women's black duchess satin sweetheart mini dress with wide ivory ribbon straps knotted on the shoulders, curved dropped waist and a short fluted skirt with radiating seams, black Mary Jane pumps.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s early live singer. Women's black duchess satin sweetheart mini dress with wide ivory ribbon straps knotted on the shoulders, curved dropped waist and a short fluted skirt with radiating seams, black Mary Jane pumps.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-491 · 윈터 라디오 댄서
+
+<a href="../public/assets/korea/KR-491.webp"><img src="../public/assets/korea/KR-491-thumb.webp" width="210" alt="2020s winter radio dancer"></a>
+
+2020년대 K팝 · 윈터 라디오 댄서 · 아이보리 골지 니트 크롭톱과 와인색 벨벳 랩 미니스커트, 스웨이드 부츠
+
+2020s winter radio dancer. Women's ivory ribbed wool off shoulder twisted sweetheart cropped sweater with slim long sleeves, a small waist gap and a wine red velvet asymmetric wrap mini skirt fastened with one brass ring, chocolate suede knee boots.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s winter radio dancer. Women's ivory ribbed wool off shoulder twisted sweetheart cropped sweater with slim long sleeves, a small waist gap and a wine red velvet asymmetric wrap mini skirt fastened with one brass ring, chocolate suede knee boots.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-492 · 리본 스테이지 솔로
+
+<a href="../public/assets/korea/KR-492.webp"><img src="../public/assets/korea/KR-492-thumb.webp" width="210" alt="2020s ribbon stage soloist"></a>
+
+2020년대 K팝 · 리본 스테이지 솔로 · 연분홍 모아레 코르셋풍 미니 드레스와 검정 벨벳 리본, 검정 슬링백
+
+2020s ribbon stage soloist. Women's blush pink silk moire strapless sweetheart mini dress with sculpted princess seams, black velvet bow belt at waist and two side pannier pleats at the short skirt, black pointed slingback heels.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s ribbon stage soloist. Women's blush pink silk moire strapless sweetheart mini dress with sculpted princess seams, black velvet bow belt at waist and two side pannier pleats at the short skirt, black pointed slingback heels.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-493 · 겨울 팬미팅 리더
+
+<a href="../public/assets/korea/KR-493.webp"><img src="../public/assets/korea/KR-493-thumb.webp" width="210" alt="2020s winter fan meeting leader"></a>
+
+2020년대 K팝 · 겨울 팬미팅 리더 · 진녹색 벨벳 오프숄더 미니 드레스와 크림 레이스, 녹색 펌프스
+
+2020s winter fan meeting leader. Women's pine green velvet off shoulder mini dress with low folded neckline edged in scalloped ivory lace, elbow length sleeves, gathered center seam, fitted natural waist and a short circle skirt, dark green suede pumps.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s winter fan meeting leader. Women's pine green velvet off shoulder mini dress with low folded neckline edged in scalloped ivory lace, elbow length sleeves, gathered center seam, fitted natural waist and a short circle skirt, dark green suede pumps.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-494 · 달빛 라이브 보컬
+
+<a href="../public/assets/korea/KR-494.webp"><img src="../public/assets/korea/KR-494-thumb.webp" width="210" alt="2020s moonlight vocalist"></a>
+
+2020년대 K팝 · 달빛 라이브 보컬 · 자주색 새틴 드레이프 홀터 미니 드레스와 실버 펌프스
+
+2020s moonlight vocalist. Women's mulberry satin halter mini dress with a draped low cowl over an opaque built-in sweetheart lining, fitted waist and three diagonal folds radiating from a small silver side brooch into a short crossover skirt, silver pumps.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s moonlight vocalist. Women's mulberry satin halter mini dress with a draped low cowl over an opaque built-in sweetheart lining, fitted waist and three diagonal folds radiating from a small silver side brooch into a short crossover skirt, silver pumps.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-495 · 어쿠스틱 듀오
+
+<a href="../public/assets/korea/KR-495.webp"><img src="../public/assets/korea/KR-495-thumb.webp" width="210" alt="2020s acoustic duo"></a>
+
+2020년대 K팝 · 어쿠스틱 듀오 · 흰 면 자수 하트넥 블라우스와 인디고 데님 플레어 미니스커트, 갈색 부츠
+
+2020s acoustic duo. Women's white cotton eyelet sweetheart fitted blouse with tiny capped puff sleeves, a row of covered buttons and tapered waist, high waisted indigo denim gored mini skirt with contrast topstitching, tan leather calf boots.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s acoustic duo. Women's white cotton eyelet sweetheart fitted blouse with tiny capped puff sleeves, a row of covered buttons and tapered waist, high waisted indigo denim gored mini skirt with contrast topstitching, tan leather calf boots.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>
+
+## KR-496 · 연말 스페셜 퍼포머
+
+<a href="../public/assets/korea/KR-496.webp"><img src="../public/assets/korea/KR-496-thumb.webp" width="210" alt="2020s year end special performer"></a>
+
+2020년대 K팝 · 연말 스페셜 퍼포머 · 검정 벨벳 뷔스티에와 자카드 버블 쇼츠, 검정 앵클부츠
+
+2020s year end special performer. Women's black velvet sweetheart longline bustier with slender double straps, curved hem and tiny crystal buttons over champagne floral jacquard bubble shorts with separate gathered leg cuffs, black leather ankle boots.
+
+<details>
+<summary>의상 생성 원문 · Outfit prompt</summary>
+
+```text
+A single 2:3 vertical, exceptionally realistic fashion department wardrobe archive photograph of ONE complete adult outfit for a Korean production. Precisely front-facing invisible ghost mannequin, natural proportions, dimensional hollow neck opening, hollow sleeve ends.
+2020s year end special performer. Women's black velvet sweetheart longline bustier with slender double straps, curved hem and tiny crystal buttons over champagne floral jacquard bubble shorts with separate gathered leg cuffs, black leather ankle boots.
+ Show BOTH matching shoes directly underneath in natural stance. Plain pale warm grey seamless paper backdrop, soft floor shadow. Occupy 86% of the height with clear margin around entire ensemble, cropped nowhere. Large softbox from upper left, fine visible fibre, honest creases at bends, real seams and closures, subtly imperfect textile drape. No actual body, human, skin, face, feet, hands or mannequin showing, no hanger, no stand, no labels, logo, lettering, graphic, collage, props or extra pieces. A practical worn outfit, not a 3D render.
+```
+
+</details>

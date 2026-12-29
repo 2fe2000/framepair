@@ -163,3 +163,7 @@ KR-457–480 · 기존 가상 아이돌 IDOL-089–092의 어깨선과 허리선
 ### [겨울 무대 · Winter stage](stage.md)
 
 KR-481–488 · [홀리데이 화보](holiday.md)의 IDOL-101과 102를 참고해 벨벳 하트넥과 플레어 스커트를 러플, 맞주름과 바지 형태로 변주했습니다. The two Framepair holiday portraits informed the necklines, fitted waists and stage silhouettes.
+
+### [라운지 라이브 · Lounge live](stage.md)
+
+KR-489–496 · [IDOL-101 가로 스냅](holiday.md)의 실내광과 앉은 자세에서 보이는 허리 절개선, [IDOL-021](IDOL-021.md)의 원단을 참고했습니다. The indoor holiday portrait and rose brown dancer inspired the fitted bodices and layered skirts.
