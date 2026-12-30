@@ -117,17 +117,23 @@
     },
     "ko": "밝은 통로의 역광, 헝클어진 앞머리와 느슨한 타이",
     "en": "Backlit walkway, tousled fringe and loosely knotted tie",
-    "tags": "뷔 V 2025 패션 Fashion 사진 실사 real photo Korean",
+    "tags": "뷔 V 2025 패션 Fashion 사진 실사 real photo Korean K-pop 아이돌 idol BTS 방탄소년단",
     "url": "/assets/cast/PHOTO-013.webp",
     "thumb": "/assets/cast/PHOTO-013-thumb.webp",
     "credit": {
       "author": "티비텐",
       "source": "https://commons.wikimedia.org/wiki/File:BTS%27s_V_20251004_04.jpg",
       "license": "https://creativecommons.org/licenses/by/3.0",
-      "label": "CC BY 3.0"
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:V_(vocalist)"
     },
     "width": 420,
-    "height": 508
+    "height": 508,
+    "artist": true,
+    "group": {
+      "ko": "방탄소년단",
+      "en": "BTS"
+    }
   },
   {
     "id": "PHOTO-074",
@@ -299,17 +305,23 @@
     },
     "ko": "흰색 테두리가 있는 검정 의상, 중립적인 배경에 긴 웨이브",
     "en": "Long waves against a neutral backdrop and a black outfit with white edging",
-    "tags": "제니 Jennie 2026 패션 Fashion 사진 실사 real photo Korean",
+    "tags": "제니 Jennie 2026 패션 Fashion 사진 실사 real photo Korean K-pop 아이돌 idol BLACKPINK 블랙핑크",
     "url": "/assets/cast/PHOTO-014.webp",
     "thumb": "/assets/cast/PHOTO-014-thumb.webp",
     "credit": {
       "author": "티비텐",
       "source": "https://commons.wikimedia.org/wiki/File:20260526_Jennie_Kim_04.jpg",
       "license": "https://creativecommons.org/licenses/by/4.0",
-      "label": "CC BY 4.0"
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Jennie_Kim"
     },
     "width": 420,
-    "height": 535
+    "height": 535,
+    "artist": true,
+    "group": {
+      "ko": "블랙핑크",
+      "en": "BLACKPINK"
+    }
   },
   {
     "id": "PHOTO-009",
@@ -351,17 +363,23 @@
     },
     "ko": "따뜻한 실내 행사 조명, 손을 들어 인사하는 순간",
     "en": "Warm indoor event light and a hand raised in greeting",
-    "tags": "아이유 IU 2026 행사 Events 사진 실사 real photo Korean",
+    "tags": "아이유 IU 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol IU 아이유",
     "url": "/assets/cast/PHOTO-000.webp",
     "thumb": "/assets/cast/PHOTO-000-thumb.webp",
     "credit": {
       "author": "티비텐",
       "source": "https://commons.wikimedia.org/wiki/File:IU_at_the_Est%C3%A9e_Lauder_launch_event%2C_26_February_2026_%2810%29.png",
       "license": "https://creativecommons.org/licenses/by/4.0",
-      "label": "CC BY 4.0"
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:IU_(vocalist)"
     },
     "width": 420,
-    "height": 596
+    "height": 596,
+    "artist": true,
+    "group": {
+      "ko": "솔로",
+      "en": "Solo"
+    }
   },
   {
     "id": "PHOTO-011",
@@ -403,17 +421,23 @@
     },
     "ko": "보랏빛 무대에서 두 손을 모은 반신 구도",
     "en": "Hands loosely clasped in a waist-up view on a lavender stage",
-    "tags": "지수 Jisoo 2026 행사 Events 사진 실사 real photo Korean",
+    "tags": "지수 Jisoo 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol BLACKPINK 블랙핑크",
     "url": "/assets/cast/PHOTO-012.webp",
     "thumb": "/assets/cast/PHOTO-012-thumb.webp",
     "credit": {
       "author": "티비텐 TV10",
       "source": "https://commons.wikimedia.org/wiki/File:Jisoo_at_Boyfriend_on_Demand_press_conference_on_26022026_%2812%29.png",
       "license": "https://creativecommons.org/licenses/by/4.0",
-      "label": "CC BY 4.0"
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Jisoo"
     },
     "width": 420,
-    "height": 655
+    "height": 655,
+    "artist": true,
+    "group": {
+      "ko": "블랙핑크",
+      "en": "BLACKPINK"
+    }
   },
   {
     "id": "PHOTO-002",
@@ -455,17 +479,23 @@
     },
     "ko": "한쪽으로 향한 시선과 어두운 배경에 비친 행사 조명",
     "en": "Off-axis gaze with event lighting against a dark wall",
-    "tags": "정국 Jung Kook 2026 인물 Portrait 사진 실사 real photo Korean",
+    "tags": "정국 Jung Kook 2026 인물 Portrait 사진 실사 real photo Korean K-pop 아이돌 idol BTS 방탄소년단 Jungkook",
     "url": "/assets/cast/PHOTO-015.webp",
     "thumb": "/assets/cast/PHOTO-015-thumb.webp",
     "credit": {
       "author": "K-POPIT 케이팝잇",
       "source": "https://commons.wikimedia.org/wiki/File:Jung_Kook_of_BTS%2C_February_12%2C_2026_%281%29.png",
       "license": "https://creativecommons.org/licenses/by/4.0",
-      "label": "CC BY 4.0"
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Jung_Kook"
     },
     "width": 420,
-    "height": 604
+    "height": 604,
+    "artist": true,
+    "group": {
+      "ko": "방탄소년단",
+      "en": "BTS"
+    }
   },
   {
     "id": "PHOTO-016",
@@ -533,17 +563,23 @@
     },
     "ko": "보타이와 꽃 브로치가 있는 턱시도, 옆을 보는 시선",
     "en": "Sideways glance in a tuxedo with a bow tie and floral brooch",
-    "tags": "지드래곤 G-Dragon 2025 패션 Fashion 사진 실사 real photo Korean",
+    "tags": "지드래곤 G-Dragon 2025 패션 Fashion 사진 실사 real photo Korean K-pop 아이돌 idol BIGBANG 빅뱅",
     "url": "/assets/cast/PHOTO-020.webp",
     "thumb": "/assets/cast/PHOTO-020-thumb.webp",
     "credit": {
       "author": "티비텐 TV10",
       "source": "https://commons.wikimedia.org/wiki/File:G-Dragon_in_October_2025.jpg",
       "license": "https://creativecommons.org/licenses/by/4.0",
-      "label": "CC BY 4.0"
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:G-Dragon"
     },
     "width": 420,
-    "height": 586
+    "height": 586,
+    "artist": true,
+    "group": {
+      "ko": "빅뱅",
+      "en": "BIGBANG"
+    }
   },
   {
     "id": "PHOTO-021",
@@ -559,16 +595,1430 @@
     },
     "ko": "정면 플래시로 벽에 생긴 그림자와 데님 레이어",
     "en": "Direct flash casting a shadow on the wall behind a denim layer",
-    "tags": "RM RM 2023 행사 Events 사진 실사 real photo Korean",
+    "tags": "RM RM 2023 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol BTS 방탄소년단 알엠",
     "url": "/assets/cast/PHOTO-021.webp",
     "thumb": "/assets/cast/PHOTO-021-thumb.webp",
     "credit": {
       "author": "K-POPIT 케이팝잇",
       "source": "https://commons.wikimedia.org/wiki/File:RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg",
       "license": "https://creativecommons.org/licenses/by/3.0",
-      "label": "CC BY 3.0"
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:RM"
     },
     "width": 420,
-    "height": 514
+    "height": 514,
+    "artist": true,
+    "group": {
+      "ko": "방탄소년단",
+      "en": "BTS"
+    }
+  },
+  {
+    "id": "PHOTO-100",
+    "type": "card",
+    "cast": {
+      "ko": "현장",
+      "en": "Documentary"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "카리나",
+      "en": "Karina"
+    },
+    "ko": "옆머리에 비치는 창빛과 가볍게 손을 든 미소",
+    "en": "Window light on loose strands and a small wave",
+    "tags": "카리나 Karina 2026 현장 Documentary 사진 실사 real photo Korean K-pop 아이돌 idol aespa 에스파 Karina",
+    "url": "/assets/cast/PHOTO-100.webp",
+    "thumb": "/assets/cast/PHOTO-100-thumb.webp",
+    "credit": {
+      "author": "티비텐 TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:Karina_at_Gimpo_Airport_on_April_22%2C_2026_03.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Karina_(South_Korean_singer)"
+    },
+    "width": 1101,
+    "height": 1650,
+    "artist": true,
+    "group": {
+      "ko": "에스파",
+      "en": "aespa"
+    }
+  },
+  {
+    "id": "PHOTO-101",
+    "type": "card",
+    "cast": {
+      "ko": "현장",
+      "en": "Documentary"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "윈터",
+      "en": "Winter"
+    },
+    "ko": "곧은 금발과 뺨에 댄 손가락, 검정 옷의 대비",
+    "en": "Straight blonde hair and a fingertip at the cheek against black",
+    "tags": "윈터 Winter 2026 현장 Documentary 사진 실사 real photo Korean K-pop 아이돌 idol aespa 에스파 Winter",
+    "url": "/assets/cast/PHOTO-101.webp",
+    "thumb": "/assets/cast/PHOTO-101-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:Winter_at_Incheon_Airport_on_July_10%2C_2026.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Winter_(singer)"
+    },
+    "width": 1314,
+    "height": 2160,
+    "artist": true,
+    "group": {
+      "ko": "에스파",
+      "en": "aespa"
+    }
+  },
+  {
+    "id": "PHOTO-102",
+    "type": "card",
+    "cast": {
+      "ko": "현장",
+      "en": "Documentary"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "닝닝",
+      "en": "Ningning"
+    },
+    "ko": "흰 패딩과 머리카락 사이의 명암, 옆을 향한 시선",
+    "en": "Side glance framed by dark hair and a white puffer",
+    "tags": "닝닝 Ningning 2026 현장 Documentary 사진 실사 real photo Korean K-pop 아이돌 idol aespa 에스파 Ningning",
+    "url": "/assets/cast/PHOTO-102.webp",
+    "thumb": "/assets/cast/PHOTO-102-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:03112026_Aespa_NingNing_Airport_Departure_4.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Ningning"
+    },
+    "width": 1600,
+    "height": 2107,
+    "artist": true,
+    "group": {
+      "ko": "에스파",
+      "en": "aespa"
+    }
+  },
+  {
+    "id": "PHOTO-103",
+    "type": "card",
+    "cast": {
+      "ko": "현장",
+      "en": "Documentary"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "지젤",
+      "en": "Giselle"
+    },
+    "ko": "베이지 재킷과 살짝 열린 입술, 밝은 후면광",
+    "en": "Beige jacket and parted lips in bright backlight",
+    "tags": "지젤 Giselle 2026 현장 Documentary 사진 실사 real photo Korean K-pop 아이돌 idol aespa 에스파 Giselle",
+    "url": "/assets/cast/PHOTO-103.webp",
+    "thumb": "/assets/cast/PHOTO-103-thumb.webp",
+    "credit": {
+      "author": "티비텐 TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:Giselle_at_Incheon_Airport_on_March_4%2C_2026.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Giselle_(singer)"
+    },
+    "width": 1290,
+    "height": 1896,
+    "artist": true,
+    "group": {
+      "ko": "에스파",
+      "en": "aespa"
+    }
+  },
+  {
+    "id": "PHOTO-104",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "장원영",
+      "en": "Wonyoung"
+    },
+    "ko": "긴 웨이브와 목걸이 위에 맺힌 점광",
+    "en": "Soft waves with a pin of light on the necklace",
+    "tags": "장원영 Wonyoung 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol IVE 아이브 Jang Won-young",
+    "url": "/assets/cast/PHOTO-104.webp",
+    "thumb": "/assets/cast/PHOTO-104-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:Jang_Won-young_at_the_Bulgari_Eclettica_event_in_Seoul%2C_May_12%2C_2026_%281%29.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Jang_Won-young"
+    },
+    "width": 1404,
+    "height": 1986,
+    "artist": true,
+    "group": {
+      "ko": "아이브",
+      "en": "IVE"
+    }
+  },
+  {
+    "id": "PHOTO-105",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "안유진",
+      "en": "Yujin"
+    },
+    "ko": "올려 묶은 머리와 흰 의상에 닿는 행사장 조명",
+    "en": "Event lighting across an updo and white fabric",
+    "tags": "안유진 Yujin 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol IVE 아이브 An Yu-jin",
+    "url": "/assets/cast/PHOTO-105.webp",
+    "thumb": "/assets/cast/PHOTO-105-thumb.webp",
+    "credit": {
+      "author": "티비텐 TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:%EC%95%84%EC%9D%B4%EB%B8%8C%28IVE%29_Yujin_at_the_40th_Golden_Disc_Awards.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:An_Yu-jin"
+    },
+    "width": 1070,
+    "height": 1290,
+    "artist": true,
+    "group": {
+      "ko": "아이브",
+      "en": "IVE"
+    }
+  },
+  {
+    "id": "PHOTO-106",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "레이",
+      "en": "Rei"
+    },
+    "ko": "붉은 단발과 손바닥 위에 얹은 턱",
+    "en": "Copper bob and chin resting in one palm",
+    "tags": "레이 Rei 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol IVE 아이브 Rei",
+    "url": "/assets/cast/PHOTO-106.webp",
+    "thumb": "/assets/cast/PHOTO-106-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:29092026_IVE_REI_rom%27u_PhotoCall_8.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Rei"
+    },
+    "width": 766,
+    "height": 1079,
+    "artist": true,
+    "group": {
+      "ko": "아이브",
+      "en": "IVE"
+    }
+  },
+  {
+    "id": "PHOTO-107",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "리즈",
+      "en": "Liz"
+    },
+    "ko": "앞머리 아래 곁눈질과 가볍게 찡그린 코",
+    "en": "Side glance under bangs with a tiny nose scrunch",
+    "tags": "리즈 Liz 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol IVE 아이브 Liz",
+    "url": "/assets/cast/PHOTO-107.webp",
+    "thumb": "/assets/cast/PHOTO-107-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:Liz_of_Ive%2C_July_19%2C_2026_%281%29.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Liz"
+    },
+    "width": 1416,
+    "height": 2016,
+    "artist": true,
+    "group": {
+      "ko": "아이브",
+      "en": "IVE"
+    }
+  },
+  {
+    "id": "PHOTO-108",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "가을",
+      "en": "Gaeul"
+    },
+    "ko": "파란 배경과 땋은 머리 옆으로 들어 올린 손",
+    "en": "Raised hand beside a braid against blue",
+    "tags": "가을 Gaeul 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol IVE 아이브 Gaeul",
+    "url": "/assets/cast/PHOTO-108.webp",
+    "thumb": "/assets/cast/PHOTO-108-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:Gaeul_of_Ive_at_Senka_Pop-up_Event%2C_May_19%2C_2026_%281%29.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Gaeul"
+    },
+    "width": 1470,
+    "height": 2160,
+    "artist": true,
+    "group": {
+      "ko": "아이브",
+      "en": "IVE"
+    }
+  },
+  {
+    "id": "PHOTO-109",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "이서",
+      "en": "Leeseo"
+    },
+    "ko": "반묶음 머리와 어두운 배경 속 정면 시선",
+    "en": "Half-up hair and direct gaze against deep shadows",
+    "tags": "이서 Leeseo 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol IVE 아이브 Leeseo",
+    "url": "/assets/cast/PHOTO-109.webp",
+    "thumb": "/assets/cast/PHOTO-109-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:Leeseo_of_Ive%2C_March_19%2C_2026_%283%29.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Leeseo"
+    },
+    "width": 1368,
+    "height": 1920,
+    "artist": true,
+    "group": {
+      "ko": "아이브",
+      "en": "IVE"
+    }
+  },
+  {
+    "id": "PHOTO-110",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "리사",
+      "en": "Lisa"
+    },
+    "ko": "잔머리와 검정 의상의 사선, 밝은 배경",
+    "en": "Loose bangs above a diagonal black neckline on white",
+    "tags": "리사 Lisa 2024 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol BLACKPINK 블랙핑크 Lisa",
+    "url": "/assets/cast/PHOTO-110.webp",
+    "thumb": "/assets/cast/PHOTO-110-thumb.webp",
+    "credit": {
+      "author": "티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:20240314_Lisa_Manoban_07.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Lisa_(Thai_vocalist)"
+    },
+    "width": 846,
+    "height": 1158,
+    "artist": true,
+    "group": {
+      "ko": "블랙핑크",
+      "en": "BLACKPINK"
+    }
+  },
+  {
+    "id": "PHOTO-111",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "로제",
+      "en": "Rosé"
+    },
+    "ko": "밝은 금발과 검은 옷의 질감 대비",
+    "en": "Light blonde waves contrasted with textured black fabric",
+    "tags": "로제 Rosé 2024 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol BLACKPINK 블랙핑크 Rosé Rose",
+    "url": "/assets/cast/PHOTO-111.webp",
+    "thumb": "/assets/cast/PHOTO-111-thumb.webp",
+    "credit": {
+      "author": "TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:Blackpink_Ros%C3%A9_Rimowa_1.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Ros%C3%A9_Park"
+    },
+    "width": 744,
+    "height": 1040,
+    "artist": true,
+    "group": {
+      "ko": "블랙핑크",
+      "en": "BLACKPINK"
+    }
+  },
+  {
+    "id": "PHOTO-112",
+    "type": "card",
+    "cast": {
+      "ko": "인물",
+      "en": "Portrait"
+    },
+    "year": "2018",
+    "title": {
+      "ko": "진",
+      "en": "Jin"
+    },
+    "ko": "난간을 따라 이어지는 도시 배경과 옆얼굴",
+    "en": "Profile by a railing with a distant city backdrop",
+    "tags": "진 Jin 2018 인물 Portrait 사진 실사 real photo Korean K-pop 아이돌 idol BTS 방탄소년단 Jin",
+    "url": "/assets/cast/PHOTO-112.webp",
+    "thumb": "/assets/cast/PHOTO-112-thumb.webp",
+    "credit": {
+      "author": "Dispatch",
+      "source": "https://commons.wikimedia.org/wiki/File:Jin_for_BTS_5th_anniversary_party_in_LA_photoshoot_by_Dispatch%2C_May_2018_03.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Jin_(vocalist)"
+    },
+    "width": 1600,
+    "height": 900,
+    "artist": true,
+    "group": {
+      "ko": "방탄소년단",
+      "en": "BTS"
+    }
+  },
+  {
+    "id": "PHOTO-113",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2023",
+    "title": {
+      "ko": "슈가",
+      "en": "Suga"
+    },
+    "ko": "선명한 자홍색 옷과 턱을 살짝 기울인 근접 구도",
+    "en": "Close framing with a slight head tilt and vivid magenta",
+    "tags": "슈가 Suga 2023 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol BTS 방탄소년단 Suga",
+    "url": "/assets/cast/PHOTO-113.webp",
+    "thumb": "/assets/cast/PHOTO-113-thumb.webp",
+    "credit": {
+      "author": "Marie Claire Korea",
+      "source": "https://commons.wikimedia.org/wiki/File:Suga_for_Valentino_and_Marie_Claire_Korea_06.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Suga"
+    },
+    "width": 1600,
+    "height": 2000,
+    "artist": true,
+    "group": {
+      "ko": "방탄소년단",
+      "en": "BTS"
+    }
+  },
+  {
+    "id": "PHOTO-114",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "제이홉",
+      "en": "J-Hope"
+    },
+    "ko": "체크 재킷과 따뜻한 조명이 닿은 옆볼",
+    "en": "Checked jacket and warm light on the cheek",
+    "tags": "제이홉 J-Hope 2025 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol BTS 방탄소년단 J-Hope",
+    "url": "/assets/cast/PHOTO-114.webp",
+    "thumb": "/assets/cast/PHOTO-114-thumb.webp",
+    "credit": {
+      "author": "TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:J-Hope_at_W_Korea_Breast_Cancer_Campaign%2C_15_October_2025.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:J-Hope"
+    },
+    "width": 1004,
+    "height": 1568,
+    "artist": true,
+    "group": {
+      "ko": "방탄소년단",
+      "en": "BTS"
+    }
+  },
+  {
+    "id": "PHOTO-115",
+    "type": "card",
+    "cast": {
+      "ko": "현장",
+      "en": "Documentary"
+    },
+    "year": "2023",
+    "title": {
+      "ko": "지민",
+      "en": "Jimin"
+    },
+    "ko": "어두운 재킷 앞에서 양손으로 그린 하트",
+    "en": "Two hands forming a heart against a dark jacket",
+    "tags": "지민 Jimin 2023 현장 Documentary 사진 실사 real photo Korean K-pop 아이돌 idol BTS 방탄소년단 Jimin",
+    "url": "/assets/cast/PHOTO-115.webp",
+    "thumb": "/assets/cast/PHOTO-115-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇 TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:Jimin_on_the_way_to_SBS_Radio%2C_31_March_2023_%282%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Jimin"
+    },
+    "width": 500,
+    "height": 720,
+    "artist": true,
+    "group": {
+      "ko": "방탄소년단",
+      "en": "BTS"
+    }
+  },
+  {
+    "id": "PHOTO-116",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "수지",
+      "en": "Suzy"
+    },
+    "ko": "흰 셔츠와 검은 타이 위로 떨어지는 긴 생머리",
+    "en": "Long straight hair falling over a white collar and black tie",
+    "tags": "수지 Suzy 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol miss A 미쓰에이 Bae Suzy",
+    "url": "/assets/cast/PHOTO-116.webp",
+    "thumb": "/assets/cast/PHOTO-116-thumb.webp",
+    "credit": {
+      "author": "TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:Suzy_at_the_Longines_2026_new_product_presentation%2C_25_March_2026_04.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Bae_Suzy"
+    },
+    "width": 1600,
+    "height": 2139,
+    "artist": true,
+    "group": {
+      "ko": "미쓰에이",
+      "en": "miss A"
+    }
+  },
+  {
+    "id": "PHOTO-117",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "김민주",
+      "en": "Minju"
+    },
+    "ko": "검은 재킷 위의 갈색 머리와 부드러운 측면 시선",
+    "en": "Soft side glance and brown hair against a black jacket",
+    "tags": "김민주 Minju 2025 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol IZ*ONE 아이즈원 Kim Min-ju",
+    "url": "/assets/cast/PHOTO-117.webp",
+    "thumb": "/assets/cast/PHOTO-117-thumb.webp",
+    "credit": {
+      "author": "https://www.youtube.com/@_TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:Kim_Min-ju_at_Undercover_High_School_promotions_03.png",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Kim_Min-ju"
+    },
+    "width": 885,
+    "height": 1131,
+    "artist": true,
+    "group": {
+      "ko": "아이즈원",
+      "en": "IZ*ONE"
+    }
+  },
+  {
+    "id": "PHOTO-118",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "츄",
+      "en": "Chuu"
+    },
+    "ko": "두 손으로 볼 옆에 하트를 그리며 짓는 미소",
+    "en": "Smiling with both hands curved beside the cheeks",
+    "tags": "츄 Chuu 2025 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol LOONA 이달의소녀 Chuu",
+    "url": "/assets/cast/PHOTO-118.webp",
+    "thumb": "/assets/cast/PHOTO-118-thumb.webp",
+    "credit": {
+      "author": "티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:20251002_Chuu_%EC%B8%84_03.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Chuu"
+    },
+    "width": 686,
+    "height": 678,
+    "artist": true,
+    "group": {
+      "ko": "이달의소녀",
+      "en": "LOONA"
+    }
+  },
+  {
+    "id": "PHOTO-119",
+    "type": "card",
+    "cast": {
+      "ko": "인물",
+      "en": "Portrait"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "민지",
+      "en": "Minji"
+    },
+    "ko": "녹색 배경과 고개를 살짝 기울인 정면 구도",
+    "en": "Slight head tilt against soft green",
+    "tags": "민지 Minji 2024 인물 Portrait 사진 실사 real photo Korean K-pop 아이돌 idol NewJeans 뉴진스 Minji",
+    "url": "/assets/cast/PHOTO-119.webp",
+    "thumb": "/assets/cast/PHOTO-119-thumb.webp",
+    "credit": {
+      "author": "OLensglobal",
+      "source": "https://commons.wikimedia.org/wiki/File:Minji_Olens_2024_FW_1.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Kim_Min-ji_(vocalist)"
+    },
+    "width": 640,
+    "height": 877,
+    "artist": true,
+    "group": {
+      "ko": "뉴진스",
+      "en": "NewJeans"
+    }
+  },
+  {
+    "id": "PHOTO-120",
+    "type": "card",
+    "cast": {
+      "ko": "인물",
+      "en": "Portrait"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "하니",
+      "en": "Hanni"
+    },
+    "ko": "벽돌 배경과 한쪽 어깨로 내린 땋은 머리",
+    "en": "Side braid and white shirt in front of brick",
+    "tags": "하니 Hanni 2024 인물 Portrait 사진 실사 real photo Korean K-pop 아이돌 idol NewJeans 뉴진스 Hanni",
+    "url": "/assets/cast/PHOTO-120.webp",
+    "thumb": "/assets/cast/PHOTO-120-thumb.webp",
+    "credit": {
+      "author": "TV Ten",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanni_241022.png",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Hanni_(vocalist)"
+    },
+    "width": 483,
+    "height": 675,
+    "artist": true,
+    "group": {
+      "ko": "뉴진스",
+      "en": "NewJeans"
+    }
+  },
+  {
+    "id": "PHOTO-121",
+    "type": "card",
+    "cast": {
+      "ko": "인물",
+      "en": "Portrait"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "다니엘",
+      "en": "Danielle"
+    },
+    "ko": "긴 앞머리와 손가락 사이로 보이는 어두운 배경",
+    "en": "Long fringe and raised fingers against a dark backdrop",
+    "tags": "다니엘 Danielle 2024 인물 Portrait 사진 실사 real photo Korean K-pop 아이돌 idol NewJeans 뉴진스 Danielle",
+    "url": "/assets/cast/PHOTO-121.webp",
+    "thumb": "/assets/cast/PHOTO-121-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:240910_NewJeans_Danielle.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Danielle_Marsh"
+    },
+    "width": 785,
+    "height": 1047,
+    "artist": true,
+    "group": {
+      "ko": "뉴진스",
+      "en": "NewJeans"
+    }
+  },
+  {
+    "id": "PHOTO-122",
+    "type": "card",
+    "cast": {
+      "ko": "인물",
+      "en": "Portrait"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "해린",
+      "en": "Haerin"
+    },
+    "ko": "흰 벽 앞에서 노란 꽃을 든 미소",
+    "en": "Smiling with a yellow flower against a white wall",
+    "tags": "해린 Haerin 2026 인물 Portrait 사진 실사 real photo Korean K-pop 아이돌 idol NewJeans 뉴진스 Haerin",
+    "url": "/assets/cast/PHOTO-122.webp",
+    "thumb": "/assets/cast/PHOTO-122-thumb.webp",
+    "credit": {
+      "author": "Marie Claire Korea",
+      "source": "https://commons.wikimedia.org/wiki/File:30082026_HAERIN_X_MARIE_CLAIRE_KOREA_8.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Haerin_(vocalist)"
+    },
+    "width": 1363,
+    "height": 1821,
+    "artist": true,
+    "group": {
+      "ko": "뉴진스",
+      "en": "NewJeans"
+    }
+  },
+  {
+    "id": "PHOTO-123",
+    "type": "card",
+    "cast": {
+      "ko": "인물",
+      "en": "Portrait"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "혜인",
+      "en": "Hyein"
+    },
+    "ko": "흰 집업의 높은 깃과 긴 갈색 머리",
+    "en": "Tall white zip collar and loose brown hair",
+    "tags": "혜인 Hyein 2024 인물 Portrait 사진 실사 real photo Korean K-pop 아이돌 idol NewJeans 뉴진스 Hyein",
+    "url": "/assets/cast/PHOTO-123.webp",
+    "thumb": "/assets/cast/PHOTO-123-thumb.webp",
+    "credit": {
+      "author": "티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyein_of_NewJeans%2C_July_26%2C_2024.png",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Lee_Hye-in"
+    },
+    "width": 1448,
+    "height": 1940,
+    "artist": true,
+    "group": {
+      "ko": "뉴진스",
+      "en": "NewJeans"
+    }
+  },
+  {
+    "id": "PHOTO-124",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "사쿠라",
+      "en": "Sakura"
+    },
+    "ko": "단발 아래 양손을 어깨 높이로 펼친 자세",
+    "en": "Short bob with palms held near the shoulders",
+    "tags": "사쿠라 Sakura 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol LE SSERAFIM 르세라핌 Sakura Miyawaki",
+    "url": "/assets/cast/PHOTO-124.webp",
+    "thumb": "/assets/cast/PHOTO-124-thumb.webp",
+    "credit": {
+      "author": "티비텐 TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:20260110_Le_Sserafim%27s_Sakura_Miyawaki_01.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Sakura_Miyawaki"
+    },
+    "width": 1273,
+    "height": 1873,
+    "artist": true,
+    "group": {
+      "ko": "르세라핌",
+      "en": "LE SSERAFIM"
+    }
+  },
+  {
+    "id": "PHOTO-125",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "김채원",
+      "en": "Chaewon"
+    },
+    "ko": "밝은 니트 소매로 감싼 손 하트와 기울인 고개",
+    "en": "Knitted cuffs framing a hand heart and tilted head",
+    "tags": "김채원 Chaewon 2024 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol LE SSERAFIM 르세라핌 Kim Chae-won",
+    "url": "/assets/cast/PHOTO-125.webp",
+    "thumb": "/assets/cast/PHOTO-125-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:240329_Kim_Chae-won_%281%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Kim_Chae-won_(vocalist,_born_2000)"
+    },
+    "width": 574,
+    "height": 720,
+    "artist": true,
+    "group": {
+      "ko": "르세라핌",
+      "en": "LE SSERAFIM"
+    }
+  },
+  {
+    "id": "PHOTO-126",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "허윤진",
+      "en": "Yunjin"
+    },
+    "ko": "검은 겹옷에 맞춘 차분한 정면 표정",
+    "en": "Calm frontal gaze above layered black fabric",
+    "tags": "허윤진 Yunjin 2025 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol LE SSERAFIM 르세라핌 Huh Yunjin",
+    "url": "/assets/cast/PHOTO-126.webp",
+    "thumb": "/assets/cast/PHOTO-126-thumb.webp",
+    "credit": {
+      "author": "티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:Huh_Yunjin_of_Le_Sserafim%2C_January_10%2C_2025.png",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Huh_Yun-jin"
+    },
+    "width": 1600,
+    "height": 1964,
+    "artist": true,
+    "group": {
+      "ko": "르세라핌",
+      "en": "LE SSERAFIM"
+    }
+  },
+  {
+    "id": "PHOTO-127",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "카즈하",
+      "en": "Kazuha"
+    },
+    "ko": "분홍 트위드와 귀걸이를 비추는 확산광",
+    "en": "Diffused light on pink tweed and earrings",
+    "tags": "카즈하 Kazuha 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol LE SSERAFIM 르세라핌 Kazuha",
+    "url": "/assets/cast/PHOTO-127.webp",
+    "thumb": "/assets/cast/PHOTO-127-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:26052026_LE_SSERAFIM_Kazuha_-_Photocall_%40_CHANEL_M%C3%A9tiers_d%27art_3.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Kazuha_Nakamura"
+    },
+    "width": 719,
+    "height": 997,
+    "artist": true,
+    "group": {
+      "ko": "르세라핌",
+      "en": "LE SSERAFIM"
+    }
+  },
+  {
+    "id": "PHOTO-128",
+    "type": "card",
+    "cast": {
+      "ko": "무대",
+      "en": "Stage"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "홍은채",
+      "en": "Eunchae"
+    },
+    "ko": "푸른 무대 배경과 붉은 장식 위에 닿은 역광",
+    "en": "Blue stage backdrop with rim light on red trim",
+    "tags": "홍은채 Eunchae 2026 무대 Stage 사진 실사 real photo Korean K-pop 아이돌 idol LE SSERAFIM 르세라핌 Hong Eun-chae",
+    "url": "/assets/cast/PHOTO-128.webp",
+    "thumb": "/assets/cast/PHOTO-128-thumb.webp",
+    "credit": {
+      "author": "David Lee",
+      "source": "https://commons.wikimedia.org/wiki/File:Hong_Eunchae_2026.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Hong_Eun-chae"
+    },
+    "width": 494,
+    "height": 555,
+    "artist": true,
+    "group": {
+      "ko": "르세라핌",
+      "en": "LE SSERAFIM"
+    }
+  },
+  {
+    "id": "PHOTO-129",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "나연",
+      "en": "Nayeon"
+    },
+    "ko": "검정 리본 깃과 얼굴 옆에서 흔드는 손",
+    "en": "A wave beside the face and a black ribbon collar",
+    "tags": "나연 Nayeon 2025 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol TWICE 트와이스 Nayeon",
+    "url": "/assets/cast/PHOTO-129.webp",
+    "thumb": "/assets/cast/PHOTO-129-thumb.webp",
+    "credit": {
+      "author": "티비텐 TV10",
+      "source": "https://commons.wikimedia.org/wiki/File:Nayeon_251120_1.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Nayeon"
+    },
+    "width": 585,
+    "height": 850,
+    "artist": true,
+    "group": {
+      "ko": "트와이스",
+      "en": "TWICE"
+    }
+  },
+  {
+    "id": "PHOTO-130",
+    "type": "card",
+    "cast": {
+      "ko": "무대",
+      "en": "Stage"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "정연",
+      "en": "Jeongyeon"
+    },
+    "ko": "헤드셋 마이크와 머리카락 가장자리의 무대 조명",
+    "en": "Headset microphone and stage glow along the hair",
+    "tags": "정연 Jeongyeon 2026 무대 Stage 사진 실사 real photo Korean K-pop 아이돌 idol TWICE 트와이스 Jeongyeon",
+    "url": "/assets/cast/PHOTO-130.webp",
+    "thumb": "/assets/cast/PHOTO-130-thumb.webp",
+    "credit": {
+      "author": "Caroline Charruyer",
+      "source": "https://commons.wikimedia.org/wiki/File:260306_Twice_Hamilton_Jeongyeon_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%A0%95%EC%97%B0_%285%29_%28cropped%29.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0",
+      "label": "CC BY-SA 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Jeongyeon"
+    },
+    "width": 565,
+    "height": 735,
+    "artist": true,
+    "group": {
+      "ko": "트와이스",
+      "en": "TWICE"
+    }
+  },
+  {
+    "id": "PHOTO-131",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "모모",
+      "en": "Momo"
+    },
+    "ko": "흰 셔츠와 회색 니트 위로 드러난 올림머리",
+    "en": "Updo above a white shirt and grey knit",
+    "tags": "모모 Momo 2024 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol TWICE 트와이스 Momo Hirai",
+    "url": "/assets/cast/PHOTO-131.webp",
+    "thumb": "/assets/cast/PHOTO-131-thumb.webp",
+    "credit": {
+      "author": "티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:TWICE_MOMO_April_2024.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Momo_Hirai"
+    },
+    "width": 1600,
+    "height": 2133,
+    "artist": true,
+    "group": {
+      "ko": "트와이스",
+      "en": "TWICE"
+    }
+  },
+  {
+    "id": "PHOTO-132",
+    "type": "card",
+    "cast": {
+      "ko": "무대",
+      "en": "Stage"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "사나",
+      "en": "Sana"
+    },
+    "ko": "객석 불빛을 배경으로 마이크를 내리고 걷는 모습",
+    "en": "Walking with microphone lowered against audience lights",
+    "tags": "사나 Sana 2026 무대 Stage 사진 실사 real photo Korean K-pop 아이돌 idol TWICE 트와이스 Sana",
+    "url": "/assets/cast/PHOTO-132.webp",
+    "thumb": "/assets/cast/PHOTO-132-thumb.webp",
+    "credit": {
+      "author": "David Lee from Redmond, WA, USA",
+      "source": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Sana_%2855044986286%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Sana_Minatozaki"
+    },
+    "width": 1600,
+    "height": 2000,
+    "artist": true,
+    "group": {
+      "ko": "트와이스",
+      "en": "TWICE"
+    }
+  },
+  {
+    "id": "PHOTO-133",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "지효",
+      "en": "Jihyo"
+    },
+    "ko": "금색 목걸이와 머리를 뒤로 넘긴 정면 구도",
+    "en": "Straight-on portrait with a gold necklace and swept-back hair",
+    "tags": "지효 Jihyo 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol TWICE 트와이스 Jihyo",
+    "url": "/assets/cast/PHOTO-133.webp",
+    "thumb": "/assets/cast/PHOTO-133-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:082726_Jihyo_at_The_Whoo_photocall_05.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Park_Ji-hyo"
+    },
+    "width": 1516,
+    "height": 2022,
+    "artist": true,
+    "group": {
+      "ko": "트와이스",
+      "en": "TWICE"
+    }
+  },
+  {
+    "id": "PHOTO-134",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "미나",
+      "en": "Mina"
+    },
+    "ko": "레이스 테두리와 양 어깨로 내린 검은 머리",
+    "en": "Lace edging and black hair falling over both shoulders",
+    "tags": "미나 Mina 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol TWICE 트와이스 Mina",
+    "url": "/assets/cast/PHOTO-134.webp",
+    "thumb": "/assets/cast/PHOTO-134-thumb.webp",
+    "credit": {
+      "author": "K-POPIT",
+      "source": "https://commons.wikimedia.org/wiki/File:20260721_Mina_Myoi_03.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Mina_Myoui"
+    },
+    "width": 372,
+    "height": 545,
+    "artist": true,
+    "group": {
+      "ko": "트와이스",
+      "en": "TWICE"
+    }
+  },
+  {
+    "id": "PHOTO-135",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "다현",
+      "en": "Dahyun"
+    },
+    "ko": "벽돌 벽 앞에서 손가락으로 볼을 가리키는 미소",
+    "en": "Smiling with a finger pointing at one cheek against brick",
+    "tags": "다현 Dahyun 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol TWICE 트와이스 Dahyun",
+    "url": "/assets/cast/PHOTO-135.webp",
+    "thumb": "/assets/cast/PHOTO-135-thumb.webp",
+    "credit": {
+      "author": "Upload: K-POPit 티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:260618_Kim_Dahyun.png",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Dahyun"
+    },
+    "width": 725,
+    "height": 967,
+    "artist": true,
+    "group": {
+      "ko": "트와이스",
+      "en": "TWICE"
+    }
+  },
+  {
+    "id": "PHOTO-136",
+    "type": "card",
+    "cast": {
+      "ko": "무대",
+      "en": "Stage"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "채영",
+      "en": "Chaeyoung"
+    },
+    "ko": "흰 스웨트셔츠와 분홍 마이크, 관객을 향한 손짓",
+    "en": "White sweatshirt and pink microphone while gesturing to the crowd",
+    "tags": "채영 Chaeyoung 2026 무대 Stage 사진 실사 real photo Korean K-pop 아이돌 idol TWICE 트와이스 Chaeyoung",
+    "url": "/assets/cast/PHOTO-136.webp",
+    "thumb": "/assets/cast/PHOTO-136-thumb.webp",
+    "credit": {
+      "author": "David Lee from Redmond, WA, USA",
+      "source": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Chaeyoung_%2855045248379%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Chaeyoung"
+    },
+    "width": 1600,
+    "height": 2000,
+    "artist": true,
+    "group": {
+      "ko": "트와이스",
+      "en": "TWICE"
+    }
+  },
+  {
+    "id": "PHOTO-137",
+    "type": "card",
+    "cast": {
+      "ko": "무대",
+      "en": "Stage"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "쯔위",
+      "en": "Tzuyu"
+    },
+    "ko": "보랏빛 무대에서 고개를 기울이고 마이크를 든 모습",
+    "en": "Head tilted with microphone under violet stage lights",
+    "tags": "쯔위 Tzuyu 2026 무대 Stage 사진 실사 real photo Korean K-pop 아이돌 idol TWICE 트와이스 Tzuyu",
+    "url": "/assets/cast/PHOTO-137.webp",
+    "thumb": "/assets/cast/PHOTO-137-thumb.webp",
+    "credit": {
+      "author": "David Lee from Redmond, WA, USA",
+      "source": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Tzuyu_%2855045325500%29_%28cropped%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Tzuyu"
+    },
+    "width": 1454,
+    "height": 1821,
+    "artist": true,
+    "group": {
+      "ko": "트와이스",
+      "en": "TWICE"
+    }
+  },
+  {
+    "id": "PHOTO-138",
+    "type": "card",
+    "cast": {
+      "ko": "인물",
+      "en": "Portrait"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "차은우",
+      "en": "Eunwoo"
+    },
+    "ko": "회색 정장과 검정 넥타이의 정면 대칭 구도",
+    "en": "Symmetrical frontal framing in a grey suit and black tie",
+    "tags": "차은우 Eunwoo 2025 인물 Portrait 사진 실사 real photo Korean K-pop 아이돌 idol ASTRO 아스트로 Cha Eun-woo Cha Eunwoo",
+    "url": "/assets/cast/PHOTO-138.webp",
+    "thumb": "/assets/cast/PHOTO-138-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:Cha_Eun-woo%2C_March_31%2C_2025.png",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Cha_Eun-woo"
+    },
+    "width": 1518,
+    "height": 1992,
+    "artist": true,
+    "group": {
+      "ko": "아스트로",
+      "en": "ASTRO"
+    }
+  },
+  {
+    "id": "PHOTO-139",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "아이린",
+      "en": "Irene"
+    },
+    "ko": "흰 셔츠의 느슨한 타이와 갈색 배경 앞 미소",
+    "en": "Loose tie and white shirt with a smile against warm brown",
+    "tags": "아이린 Irene 2025 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol Red Velvet 레드벨벳 Irene",
+    "url": "/assets/cast/PHOTO-139.webp",
+    "thumb": "/assets/cast/PHOTO-139-thumb.webp",
+    "credit": {
+      "author": "티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:250320_%EB%A0%88%EB%93%9C%EB%B2%A8%EB%B2%B3_Irene_UGG_Photo_Call.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Irene_Bae"
+    },
+    "width": 1538,
+    "height": 2050,
+    "artist": true,
+    "group": {
+      "ko": "레드벨벳",
+      "en": "Red Velvet"
+    }
+  },
+  {
+    "id": "PHOTO-140",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "슬기",
+      "en": "Seulgi"
+    },
+    "ko": "따뜻한 갈색 웨이브와 꽃무늬 옷의 측면 구도",
+    "en": "Three-quarter angle with warm waves and a floral print",
+    "tags": "슬기 Seulgi 2024 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol Red Velvet 레드벨벳 Seulgi",
+    "url": "/assets/cast/PHOTO-140.webp",
+    "thumb": "/assets/cast/PHOTO-140-thumb.webp",
+    "credit": {
+      "author": "티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:Kang_Seulgi_LONGCHAMP_2024.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Seulgi"
+    },
+    "width": 1600,
+    "height": 2133,
+    "artist": true,
+    "group": {
+      "ko": "레드벨벳",
+      "en": "Red Velvet"
+    }
+  },
+  {
+    "id": "PHOTO-141",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2025",
+    "title": {
+      "ko": "웬디",
+      "en": "Wendy"
+    },
+    "ko": "파란 배경 앞 묶은 머리와 옆을 보는 눈길",
+    "en": "Tied-back hair and an off-camera gaze against blue",
+    "tags": "웬디 Wendy 2025 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol Red Velvet 레드벨벳 Wendy",
+    "url": "/assets/cast/PHOTO-141.webp",
+    "thumb": "/assets/cast/PHOTO-141-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇 티비텐",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Velvet_Wendy_2025-03-20.png",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Wendy_(vocalist)"
+    },
+    "width": 1382,
+    "height": 1842,
+    "artist": true,
+    "group": {
+      "ko": "레드벨벳",
+      "en": "Red Velvet"
+    }
+  },
+  {
+    "id": "PHOTO-142",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2026",
+    "title": {
+      "ko": "조이",
+      "en": "Joy"
+    },
+    "ko": "붉은 벽 앞 검정 홀터넥과 정면 시선",
+    "en": "Direct gaze with a black halter collar against red",
+    "tags": "조이 Joy 2026 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol Red Velvet 레드벨벳 Joy",
+    "url": "/assets/cast/PHOTO-142.webp",
+    "thumb": "/assets/cast/PHOTO-142-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:JOY_Park_Sooyoung.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "label": "CC BY 4.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Joy_(South_Korean_vocalist)"
+    },
+    "width": 1500,
+    "height": 2121,
+    "artist": true,
+    "group": {
+      "ko": "레드벨벳",
+      "en": "Red Velvet"
+    }
+  },
+  {
+    "id": "PHOTO-143",
+    "type": "card",
+    "cast": {
+      "ko": "행사",
+      "en": "Events"
+    },
+    "year": "2024",
+    "title": {
+      "ko": "예리",
+      "en": "Yeri"
+    },
+    "ko": "양손으로 만든 작은 하트와 어깨에 닿는 행사장 빛",
+    "en": "Small hand heart and soft event light across the shoulders",
+    "tags": "예리 Yeri 2024 행사 Events 사진 실사 real photo Korean K-pop 아이돌 idol Red Velvet 레드벨벳 Yeri",
+    "url": "/assets/cast/PHOTO-143.webp",
+    "thumb": "/assets/cast/PHOTO-143-thumb.webp",
+    "credit": {
+      "author": "K-POPIT 케이팝잇",
+      "source": "https://commons.wikimedia.org/wiki/File:240511_Red_Velvet_Yeri.jpg",
+      "license": "https://creativecommons.org/licenses/by/3.0",
+      "label": "CC BY 3.0",
+      "gallery": "https://commons.wikimedia.org/wiki/Category:Yeri_(vocalist)"
+    },
+    "width": 804,
+    "height": 1125,
+    "artist": true,
+    "group": {
+      "ko": "레드벨벳",
+      "en": "Red Velvet"
+    }
   }
 ]

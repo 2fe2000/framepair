@@ -95,7 +95,11 @@ try {
     await click("#language");
     await click("#reset");
     await page.locator("#themes button").getByText("K팝 실사진").click();
+    assert.equal(await page.locator("#grid article").count(), 24);
+    await page.getByRole("button", { name: "방탄소년단", exact: true }).click();
     assert.equal(await page.locator("#grid article").count(), 7);
+    await page.fill("#query", "Jimin");
+    assert.equal(await page.locator("#grid article").count(), 1);
     await page.locator("#themes button").getByText("가상 아이돌").click();
     await page.locator("#themes button").getByText("피부 결 시리즈").click();
     await click(".inspect");

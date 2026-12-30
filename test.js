@@ -255,7 +255,29 @@ test("Scene presets work without attachments in both languages", () => {
 test("Fictional idols and artist photos have separate roles", () => {
   assert.ok(idols.length >= 8);
   assert.equal(new Set(idols.map((x) => x.id)).size, idols.length);
-  assert.equal(search(rows, "card", "K팝").filter((x) => x.artist).length, 7);
+  const photos = cast.filter((x) => x.artist);
+  assert.ok(photos.length >= 51);
+  for (const q of ["K팝", "K-pop"]) {
+    assert.equal(
+      search(rows, "card", q).filter((x) => x.artist).length,
+      photos.length,
+    );
+  }
+  for (const [ko, en, size] of [
+    ["에스파", "aespa", 4],
+    ["아이브", "IVE", 6],
+    ["방탄소년단", "BTS", 7],
+    ["블랙핑크", "BLACKPINK", 4],
+    ["트와이스", "TWICE", 9],
+    ["뉴진스", "NewJeans", 5],
+    ["레드벨벳", "Red Velvet", 5],
+    ["르세라핌", "LE SSERAFIM", 5],
+  ]) {
+    const members = photos.filter((x) => x.group?.en === en);
+    for (const q of [ko, en])
+      assert.equal(search(members, "card", q).length, size);
+    assert.equal(new Set(members.map((x) => x.title.ko)).size, size);
+  }
   for (const lang of ["ko", "en"]) {
     const found = search(
       rows,

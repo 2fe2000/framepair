@@ -14,7 +14,8 @@ const $ = (id) => document.getElementById(id);
 let ui = localStorage.ui || (navigator.language.startsWith("ko") ? "ko" : "en");
 let collection = "all",
   era = "";
-let theme = "",
+let artistGroup = "",
+  theme = "",
   savedOnly = false;
 const saved = new Set(JSON.parse(localStorage.framepairSaved || "[]"));
 let type = "face",
@@ -106,6 +107,8 @@ function gallery() {
         .map((k) => button(name(k), () => tab(k), type === k)),
     );
   const isLook = type === "look";
+  const isArtists = type === "card" && theme === "artists";
+  if (!isArtists) artistGroup = "";
   $("saved").textContent =
     t("저장함", "Saved") + " " + rows.filter((x) => saved.has(x.id)).length;
   $("saved").classList.toggle("active", savedOnly);
@@ -181,6 +184,26 @@ function gallery() {
         )
       : []),
   );
+  if (isArtists) {
+    const groups = new Map();
+    for (const row of rows) {
+      if (row.artist && row.group) groups.set(row.group.en, row.group[ui]);
+    }
+    $("collections").replaceChildren(
+      ...[["", t("전체", "All")], ...groups].map(([key, label]) =>
+        button(
+          label,
+          () => {
+            artistGroup = key;
+            limit = 24;
+            $("query").value = "";
+            gallery();
+          },
+          artistGroup === key,
+        ),
+      ),
+    );
+  }
   const looks = isLook
     ? rows.filter((x) => matchesCollection(x, collection, ""))
     : rows;
@@ -246,7 +269,7 @@ function gallery() {
                 : savedOnly || !!x.idol)) &&
         (type !== "card" ||
           (theme === "artists"
-            ? x.artist
+            ? x.artist && (!artistGroup || x.group?.en === artistGroup)
             : theme === "legacy"
               ? !x.cast
               : theme
@@ -319,7 +342,7 @@ function gallery() {
                   ? t("가로 스냅", "Landscape candid")
                   : t("반신", "¾ length")
                 : x.scene[ui])
-          : x.cast[ui] + " · " + x.year;
+          : (x.group?.[ui] || x.cast[ui]) + " · " + x.year;
         b.append(meta);
       }
       if (x.idol && x.wide) tile.classList.add("widePortrait");
@@ -417,6 +440,9 @@ function studio() {
     for (const [url, title] of [
       [photo.source, photo.author],
       [photo.license, photo.label],
+      ...(photo.gallery
+        ? [[photo.gallery, t("사진 더 보기", "More photos")]]
+        : []),
     ]) {
       const a = document.createElement("a");
       a.href = url;
@@ -864,7 +890,16 @@ $("generate").onclick = async () => {
     studio();
   }
 };
-function openStage() {
+function openCollection() {
+  if (location.hash === "#kpop") {
+    type = "card";
+    theme = "artists";
+    artistGroup = $("query").value = "";
+    savedOnly = false;
+    limit = 24;
+    gallery();
+    return;
+  }
   if (location.hash !== "#stage") return;
   type = "look";
   collection = "womenStage";
@@ -875,8 +910,8 @@ function openStage() {
   gallery();
 }
 render();
-openStage();
-window.addEventListener("hashchange", openStage);
+openCollection();
+window.addEventListener("hashchange", openCollection);
 
 new IntersectionObserver(([entry]) => {
   $("jump").hidden = entry.isIntersecting;
