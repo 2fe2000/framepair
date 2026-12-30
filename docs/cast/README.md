@@ -4,6 +4,16 @@
 
 Each linked title leads to the source and its license history. The resized WebP photographs and thumbnails retain the listed licenses. No affiliation or endorsement is implied. Image licenses do not grant personality rights.
 
+## K팝 추가 사진 · Extended K-pop archive
+
+[분류별 목록과 153장 미리보기 출처 · Directory and preview credits](archive.md) · [전체 추가 데이터 · Additional records](../../public/assets/cast/archive.json)
+
+사진을 선택하면 원본 파일, 저작자와 라이선스가 표시됩니다. 외부 사진은 원본 사이트에서 불러옵니다. 분류에는 단체 사진도 포함됩니다.
+
+In the index, `people` maps each key to a Commons category, Korean and English names, then English and Korean group labels. Each `photos` row contains the Commons page ID, category key, category year, Commons file path, width, height, attribution, license and an optional 1 for a bundled WebP preview. Select a photograph in the gallery for its source page and license.
+
+## 기본 사진 66장 · Original 66 photographs
+
 | Preview | Source and title | Credit | License |
 |---|---|---|---|
 | [<img src="../../assets/cast/PHOTO-100-thumb.webp" width="104" alt="Karina">](../../assets/cast/PHOTO-100.webp) | [카리나 · Karina](<https://commons.wikimedia.org/wiki/Category:Karina_(South_Korean_singer)>) · [Karina at Gimpo Airport on April 22, 2026 03.png](<https://commons.wikimedia.org/wiki/File:Karina_at_Gimpo_Airport_on_April_22%2C_2026_03.png>) | 티비텐 TV10 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |

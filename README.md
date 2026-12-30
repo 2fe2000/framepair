@@ -30,11 +30,15 @@ Choose **Lunch, Last bus or Birthday** to load a bilingual scene with its camera
 
 ## K팝 아이돌 · K-pop idols
 
-[K팝 실사진 51장 · 51 artist photos](https://2fe2000.github.io/framepair/#kpop)
+[K팝 실사진 16,775건 · 16,775 photo references](https://2fe2000.github.io/framepair/#kpop)
 
-BTS, BLACKPINK, aespa, IVE, TWICE, NewJeans, LE SSERAFIM, Red Velvet 멤버별 사진과 솔로 가수 등을 수록했습니다. 그룹명은 검색용이며 과거 활동도 포함합니다. 사진을 선택하면 촬영자, 라이선스, 위키미디어 공용 사진 모음을 볼 수 있습니다.
+[카리나](https://2fe2000.github.io/framepair/#kpop/Karina) · [지수](https://2fe2000.github.io/framepair/#kpop/Jisoo) · [분류별 목록과 출처 · Directory and credits](docs/cast/archive.md)
 
-Filter by group or search in Korean or English. Group tags include past affiliations. Select a photo to see the credit, license and artist gallery on Wikimedia Commons.
+공개판 기본 목록 2,409건에는 K팝 사진 51장이 포함됩니다. K팝 탭에서 추가로 16,724건을 불러와 공개판 전체에서 19,133건을 탐색할 수 있습니다. 기존 51명은 각 3장씩 미리보기를 추가해 오프라인에서도 4장씩 볼 수 있습니다. 나머지 16,571건은 Wikimedia Commons에서 불러오며 외부 파일 상태에 따라 표시되지 않을 수 있습니다. 분류에 단체 사진도 포함되며, 연도는 공용 분류 기준입니다.
+
+그룹, 인물, 연도로 좁히거나 페이지 번호로 이동하세요. 그룹명은 검색용이며 과거 활동도 포함합니다. 사진을 선택하면 촬영자, 라이선스, 위키미디어 공용 사진 모음을 볼 수 있습니다.
+
+The public gallery adds 16,724 Commons records to 2,409 base entries, including 51 original K-pop photographs. Of the additions, 153 have bundled previews and 16,571 load remotely. The archive is separate from the base catalog and MCP counts. Group shots are included. Year labels follow Commons categories. Filter by group, artist and year or search in Korean or English. Group tags include past affiliations. Select a photo to see the credit, license and artist gallery on Wikimedia Commons.
 
 [가상 아이돌 얼굴과 제작 프롬프트](docs/idols.md) · [실사진과 출처](docs/cast/README.md)
 
@@ -52,7 +56,7 @@ Choose **AI idols** for a fictional adult face to pair with an outfit and pose. 
 
 ## 실제 촬영 레퍼런스 · Photography
 
-[사진 66장과 촬영자·라이선스](docs/cast/README.md) · [촬영 표현과 UI 조사](docs/realism.md) · [한영 메타데이터](public/assets/cast/catalog.json)
+[기본 실사진 66장과 추가 사진 출처](docs/cast/README.md) · [촬영 표현과 UI 조사](docs/realism.md) · [한영 메타데이터](public/assets/cast/catalog.json)
 
 <a href="docs/cast/README.md"><img src="public/assets/cast/PHOTO-022-thumb.webp" width="19%" alt="Youn Yuh-jung"> <img src="public/assets/cast/PHOTO-010-thumb.webp" width="19%" alt="Don Lee"> <img src="public/assets/cast/PHOTO-006-thumb.webp" width="19%" alt="Han So-hee"> <img src="public/assets/cast/PHOTO-045-thumb.webp" width="19%" alt="Traditional dance"></a>
 
@@ -117,11 +121,11 @@ After setup, add this local stdio server to your client. Replace the path with y
 
 ## Scope & attribution / 출처와 범위
 
-Independent implementation using [Anhao’s pinned data](https://github.com/anhao/ai-pose-gallery-zh/tree/b32ad4dbb17cedd50ff4735730bc8f076552dbda/data). Full mode has 9,514 entries including 1,588 portraits, 4,209 outfits, 2,651 pose views and 1,066 character references. Local MCP references use file URLs. Mature categories are hidden by default. Adults may opt in for the current session or pass `includeMature: true` to both MCP tools. This filter uses metadata and is not access control. The images have not been individually reviewed. Choose a depth map or outfit view after selecting the reference. MCP clients can pass the ID from `depth` or `views` to compose. Korean descriptions use tags and templates. English titles use upstream metadata. These descriptions differ in detail. Reference images guide the model. Output fidelity depends on the model.
+Independent implementation using [Anhao’s pinned data](https://github.com/anhao/ai-pose-gallery-zh/tree/b32ad4dbb17cedd50ff4735730bc8f076552dbda/data). The full base catalog has 9,514 entries including 1,588 portraits, 4,209 outfits, 2,651 pose views and 1,066 character references. Local MCP references use file URLs. Mature categories are hidden by default. Adults may opt in for the current session or pass `includeMature: true` to both MCP tools. This filter uses metadata and is not access control. The images have not been individually reviewed. Choose a depth map or outfit view after selecting the reference. MCP clients can pass the ID from `depth` or `views` to compose. Korean descriptions use tags and templates. English titles use upstream metadata. These descriptions differ in detail. Reference images guide the model. Output fidelity depends on the model.
 
-The MIT license covers software. [Photographs and thumbnails retain individual Creative Commons licenses](docs/cast/README.md). Image rights remain with their creators including [ギア](https://x.com/giaaibusi), [CharaDB](https://github.com/taki-ttt/charadb/blob/main/LICENSE), Shisei and [Anhao](https://github.com/anhao/ai-pose-gallery-zh). Bundled images include 558 AI-generated Framepair outfits, ten AI try-on examples and [Shisei CC0 images](https://github.com/wquguru/shisei/tree/4ad9e43c96dafbeec74b453a58b83e3708aa617d/images) with [license](public/assets/shisei/LICENSE-images) and [notice](public/assets/shisei/NOTICE). The CC0 dedication excludes third-party pose names and categories. Full mode requests additional thumbnails from third-party hosts. Do not redistribute external images or mirror the galleries. See the [pose](https://ai-pose-gallery.pages.dev/), [outfit](https://ai-costume-gallery.pages.dev/) and [portrait](https://ai-portrait-gallery.pages.dev/) terms. Availability may change. Respect upstream terms and portrait rights. Do not resell the gallery.
+The MIT license covers software. [Photographs and thumbnails retain individual Creative Commons licenses](docs/cast/README.md). Image rights remain with their creators including [ギア](https://x.com/giaaibusi), [CharaDB](https://github.com/taki-ttt/charadb/blob/main/LICENSE), Shisei and [Anhao](https://github.com/anhao/ai-pose-gallery-zh). Bundled images include 558 AI-generated Framepair outfits, 106 AI try-on examples and [Shisei CC0 images](https://github.com/wquguru/shisei/tree/4ad9e43c96dafbeec74b453a58b83e3708aa617d/images) with [license](public/assets/shisei/LICENSE-images) and [notice](public/assets/shisei/NOTICE). The CC0 dedication excludes third-party pose names and categories. Full mode requests additional thumbnails from third-party hosts. Do not redistribute external images or mirror the galleries. See the [pose](https://ai-pose-gallery.pages.dev/), [outfit](https://ai-costume-gallery.pages.dev/) and [portrait](https://ai-portrait-gallery.pages.dev/) terms. Availability may change. Respect upstream terms and portrait rights. Do not resell the gallery.
 
-전체 모드 9,514건 중 기본 6,500건이 보입니다. 성인용 포함에 체크하고 성인임을 확인하면 모든 분류가 표시됩니다. 앱이 참조하는 로컬 WebP 11,516개는 촬영 사진과 가상 아이돌, 생성 의상, Shisei 이미지로 구성되며 썸네일과 깊이 지도, 입체 모형도 포함합니다. 포즈나 시대복을 선택하면 작업실에서 깊이 지도나 각도를 변경할 수 있습니다. 성인용 필터는 표시 설정이며 접근을 차단하지 않습니다. 모든 사진을 개별 검수하지는 않았습니다. 한국어는 태그와 동작 설명을 조합하고 영어는 원본 영문 제목을 사용하므로 세부 표현은 다릅니다. 전체 모드에서 추가 자료는 외부 출처에 요청합니다. MIT는 소프트웨어에 적용되며 이미지별 권리는 원작자에게 있습니다. 원본의 이용 조건을 지키고 갤러리를 재판매하지 마세요.
+전체 모드 기본 목록 9,514건 중 기본 6,500건이 보입니다. 성인용 포함에 체크하고 성인임을 확인하면 모든 분류가 표시됩니다. 기본 목록이 참조하는 로컬 WebP 11,516개는 촬영 사진과 가상 아이돌, 생성 의상, Shisei 이미지로 구성되며 썸네일과 깊이 지도, 입체 모형도 포함합니다. 포즈나 시대복을 선택하면 작업실에서 깊이 지도나 각도를 변경할 수 있습니다. 성인용 필터는 표시 설정이며 접근을 차단하지 않습니다. 모든 사진을 개별 검수하지는 않았습니다. 한국어는 태그와 동작 설명을 조합하고 영어는 원본 영문 제목을 사용하므로 세부 표현은 다릅니다. 전체 모드에서 추가 자료는 외부 출처에 요청합니다. MIT는 소프트웨어에 적용되며 이미지별 권리는 원작자에게 있습니다. 원본의 이용 조건을 지키고 갤러리를 재판매하지 마세요.
 
 ## Tests
 

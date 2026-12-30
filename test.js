@@ -376,3 +376,50 @@ test("Expression and gaze stay bilingual for all shot formats", async () => {
     /expression/,
   );
 });
+
+test("Commons archive has distinct sources, per-file attribution and offline previews for each featured singer", async () => {
+  const { photographs } = await import("./public/photography.js");
+  const data = JSON.parse(readFileSync("public/assets/cast/archive.json"));
+  const online = photographs(data, "./assets/");
+  const previews = photographs(data, "/assets/", true);
+  assert.ok(online.length >= 15000);
+  const sources = new Set(cast.map((x) => decodeURIComponent(x.credit.source)));
+  const ids = new Set();
+  for (const x of online) {
+    assert.ok(!ids.has(x.id));
+    ids.add(x.id);
+    const source = decodeURIComponent(x.credit.source);
+    assert.ok(!sources.has(source), source);
+    sources.add(source);
+    assert.match(
+      x.credit.source,
+      /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/,
+    );
+    assert.match(
+      x.credit.license,
+      /^https:\/\/creativecommons\.org\/licenses\/by(-sa)?\/[234]\.0\/(kr\/)?$/,
+    );
+    assert.ok(x.credit.author && x.credit.title && x.group.ko && x.group.en);
+    assert.equal(new URL(x.url).host, "upload.wikimedia.org");
+    assert.ok(x.width > 0 && x.height > 0);
+    assert.match(x.ko, /[가-힣]/);
+    assert.match(x.en, /[A-Za-z]/);
+  }
+  for (const person of cast.filter((x) => x.artist)) {
+    const set = previews.filter((x) => x.title.en === person.title.en);
+    assert.ok(set.length >= 3, person.title.en);
+    for (const x of set) {
+      assert.equal(
+        readFileSync("public" + x.thumb).toString("ascii", 8, 12),
+        "WEBP",
+      );
+    }
+  }
+  const karina = search(online, "card", "카리나 2025");
+  assert.ok(karina.length > 1);
+  assert.deepEqual(
+    karina.map((x) => x.id),
+    search(online, "card", "Karina 2025").map((x) => x.id),
+  );
+  assert.match(compose([karina[0]], "en")[0], /without copying/);
+});

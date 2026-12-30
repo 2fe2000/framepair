@@ -864,3 +864,69 @@ aside {
 #compare button {
   grid-column: 1/-1;
 }
+#photoFilters:not([hidden]) {
+  display: grid;
+  grid-template-columns: 1fr 1fr minmax(105px, 0.68fr);
+  gap: 8px;
+  margin-bottom: 10px;
+}
+#photoInfo {
+  color: var(--muted);
+  line-height: 1.5;
+}
+#credit {
+  overflow-wrap: anywhere;
+}
+#grid.photos.artists {
+  display: grid;
+  columns: auto;
+  align-items: start;
+}
+#grid.photos.artists article {
+  margin-bottom: 0;
+}
+#grid.photos.artists .portrait img {
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  object-position: center 24%;
+}
+.missingPhoto {
+  display: flex;
+  align-items: center;
+  white-space: normal;
+  aspect-ratio: 4/5;
+  padding: 12px;
+  background: var(--fog);
+  border-radius: 12px;
+}
+@media (max-width: 520px) {
+  #photoFilters:not([hidden]) {
+    grid-template-columns: 1fr 1fr;
+  }
+  #photoYear {
+    grid-column: 1/-1;
+  }
+  #grid.photos.artists {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+#photoFilters select {
+  margin: 0;
+}
+#pager.paging {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#pager.paging button {
+  flex: 1;
+  white-space: nowrap;
+}
+#pageJump {
+  width: auto;
+  max-width: 38%;
+}
+#grid:not(.photos) {
+  grid-auto-flow: dense;
+}

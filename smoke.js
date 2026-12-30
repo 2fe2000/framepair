@@ -11,7 +11,7 @@ try {
       viewport: { width, height: 920 },
     });
     page.on("pageerror", (err) => console.error(err));
-    await page.goto("http://127.0.0.1:4317");
+    await page.goto(process.env.FRAMEPAIR_URL || "http://127.0.0.1:4317");
     const click = (s) => page.locator(s).first().click();
     await page.waitForSelector("#grid .figure");
     await page.waitForFunction(() =>
@@ -96,10 +96,18 @@ try {
     await click("#reset");
     await page.locator("#themes button").getByText("K팝 실사진").click();
     assert.equal(await page.locator("#grid article").count(), 24);
-    await page.getByRole("button", { name: "방탄소년단", exact: true }).click();
-    assert.equal(await page.locator("#grid article").count(), 7);
-    await page.fill("#query", "Jimin");
-    assert.equal(await page.locator("#grid article").count(), 1);
+    await page.waitForSelector('#singer option[value="Jimin"]', {
+      state: "attached",
+    });
+    await page.waitForFunction(() =>
+      document.querySelector("#photoInfo").textContent.includes("공용"),
+    );
+    await page.selectOption("#band", "BTS");
+    await page.selectOption("#singer", "Jimin");
+    assert.ok((await page.locator("#grid article").count()) > 1);
+    await click("#grid article > button:first-child");
+    assert.equal(await page.locator("#credit a").count(), 3);
+    await click("#reset");
     await page.locator("#themes button").getByText("가상 아이돌").click();
     await page.locator("#themes button").getByText("피부 결 시리즈").click();
     await click(".inspect");

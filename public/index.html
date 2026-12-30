@@ -28,6 +28,12 @@
       <div id="themes"></div>
       <div id="collections"></div>
       <div id="eraBar"></div>
+      <div id="photoFilters" hidden>
+        <select id="band"></select
+        ><select id="singer"></select
+        ><select id="photoYear"></select>
+      </div>
+      <small id="photoInfo" hidden></small>
       <label id="fitToggle" class="check"
         ><input id="fits" type="checkbox" /><span id="fitsLabel"></span
       ></label>
@@ -40,7 +46,11 @@
       </div>
       <p id="empty" hidden></p>
       <div id="grid"></div>
-      <button id="more"></button>
+      <div id="pager">
+        <button id="previous" hidden></button
+        ><select id="pageJump" hidden></select
+        ><button id="more"></button>
+      </div>
     </section>
     <aside id="studio">
       <div class="line">

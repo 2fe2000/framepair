@@ -1,3 +1,4 @@
+import { photographs } from "./photography.js";
 import {
   collections,
   expressions,
@@ -15,6 +16,8 @@ let ui = localStorage.ui || (navigator.language.startsWith("ko") ? "ko" : "en");
 let collection = "all",
   era = "";
 let artistGroup = "",
+  artistName = "",
+  photoYear = "",
   theme = "",
   savedOnly = false;
 const saved = new Set(JSON.parse(localStorage.framepairSaved || "[]"));
@@ -45,10 +48,20 @@ const img = (x) => {
   el.alt = x[ui];
   el.loading = "lazy";
   el.referrerPolicy = "no-referrer";
-  el.src = x.thumb;
   el.onerror = () => {
-    if (el.src !== new URL(x.url, location.href).href) el.src = x.url;
+    if (el.src !== new URL(x.url, location.href).href) {
+      el.src = x.url;
+      return;
+    }
+    const notice = document.createElement("span");
+    notice.className = "missingPhoto";
+    notice.textContent = t(
+      "이미지를 불러오지 못했습니다. 선택 후 출처를 확인하세요.",
+      "Image unavailable. Select to see the source.",
+    );
+    el.replaceWith(notice);
   };
+  el.src = x.thumb;
   return el;
 };
 const allRows = await fetch("./catalog.json").then((r) => r.json());
@@ -108,9 +121,11 @@ function gallery() {
     );
   const isLook = type === "look";
   const isArtists = type === "card" && theme === "artists";
-  if (!isArtists) artistGroup = "";
+  if (!isArtists) artistGroup = artistName = photoYear = "";
   $("saved").textContent =
-    t("저장함", "Saved") + " " + rows.filter((x) => saved.has(x.id)).length;
+    t("저장함", "Saved") +
+    " " +
+    [...rows, ...archive].filter((x) => saved.has(x.id)).length;
   $("saved").classList.toggle("active", savedOnly);
   $("saved").setAttribute("aria-pressed", savedOnly);
   const themes = new Map(
@@ -184,25 +199,63 @@ function gallery() {
         )
       : []),
   );
+  $("adult").parentElement.hidden = isArtists;
+  $("photoFilters").hidden = $("photoInfo").hidden = !isArtists;
+  if (
+    isArtists ||
+    (savedOnly && type === "card") ||
+    [...saved].some((id) => id.startsWith("WM-"))
+  )
+    loadPhotos();
   if (isArtists) {
-    const groups = new Map();
-    for (const row of rows) {
-      if (row.artist && row.group) groups.set(row.group.en, row.group[ui]);
-    }
-    $("collections").replaceChildren(
-      ...[["", t("전체", "All")], ...groups].map(([key, label]) =>
-        button(
-          label,
-          () => {
-            artistGroup = key;
-            limit = 24;
-            $("query").value = "";
-            gallery();
-          },
-          artistGroup === key,
-        ),
-      ),
+    const artists = photoRows();
+    if (
+      loadState === "ready" &&
+      artistName &&
+      !artists.some((x) => x.title.en === artistName)
+    )
+      artistName = "";
+    const inGroup = artists.filter(
+      (x) => !artistGroup || x.group.en === artistGroup,
     );
+    const selected = inGroup.filter(
+      (x) => !artistName || x.title.en === artistName,
+    );
+    optionsFor(
+      "band",
+      artists.map((x) => [x.group.en, x.group[ui]]),
+      t("모든 그룹", "All groups"),
+      artistGroup,
+    );
+    optionsFor(
+      "singer",
+      inGroup.map((x) => [x.title.en, x.title[ui]]),
+      t("모든 아티스트", "All artists"),
+      artistName,
+    );
+    optionsFor(
+      "photoYear",
+      selected.map((x) => [x.year, x.year]),
+      t("모든 연도", "All years"),
+      photoYear,
+    );
+    $("photoInfo").textContent =
+      loadState === "loading"
+        ? t("사진 목록 불러오는 중…", "Loading photo index…")
+        : loadState === "failed"
+          ? t(
+              "추가 목록을 불러오지 못했습니다. 기본 사진만 표시합니다.",
+              "Archive unavailable. Showing bundled photos only.",
+            )
+          : offline && !staticSite
+            ? t(
+                "로컬 미리보기 · 전체 목록은 공개판에서 볼 수 있습니다.",
+                "Local previews · Visit the public site for the full archive.",
+              )
+            : t(
+                "위키미디어 공용 분류 기준 · 단체 사진 포함 · 사진을 선택하면 출처와 이용 조건이 표시됩니다.",
+                "Wikimedia Commons categories include group shots. Select a photo for credits and terms.",
+              );
   }
   const looks = isLook
     ? rows.filter((x) => matchesCollection(x, collection, ""))
@@ -243,7 +296,18 @@ function gallery() {
   );
   $("fitToggle").hidden = !isLook;
   const hits = search(
-    isLook && era ? looks.filter((x) => x.era === era) : looks,
+    isArtists
+      ? photoRows().filter(
+          (x) =>
+            (!artistGroup || x.group.en === artistGroup) &&
+            (!artistName || x.title.en === artistName) &&
+            (!photoYear || x.year === photoYear),
+        )
+      : savedOnly && type === "card"
+        ? [...rows, ...archive]
+        : isLook && era
+          ? looks.filter((x) => x.era === era)
+          : looks,
     type,
     $("query").value,
   )
@@ -269,7 +333,7 @@ function gallery() {
                 : savedOnly || !!x.idol)) &&
         (type !== "card" ||
           (theme === "artists"
-            ? x.artist && (!artistGroup || x.group?.en === artistGroup)
+            ? x.artist
             : theme === "legacy"
               ? !x.cast
               : theme
@@ -277,6 +341,7 @@ function gallery() {
                 : savedOnly || !!x.cast)) &&
         (!savedOnly || saved.has(x.id)),
     );
+  if (isArtists && limit > 24 && limit - 24 >= hits.length) limit = 24;
   $("count").textContent =
     hits.length.toLocaleString() + t("개", " references");
   $("random").disabled = !hits.length;
@@ -293,9 +358,32 @@ function gallery() {
     "photos",
     type === "card" && hits.length > 0 && hits.every((r) => r.credit),
   );
+  $("grid").classList.toggle("artists", isArtists);
+  $("pager").classList.toggle("paging", isArtists);
+  $("pageJump").hidden = !isArtists || hits.length <= 24;
+  if (!$("pageJump").hidden) {
+    const pages = Math.ceil(hits.length / 24);
+    $("pageJump").setAttribute("aria-label", t("페이지 이동", "Go to page"));
+    $("pageJump").replaceChildren(
+      ...Array.from(
+        { length: pages },
+        (_, i) => new Option(i + 1 + " / " + pages, String(i + 1)),
+      ),
+    );
+    $("pageJump").value = String(limit / 24);
+  }
   $("grid").classList.toggle("idols", type === "face" && theme !== "external");
+  const start = isArtists ? Math.max(0, limit - 24) : 0;
+  $("previous").hidden = !isArtists || start === 0;
+  $("previous").textContent = t("이전 사진", "Previous");
+  $("more").textContent = isArtists
+    ? t("다음 사진", "Next")
+    : t("더 보기", "Load more");
+  if (isArtists && hits.length)
+    $("count").textContent +=
+      " · " + (start + 1) + "–" + Math.min(limit, hits.length);
   $("grid").replaceChildren(
-    ...hits.slice(0, limit).map((x) => {
+    ...hits.slice(start, limit).map((x) => {
       const b = button(
         x.title?.[ui] || x[ui],
         () => pick(x),
@@ -451,12 +539,21 @@ function studio() {
       a.textContent = title;
       $("credit").append(a, " · ");
     }
-    $("credit").append(
-      t(
-        "실제 촬영 · 크기 및 포맷 변환. 표정·조명·구도만 참고합니다.",
-        "Photograph · Resized and converted. Expression, light and framing only.",
-      ),
-    );
+    if (photo.title) $("credit").append(photo.title + " · ");
+    if (chosen.card.archive)
+      $("credit").append(
+        t(
+          "위키미디어 공용 · 미리보기에서 크기와 형식이 달라질 수 있습니다. 원본은 사진을 눌러 확인하세요.",
+          "Wikimedia Commons · Preview size and format may vary. Click the image for the original.",
+        ),
+      );
+    else
+      $("credit").append(
+        t(
+          "실제 촬영 · 크기 및 포맷 변환. 표정·조명·구도만 참고합니다.",
+          "Photograph · Resized and converted. Expression, light and framing only.",
+        ),
+      );
   }
   $("slots").replaceChildren(
     ...[chosen.card ? "card" : "face", "look", "pose"].map((k) => {
@@ -584,27 +681,28 @@ function studio() {
   $("copy").disabled = $("save").disabled = !prompts.length;
   $("generate").disabled =
     !enabled || !refs().length || !prompts.length || busy;
-  $("generate").hidden = staticSite;
-  $("hint").textContent = staticSite
-    ? t(
-        "프롬프트를 복사하고 선택한 순서대로 원본 사진을 첨부하세요. 이 사이트에서는 이미지를 생성하지 않습니다.",
-        "Copy the prompt and attach the original images in order. This site does not render images.",
-      )
-    : !refs().length
+  $("generate").hidden = staticSite || !!chosen.card?.archive;
+  $("hint").textContent =
+    staticSite || chosen.card?.archive
       ? t(
-          "장면만으로도 프롬프트를 복사할 수 있습니다. 앱 내 유료 생성에는 참고 사진이 필요합니다.",
-          "Copy a scene prompt without images. Paid rendering here requires a reference.",
+          "프롬프트를 복사하고 선택한 순서대로 원본 사진을 첨부하세요. 이 사이트에서는 이미지를 생성하지 않습니다.",
+          "Copy the prompt and attach the original images in order. This site does not render images.",
         )
-      : t(
-          "원본은 위 썸네일을 클릭하세요. 다른 생성 도구에서는 선택한 순서대로 이미지를 첨부하세요.",
-          "Click thumbnails for originals. In other generators attach the images in the order shown.",
-        ) +
-        (enabled
-          ? ""
-          : t(
-              " 이미지 생성은 서버에 OPENAI_API_KEY가 필요합니다.",
-              " Set OPENAI_API_KEY on the server to enable rendering.",
-            ));
+      : !refs().length
+        ? t(
+            "장면만으로도 프롬프트를 복사할 수 있습니다. 앱 내 유료 생성에는 참고 사진이 필요합니다.",
+            "Copy a scene prompt without images. Paid rendering here requires a reference.",
+          )
+        : t(
+            "원본은 위 썸네일을 클릭하세요. 다른 생성 도구에서는 선택한 순서대로 이미지를 첨부하세요.",
+            "Click thumbnails for originals. In other generators attach the images in the order shown.",
+          ) +
+          (enabled
+            ? ""
+            : t(
+                " 이미지 생성은 서버에 OPENAI_API_KEY가 필요합니다.",
+                " Set OPENAI_API_KEY on the server to enable rendering.",
+              ));
 }
 function render() {
   document.documentElement.lang = ui;
@@ -627,8 +725,8 @@ function render() {
     ["styleLabel", "표현 스타일", "Style"],
     [
       "adultLabel",
-      "성인용 포함 · 전체 " + allRows.length.toLocaleString() + "개",
-      "Include mature references · all " + allRows.length.toLocaleString(),
+      "성인용 포함 · 기본 목록 " + allRows.length.toLocaleString() + "개",
+      "Include mature references · base catalog " + allRows.length.toLocaleString(),
     ],
     ["outputLabel", "프롬프트 언어", "Prompt language"],
     ["sixLabel", "개별 프롬프트 6개", "Six separate prompts"],
@@ -741,6 +839,18 @@ $("suggest").onclick = () => {
 $("more").onclick = () => {
   limit += 24;
   gallery();
+  if (theme === "artists")
+    $("photoFilters").scrollIntoView({ block: "center" });
+};
+$("pageJump").onchange = () => {
+  limit = Number($("pageJump").value) * 24;
+  gallery();
+  $("photoFilters").scrollIntoView({ block: "center" });
+};
+$("previous").onclick = () => {
+  limit = Math.max(24, limit - 24);
+  gallery();
+  $("photoFilters").scrollIntoView({ block: "center" });
 };
 $("output").onchange = () => {
   localStorage.output = $("output").value;
@@ -890,11 +1000,81 @@ $("generate").onclick = async () => {
     studio();
   }
 };
+let archive = [],
+  photoIndex = null,
+  loadState = "idle";
+function photoRows() {
+  if (photoIndex) return photoIndex;
+  return rows.filter((x) => x.artist);
+}
+async function loadPhotos() {
+  if (loadState !== "idle") return;
+  loadState = "loading";
+  try {
+    const r = await fetch("./assets/cast/archive.json");
+    if (!r.ok) throw Error(r.status);
+    archive = photographs(
+      await r.json(),
+      staticSite ? "./assets/" : "/assets/",
+      offline && !staticSite,
+    );
+    // Keep multiple dates for each featured artist together before the online archive.
+    const featured = rows.filter((x) => x.artist);
+    const previewSets = new Map(
+      featured.map((x) => [Number(x.id.slice(6)), [x]]),
+    );
+    const rest = [];
+    for (const x of archive) {
+      if (previewSets.has(x.person) && !x.thumb.startsWith("https:"))
+        previewSets.get(x.person).push(x);
+      else rest.push(x);
+    }
+    const priority = [100, 12, 117, 119, 104, 116, 101, 138, 14, 13, 118, 15];
+    const ordered = [...new Set([...priority, ...previewSets.keys()])];
+    photoIndex = [...ordered.flatMap((i) => previewSets.get(i) || []), ...rest];
+    loadState = "ready";
+  } catch (e) {
+    loadState = "failed";
+    console.error(e);
+  }
+  gallery();
+}
+function optionsFor(id, entries, label, selected) {
+  const values = [...new Map(entries)].sort((a, b) =>
+    id === "photoYear"
+      ? b[0].localeCompare(a[0])
+      : a[1].localeCompare(b[1], ui),
+  );
+  $(id).setAttribute("aria-label", label);
+  $(id).replaceChildren(
+    new Option(label, ""),
+    ...values.map(([key, text]) => new Option(text, key)),
+  );
+  $(id).value = selected;
+}
+for (const id of ["band", "singer", "photoYear"])
+  $(id).onchange = () => {
+    if (id === "band") {
+      artistGroup = $(id).value;
+      artistName = photoYear = "";
+    }
+    if (id === "singer") {
+      artistName = $(id).value;
+      photoYear = "";
+    }
+    if (id === "photoYear") photoYear = $(id).value;
+    limit = 24;
+    $("query").value = "";
+    gallery();
+  };
 function openCollection() {
-  if (location.hash === "#kpop") {
+  if (location.hash === "#kpop" || location.hash.startsWith("#kpop/")) {
     type = "card";
     theme = "artists";
-    artistGroup = $("query").value = "";
+    photoYear = artistGroup = $("query").value = "";
+    artistName = new URLSearchParams("artist=" + location.hash.slice(6)).get(
+      "artist",
+    );
     savedOnly = false;
     limit = 24;
     gallery();

@@ -6,7 +6,13 @@ const out = ".cache/site";
 const rows = await bundled();
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
-for (const name of ["assets", "app.js", "core.js", "style.css"]) {
+for (const name of [
+  "assets",
+  "app.js",
+  "core.js",
+  "photography.js",
+  "style.css",
+]) {
   await cp("public/" + name, out + "/" + name, { recursive: true });
 }
 const html = await readFile("public/index.html", "utf8");

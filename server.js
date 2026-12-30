@@ -5,6 +5,8 @@ const port = Number(process.env.PORT || 4317);
 const files = {
   "/": "index.html",
   "/app.js": "app.js",
+  "/photography.js": "photography.js",
+  "/assets/cast/archive.json": "assets/cast/archive.json",
   "/core.js": "core.js",
   "/style.css": "style.css",
   "/catalog.json": "catalog.json",
@@ -53,6 +55,15 @@ export const server = http
         (req.url?.startsWith("/assets/") && !localFiles.has(req.url))
       )
         await refreshCatalog();
+      if (
+        req.method === "GET" &&
+        /^\/assets\/cast\/previews\/\d+\.webp$/.test(req.url)
+      ) {
+        res.setHeader("Content-Type", "image/webp");
+        return res.end(
+          await readFile(new URL("./public" + req.url, import.meta.url)),
+        );
+      }
       if (req.method === "GET" && localFiles.has(req.url)) {
         res.setHeader("Content-Type", "image/webp");
         return res.end(await asset(req.url));
